@@ -1,0 +1,272 @@
+package raft;
+
+import java.util.ArrayList;
+import java.util.Collections;
+import java.util.HashMap;
+import java.util.List;
+import java.util.Map;
+import java.util.Random;
+import java.util.concurrent.CompletableFuture;
+import java.util.concurrent.ScheduledExecutorService;
+import java.util.concurrent.locks.ReentrantLock;
+
+/**
+ * A single Raft server (Figure 2).
+ *
+ * Concurrency rule: every read or write of the state below happens while holding {@code lock},
+ * and the lock is NEVER held during a Transport call. Pattern: lock, copy what you need into an
+ * RPC message, unlock, send, re-lock to handle the reply (and re-check term/role, since things
+ * may have changed while you were unlocked).
+ *
+ * Methods marked TODO throw UnsupportedOperationException so a missing piece fails loudly.
+ */
+public class Node {
+
+    // ---------------------------------------------------------------- constants
+    private static final int NO_VOTE = -1;
+    private static final int NO_LEADER = -1;
+    private static final int ELECTION_TIMEOUT_MIN_MS = 150;   // paper §5.6 suggests 150-300 ms
+    private static final int ELECTION_TIMEOUT_MAX_MS = 300;
+    private static final int HEARTBEAT_INTERVAL_MS = 50;      // must be well below the min timeout
+
+    // ---------------------------------------------------------------- identity & wiring
+    private final int nodeId;
+    private final List<Integer> peerIds;      // all OTHER nodes in the cluster
+    private final Transport transport;
+    private final ReentrantLock lock = new ReentrantLock();
+    private ScheduledExecutorService scheduler; // drives election timer + heartbeats
+
+    // ---------------------------------------------------------------- role
+    private Role role;
+    private int leaderId;                     // best guess at current leader, for client redirects
+
+    // ---------------------------------------------------------------- persistent state (Figure 2)
+    // In real Raft these must hit stable storage before replying to any RPC. In an in-memory
+    // simulation, keeping the Node object alive across a "crash" stands in for that.
+    private int currentTerm;
+    private int votedFor;                     // NO_VOTE if none this term
+    private final List<LogEntry> log;         // index 0 = dummy entry (term 0)
+
+    // ---------------------------------------------------------------- volatile state, all servers
+    private int commitIndex;                  // highest index known committed
+    private int lastApplied;                  // highest index applied to kvStore
+
+    // ---------------------------------------------------------------- volatile state, leaders only
+    private final Map<Integer, Integer> nextIndex;   // peerId -> next log index to send
+    private final Map<Integer, Integer> matchIndex;  // peerId -> highest index known replicated
+
+    // ---------------------------------------------------------------- election bookkeeping
+    private int votesReceived;
+    private long electionDeadlineMillis;
+    private final Random random = new Random();
+
+    // ---------------------------------------------------------------- state machine & clients
+    private final Map<String, String> kvStore;
+    private final Map<Integer, CompletableFuture<Boolean>> pendingRequests; // log index -> waiting client
+
+    // ---------------------------------------------------------------- failure simulation
+    private volatile boolean alive;
+
+    // ======================================================================== constructor
+
+    public Node(int nodeId, List<Integer> peerIds, Transport transport) {
+        this.nodeId = nodeId;
+        this.peerIds = Collections.unmodifiableList(new ArrayList<>(peerIds));
+        this.transport = transport;
+
+        this.role = Role.FOLLOWER;            // every node starts as a follower (§5.2)
+        this.leaderId = NO_LEADER;
+
+        this.currentTerm = 0;
+        this.votedFor = NO_VOTE;
+        this.log = new ArrayList<>();
+        this.log.add(new LogEntry(0, null, null));   // dummy entry at index 0
+
+        this.commitIndex = 0;
+        this.lastApplied = 0;
+
+        this.nextIndex = new HashMap<>();
+        this.matchIndex = new HashMap<>();
+
+        this.votesReceived = 0;
+        this.kvStore = new HashMap<>();
+        this.pendingRequests = new HashMap<>();
+        this.alive = true;
+
+        resetElectionTimer();
+    }
+
+    // ======================================================================== lifecycle
+
+    /** Start the background ticker: check election timeout; if leader, send heartbeats. */
+    public void start() {
+        // TODO
+        throw new UnsupportedOperationException("TODO: start");
+    }
+
+    /** Stop all background work (used for clean shutdown and crash simulation). */
+    public void stop() {
+        // TODO
+        throw new UnsupportedOperationException("TODO: stop");
+    }
+
+    // ======================================================================== role transitions
+    // Call these only while holding the lock.
+
+    /** Step down: adopt the given term, clear vote if the term increased, become FOLLOWER. */
+    private void becomeFollower(int term) {
+        // TODO: "Rules for Servers, All Servers": seeing a higher term means convert to follower
+        throw new UnsupportedOperationException("TODO: becomeFollower");
+    }
+
+    /** Increment term, vote for self, reset timer, reset vote count. */
+    private void becomeCandidate() {
+        // TODO: "Rules for Servers, Candidates": steps on starting an election
+        throw new UnsupportedOperationException("TODO: becomeCandidate");
+    }
+
+    /** Initialise nextIndex/matchIndex for every peer, then send heartbeats immediately. */
+    private void becomeLeader() {
+        // TODO: "Rules for Servers, Leaders" + reinitialisation of leader state (Figure 2)
+        throw new UnsupportedOperationException("TODO: becomeLeader");
+    }
+
+    // ======================================================================== leader election
+
+    /** Called by the ticker. If the deadline has passed and we are not leader, start an election. */
+    private void checkElectionTimeout() {
+        // TODO
+        throw new UnsupportedOperationException("TODO: checkElectionTimeout");
+    }
+
+    /** Become candidate, then send RequestVote to every peer (outside the lock). */
+    private void startElection() {
+        // TODO
+        throw new UnsupportedOperationException("TODO: startElection");
+    }
+
+    /** Process one vote reply. Ignore it if our term or role changed since we sent the request. */
+    private void handleRequestVoteReply(int peerId, int termWhenSent, RequestVoteReply reply) {
+        // TODO: count votes; majority -> becomeLeader; higher term in reply -> becomeFollower
+        throw new UnsupportedOperationException("TODO: handleRequestVoteReply");
+    }
+
+    // ======================================================================== RPC handlers (receiver side)
+
+    /** Receiver implementation of RequestVote (Figure 2). */
+    public RequestVoteReply handleRequestVote(RequestVoteArgs args) {
+        // TODO: term checks, votedFor check, up-to-date log check (§5.4.1), reset timer if granting
+        throw new UnsupportedOperationException("TODO: handleRequestVote");
+    }
+
+    /** Receiver implementation of AppendEntries (Figure 2, steps 1-5). */
+    public AppendEntriesReply handleAppendEntries(AppendEntriesArgs args) {
+        // TODO: term check, reset timer, record leaderId, consistency check on prevLogIndex/Term,
+        //       delete conflicting entries, append new ones, advance commitIndex, apply
+        throw new UnsupportedOperationException("TODO: handleAppendEntries");
+    }
+
+    // ======================================================================== log replication (leader side)
+
+    /** Send AppendEntries to every peer: heartbeat if nothing new, otherwise entries from nextIndex. */
+    private void broadcastAppendEntries() {
+        // TODO
+        throw new UnsupportedOperationException("TODO: broadcastAppendEntries");
+    }
+
+    /** Build and send AppendEntries to one peer (build under lock, send outside it). */
+    private void replicateToPeer(int peerId) {
+        // TODO
+        throw new UnsupportedOperationException("TODO: replicateToPeer");
+    }
+
+    /** Success -> update nextIndex/matchIndex; failure -> decrement nextIndex and retry. */
+    private void handleAppendEntriesReply(int peerId, AppendEntriesArgs sent, AppendEntriesReply reply) {
+        // TODO: also check reply term; ignore if we're no longer leader of sent.getTerm()
+        throw new UnsupportedOperationException("TODO: handleAppendEntriesReply");
+    }
+
+    /** Leader: find highest N replicated on a majority with log[N].term == currentTerm (§5.4.2). */
+    private void advanceCommitIndex() {
+        // TODO
+        throw new UnsupportedOperationException("TODO: advanceCommitIndex");
+    }
+
+    /** Apply entries (lastApplied, commitIndex] to kvStore; complete any waiting client futures. */
+    private void applyCommittedEntries() {
+        // TODO
+        throw new UnsupportedOperationException("TODO: applyCommittedEntries");
+    }
+
+    // ======================================================================== client API
+
+    /**
+     * Client put. If not leader, return a future completed with false (client uses getLeaderId()
+     * to redirect). If leader, append to log, register a pending future, and trigger replication.
+     * The future completes with true once the entry is applied.
+     */
+    public CompletableFuture<Boolean> submitPut(String key, String value) {
+        // TODO
+        throw new UnsupportedOperationException("TODO: submitPut");
+    }
+
+    /** Read from the local store. Note: not linearizable (see paper §8); fine for this project. */
+    public String get(String key) {
+        lock.lock();
+        try {
+            return kvStore.get(key);
+        } finally {
+            lock.unlock();
+        }
+    }
+
+    // ======================================================================== helpers (call under lock)
+
+    private int lastLogIndex() {
+        return log.size() - 1;
+    }
+
+    private int lastLogTerm() {
+        return log.get(lastLogIndex()).getTerm();
+    }
+
+    /** Votes needed to win / entries needed to commit, counting this node. */
+    private int majority() {
+        return (peerIds.size() + 1) / 2 + 1;
+    }
+
+    /** True if a candidate's log is at least as up-to-date as ours (§5.4.1). */
+    private boolean isCandidateLogUpToDate(int candLastLogIndex, int candLastLogTerm) {
+        // TODO: compare last terms first, then lengths
+        throw new UnsupportedOperationException("TODO: isCandidateLogUpToDate");
+    }
+
+    /** Pick a new random deadline in [MIN, MAX) ms from now. */
+    private void resetElectionTimer() {
+        int timeout = ELECTION_TIMEOUT_MIN_MS
+                + random.nextInt(ELECTION_TIMEOUT_MAX_MS - ELECTION_TIMEOUT_MIN_MS);
+        electionDeadlineMillis = System.currentTimeMillis() + timeout;
+    }
+
+    // ======================================================================== accessors (tests / demo)
+
+    public int getNodeId() { return nodeId; }
+
+    public Role getRole() {
+        lock.lock();
+        try { return role; } finally { lock.unlock(); }
+    }
+
+    public int getCurrentTerm() {
+        lock.lock();
+        try { return currentTerm; } finally { lock.unlock(); }
+    }
+
+    public int getLeaderId() {
+        lock.lock();
+        try { return leaderId; } finally { lock.unlock(); }
+    }
+
+    public boolean isAlive()             { return alive; }
+    public void setAlive(boolean alive)  { this.alive = alive; }
+}

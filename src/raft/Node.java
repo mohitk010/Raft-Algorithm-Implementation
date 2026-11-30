@@ -116,7 +116,13 @@ public class Node {
     /** Step down: adopt the given term, clear vote if the term increased, become FOLLOWER. */
     private void becomeFollower(int term) {
         // TODO: "Rules for Servers, All Servers": seeing a higher term means convert to follower
-        throw new UnsupportedOperationException("TODO: becomeFollower");
+        if(term > currentTerm){
+            votedFor = NO_VOTE;
+            currentTerm = term;
+        }
+        role = Role.FOLLOWER;
+        resetElectionTimer();
+        //throw new UnsupportedOperationException("TODO: becomeFollower");
     }
 
     /** Increment term, vote for self, reset timer, reset vote count. */
@@ -127,8 +133,15 @@ public class Node {
 
     /** Initialise nextIndex/matchIndex for every peer, then send heartbeats immediately. */
     private void becomeLeader() {
-        // TODO: "Rules for Servers, Leaders" + reinitialisation of leader state (Figure 2)
-        throw new UnsupportedOperationException("TODO: becomeLeader");
+        role = Role.LEADER;
+        leaderId = nodeId;
+
+        //part uno
+        for(int i: peerIds){
+            nextIndex.put(i, lastLogIndex() + 1);
+            matchIndex.put(i, 0);
+        }
+
     }
 
     // ======================================================================== leader election
@@ -163,39 +176,180 @@ public class Node {
     public AppendEntriesReply handleAppendEntries(AppendEntriesArgs args) {
         // TODO: term check, reset timer, record leaderId, consistency check on prevLogIndex/Term,
         //       delete conflicting entries, append new ones, advance commitIndex, apply
-        throw new UnsupportedOperationException("TODO: handleAppendEntries");
+        lock.lock();
+        try{
+            if(args.getTerm() <currentTerm){
+                return new AppendEntriesReply(currentTerm, false);
+            }
+            becomeFollower(args.getTerm());
+            leaderId = args.getLeaderId();
+            if(lastLogIndex() < args.getPrevLogIndex()){
+                return new AppendEntriesReply(currentTerm, false);
+            }
+            else if(log.get(args.getPrevLogIndex()).getTerm() != args.getPrevLogTerm()){
+                return new AppendEntriesReply(currentTerm, false);
+            }
+            
+            for (int i = 0; i < args.getEntries().size(); i++) {
+
+                // Entry coming from the leader
+                LogEntry incoming = args.getEntries().get(i);
+
+                // Position where this entry belongs in our log
+                int index = args.getPrevLogIndex() + 1 + i;
+
+                if (index > lastLogIndex()) {
+                    // Case 1: We don't have this entry yet
+                    log.add(incoming);
+                }
+                else if (log.get(index).getTerm() != incoming.getTerm()) {
+                    // Case 2: We have a conflicting entry
+                    log.subList(index, log.size()).clear();
+
+                    // Replace conflicting entry with leader's entry
+                    log.add(incoming);
+                }
+
+                // Case 3: Same term at this index
+                // Nothing to do; keep our existing entry
+            }
+
+            if (args.getLeaderCommit() > commitIndex) {
+
+                commitIndex = Math.min(
+                    args.getLeaderCommit(),
+                    args.getPrevLogIndex() + args.getEntries().size()
+                );
+
+                applyCommittedEntries();
+            }
+            return new AppendEntriesReply(currentTerm, true);
+        }
+        finally{
+            lock.unlock();
+        }
     }
 
     // ======================================================================== log replication (leader side)
 
     /** Send AppendEntries to every peer: heartbeat if nothing new, otherwise entries from nextIndex. */
     private void broadcastAppendEntries() {
-        // TODO
-        throw new UnsupportedOperationException("TODO: broadcastAppendEntries");
+       for(int peerId : peerIds){
+        replicateToPeer(peerId);
+       }
     }
 
     /** Build and send AppendEntries to one peer (build under lock, send outside it). */
     private void replicateToPeer(int peerId) {
-        // TODO
-        throw new UnsupportedOperationException("TODO: replicateToPeer");
+
+        AppendEntriesArgs args = null;
+
+        lock.lock();
+        try{
+            if(role != Role.LEADER){
+                return;
+            }
+            int next = nextIndex.get(peerId);
+            int prevLogIndex = next - 1;
+            int prevLogTerm = log.get(prevLogIndex).getTerm();
+
+            List<LogEntry> entries = log.subList(next, log.size());
+
+            args = new AppendEntriesArgs(
+            currentTerm,
+            nodeId,
+            prevLogIndex,
+            prevLogTerm,
+            entries,
+            commitIndex
+        );
+        }
+        finally{
+            lock.unlock();
+        }
+        AppendEntriesReply reply = transport.sendAppendEntries(peerId, args);
+
+        if (reply == null) {
+            return;
+        }
+
+         handleAppendEntriesReply(peerId, args, reply);
     }
 
     /** Success -> update nextIndex/matchIndex; failure -> decrement nextIndex and retry. */
     private void handleAppendEntriesReply(int peerId, AppendEntriesArgs sent, AppendEntriesReply reply) {
-        // TODO: also check reply term; ignore if we're no longer leader of sent.getTerm()
-        throw new UnsupportedOperationException("TODO: handleAppendEntriesReply");
+         lock.lock();
+        try {
+
+            if (reply.getTerm() > currentTerm) {
+                becomeFollower(reply.getTerm());
+                return;
+            }
+
+
+            if (role != Role.LEADER || currentTerm != sent.getTerm()) {
+                return;
+            }
+
+            if (reply.isSuccess()) {
+                int match = sent.getPrevLogIndex() + sent.getEntries().size();
+
+                int currentMatch = matchIndex.get(peerId);
+                int newMatch = Math.max(match, currentMatch);
+
+                matchIndex.put(peerId, newMatch);
+                nextIndex.put(peerId, newMatch+1);
+
+                advanceCommitIndex();
+                applyCommittedEntries();
+
+            } else {
+                // 4. Handle failed replication
+                nextIndex.put(peerId, Math.max(1, nextIndex.get(peerId) - 1));
+            }
+
+        } finally {
+            lock.unlock();
+        }
     }
 
     /** Leader: find highest N replicated on a majority with log[N].term == currentTerm (§5.4.2). */
     private void advanceCommitIndex() {
-        // TODO
-        throw new UnsupportedOperationException("TODO: advanceCommitIndex");
+        //commitIndex = lastLogIndex(); //older ver
+        if(role != Role.LEADER){
+            return;
+        }
+        for(int i=lastLogIndex(); i>=commitIndex+1; i--){
+            if(log.get(i).getTerm() != currentTerm){
+                continue;
+            }
+            int counter = 1;
+            for(int peerId : peerIds){
+                if(matchIndex.get(peerId) >=i){
+                    counter++;
+                }
+            }
+            if(counter >= majority()){
+                commitIndex = i;
+                break;
+            }
+        }
     }
 
     /** Apply entries (lastApplied, commitIndex] to kvStore; complete any waiting client futures. */
     private void applyCommittedEntries() {
         // TODO
-        throw new UnsupportedOperationException("TODO: applyCommittedEntries");
+        while(lastApplied<commitIndex){
+            lastApplied+=1;
+            LogEntry entry = log.get(lastApplied);
+            kvStore.put(entry.getKey(), entry.getValue());
+            CompletableFuture<Boolean> recepit =  pendingRequests.remove(lastApplied);
+            if(recepit != null){
+                recepit.complete(true);
+            }
+            
+        }
+       // throw new UnsupportedOperationException("TODO: applyCommittedEntries");
     }
 
     // ======================================================================== client API
@@ -207,7 +361,29 @@ public class Node {
      */
     public CompletableFuture<Boolean> submitPut(String key, String value) {
         // TODO
-        throw new UnsupportedOperationException("TODO: submitPut");
+        lock.lock();
+        try{
+            if(role!=Role.LEADER){
+                return CompletableFuture.completedFuture(false);
+            }
+            LogEntry entry = new LogEntry(currentTerm, key, value);
+            log.add(entry);
+
+            int index = log.size()-1;
+
+            CompletableFuture<Boolean> future = new CompletableFuture<>();
+            pendingRequests.put(index, future);
+
+
+            advanceCommitIndex();
+            applyCommittedEntries();
+
+            return future;
+        }
+        finally{
+            lock.unlock();
+        }
+       // throw new UnsupportedOperationException("TODO: submitPut");
     }
 
     /** Read from the local store. Note: not linearizable (see paper §8); fine for this project. */
@@ -269,4 +445,15 @@ public class Node {
 
     public boolean isAlive()             { return alive; }
     public void setAlive(boolean alive)  { this.alive = alive; }
+
+    public void tempLeader(){
+        try{
+            lock.lock();
+        currentTerm = 1;
+        becomeLeader();
+        }
+        finally{
+            lock.unlock();
+        }
+    }
 }

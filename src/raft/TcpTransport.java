@@ -1,0 +1,207 @@
+
+package raft;
+
+import java.io.DataInputStream;
+import java.io.DataOutputStream;
+import java.io.IOException;
+import java.net.InetSocketAddress;
+import java.net.ServerSocket;
+import java.net.Socket;
+import java.util.HashMap;
+import java.util.Map;
+import java.util.concurrent.ExecutorService;
+import java.util.concurrent.Executors;
+
+public class TcpTransport implements Transport {
+
+    private static final int CONNECT_TIMEOUT_MS = 50;
+    private static final int READ_TIMEOUT_MS = 100;
+
+    private final Map<Integer, InetSocketAddress> peers;
+
+    // Receiving-side fields
+    private volatile Node node;
+    private ServerSocket serverSocket;
+    private ExecutorService threadPool;
+    private Thread listenerThread;
+
+    public TcpTransport(Map<Integer, InetSocketAddress> peers) {
+        this.peers = new HashMap<>(peers);
+    }
+
+
+    public RequestVoteReply sendRequestVote(
+            int peerId, RequestVoteArgs args) {
+
+        InetSocketAddress address = peers.get(peerId);
+
+        if (address == null) {
+            return null;
+        }
+
+        try (Socket socket = new Socket()) {
+
+            socket.connect(address, CONNECT_TIMEOUT_MS);
+            socket.setSoTimeout(READ_TIMEOUT_MS);
+
+            DataOutputStream out =
+                    new DataOutputStream(socket.getOutputStream());
+
+            out.writeInt(MessageType.REQUEST_VOTE);
+            args.write(out);
+            out.flush();
+
+            DataInputStream in =
+                    new DataInputStream(socket.getInputStream());
+
+            return RequestVoteReply.read(in);
+
+        } catch (IOException e) {
+            return null;
+        }
+    }
+
+    public AppendEntriesReply sendAppendEntries(
+            int peerId, AppendEntriesArgs args) {
+
+        InetSocketAddress address = peers.get(peerId);
+
+        if (address == null) {
+            return null;
+        }
+
+        try (Socket socket = new Socket()) {
+
+            socket.connect(address, CONNECT_TIMEOUT_MS);
+            socket.setSoTimeout(READ_TIMEOUT_MS);
+
+            DataOutputStream out =
+                    new DataOutputStream(socket.getOutputStream());
+
+            out.writeInt(MessageType.APPEND_ENTRIES);
+            args.write(out);
+            out.flush();
+
+            DataInputStream in =
+                    new DataInputStream(socket.getInputStream());
+
+            return AppendEntriesReply.read(in);
+
+        } catch (IOException e) {
+            return null;
+        }
+    }
+
+
+    // STEP 1: Give this transport its Node
+    public void setNode(Node node) {
+        this.node = node;
+    }
+
+    // STEP 2: Start listening for connections
+    public void startServer(int port) throws IOException {
+
+        serverSocket = new ServerSocket(port);
+
+        // Create a pool for handling incoming connections
+        threadPool = Executors.newCachedThreadPool();
+
+        // Dedicated listener thread
+        listenerThread = new Thread(() -> {
+
+            while (!serverSocket.isClosed()) {
+
+                try {
+                    // Wait for an incoming connection
+                    Socket socket = serverSocket.accept();
+
+                    // Delegate connection handling to the pool
+                    threadPool.submit(() -> handleConnection(socket));
+
+                } catch (IOException e) {
+
+                    // ServerSocket.close() causes accept() to throw
+                    if (serverSocket.isClosed()) {
+                        break;
+                    }
+                }
+            }
+
+        });
+
+        listenerThread.setName("Raft-Listener-" + port);
+        listenerThread.setDaemon(true);
+        listenerThread.start();
+    }
+
+    // STEP 3: Handle an individual incoming connection
+    private void handleConnection(Socket socket) {
+
+        try (Socket clientSocket = socket) {
+
+            clientSocket.setSoTimeout(READ_TIMEOUT_MS);
+
+            DataInputStream in =
+                    new DataInputStream(clientSocket.getInputStream());
+
+            DataOutputStream out =
+                    new DataOutputStream(clientSocket.getOutputStream());
+
+            // Read the message type
+            int messageType = in.readInt();
+
+            switch (messageType) {
+
+                case MessageType.REQUEST_VOTE: {
+
+                    RequestVoteArgs args = RequestVoteArgs.read(in);
+
+                    RequestVoteReply reply =
+                            node.handleRequestVote(args);
+
+                    reply.write(out);
+
+                    break;
+                }
+
+                case MessageType.APPEND_ENTRIES: {
+
+                    AppendEntriesArgs args = AppendEntriesArgs.read(in);
+
+                    AppendEntriesReply reply =
+                            node.handleAppendEntries(args);
+
+                    reply.write(out);
+
+                    break;
+                }
+
+                default:
+                    throw new IOException(
+                            "Unknown message type: " + messageType);
+            }
+
+            // Send the reply
+            out.flush();
+
+        } catch (IOException e) {
+            // Ignore bad connections, timeouts, and disconnected peers
+        }
+    }
+
+    // STEP 4: Stop the server
+    public void stopServer() {
+
+        try {
+            if (serverSocket != null) {
+                serverSocket.close();
+            }
+        } catch (IOException e) {
+            // Ignore close errors
+        }
+
+        if (threadPool != null) {
+            threadPool.shutdownNow();
+        }
+    }
+}

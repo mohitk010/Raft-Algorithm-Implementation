@@ -1,8 +1,13 @@
 package raft;
 
+import java.io.IOException;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
+
+import java.io.DataInputStream;
+import java.io.DataOutputStream;
+import java.io.IOException;
 
 /** Arguments of the AppendEntries RPC (Figure 2). An empty entries list is a heartbeat. */
 public final class AppendEntriesArgs {
@@ -30,4 +35,49 @@ public final class AppendEntriesArgs {
     public int getPrevLogTerm()        { return prevLogTerm; }
     public List<LogEntry> getEntries() { return entries; }
     public int getLeaderCommit()       { return leaderCommit; }
+
+    public void write(DataOutputStream out) throws IOException {
+        out.writeInt(term);
+        out.writeInt(leaderId);
+        out.writeInt(prevLogIndex);
+        out.writeInt(prevLogTerm);
+
+        // Write the number of entries first
+        out.writeInt(entries.size());
+
+        // Write each LogEntry
+        for (LogEntry entry : entries) {
+            entry.write(out);
+        }
+
+        out.writeInt(leaderCommit);
+    }
+
+    public static AppendEntriesArgs read(DataInputStream in) throws IOException {
+        int term = in.readInt();
+        int leaderId = in.readInt();
+        int prevLogIndex = in.readInt();
+        int prevLogTerm = in.readInt();
+
+        // Read the number of entries
+        int count = in.readInt();
+
+        List<LogEntry> entries = new ArrayList<>();
+
+        for (int i = 0; i < count; i++) {
+            LogEntry entry = LogEntry.read(in);
+            entries.add(entry);
+        }
+
+        int leaderCommit = in.readInt();
+
+        return new AppendEntriesArgs(
+            term,
+            leaderId,
+            prevLogIndex,
+            prevLogTerm,
+            entries,
+            leaderCommit
+        );
+    }
 }

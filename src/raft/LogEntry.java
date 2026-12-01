@@ -1,5 +1,9 @@
 package raft;
 
+import java.io.DataInputStream;
+import java.io.DataOutputStream;
+import java.io.IOException;
+
 /**
  * One entry in the replicated log (Figure 2, "log[]").
  * Immutable, so it is safe to share between threads and to put inside RPC messages.
@@ -25,5 +29,19 @@ public final class LogEntry {
     @Override
     public String toString() {
         return "LogEntry{term=" + term + ", put(" + key + ", " + value + ")}";
+    }
+
+    public void write(DataOutputStream out) throws IOException{
+        out.writeInt(term);
+        out.writeUTF(key);
+        out.writeUTF(value);
+    }
+
+    public static LogEntry read(DataInputStream in) throws IOException{
+        int term = in.readInt();
+        String key = in.readUTF();
+        String value = in.readUTF();
+
+        return new LogEntry(term, key, value);
     }
 }

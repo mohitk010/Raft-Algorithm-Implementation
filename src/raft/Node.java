@@ -7,7 +7,9 @@ import java.util.List;
 import java.util.Map;
 import java.util.Random;
 import java.util.concurrent.CompletableFuture;
+import java.util.concurrent.Executors;
 import java.util.concurrent.ScheduledExecutorService;
+import java.util.concurrent.TimeUnit;
 import java.util.concurrent.locks.ReentrantLock;
 
 /**
@@ -101,13 +103,54 @@ public class Node {
     /** Start the background ticker: check election timeout; if leader, send heartbeats. */
     public void start() {
         // TODO
-        throw new UnsupportedOperationException("TODO: start");
+       // throw new UnsupportedOperationException("TODO: start"); I wanna go homeeee
+        scheduler = Executors.newSingleThreadScheduledExecutor();
+
+        scheduler.scheduleAtFixedRate(() -> {
+            try{
+
+        if (!alive) {
+            return;
+        }
+
+        boolean isLeader;
+
+        lock.lock();
+        try {
+            isLeader = (role == Role.LEADER);
+        } finally {
+            lock.unlock();
+        }
+
+        if (isLeader) {
+            broadcastAppendEntries();
+        }
+    }
+    catch(Exception e){
+        e.printStackTrace();
+    }
+    }, 0, HEARTBEAT_INTERVAL_MS, TimeUnit.MILLISECONDS);
+
+    scheduler.scheduleAtFixedRate(() -> {
+        try {
+            if (!alive) {
+                return;
+            }
+
+            checkElectionTimeout();
+
+        } catch (Exception e) {
+            e.printStackTrace();
+        }
+    }, 0, 10, TimeUnit.MILLISECONDS);
     }
 
     /** Stop all background work (used for clean shutdown and crash simulation). */
     public void stop() {
         // TODO
-        throw new UnsupportedOperationException("TODO: stop");
+        if(scheduler != null){
+            scheduler.shutdownNow();
+        }
     }
 
     // ======================================================================== role transitions
@@ -128,7 +171,13 @@ public class Node {
     /** Increment term, vote for self, reset timer, reset vote count. */
     private void becomeCandidate() {
         // TODO: "Rules for Servers, Candidates": steps on starting an election
-        throw new UnsupportedOperationException("TODO: becomeCandidate");
+        //throw new UnsupportedOperationException("TODO: becomeCandidate");
+        //mohit version
+        currentTerm++;
+        votedFor = nodeId;
+        role = Role.CANDIDATE;
+        votesReceived = 1;
+        resetElectionTimer();
     }
 
     /** Initialise nextIndex/matchIndex for every peer, then send heartbeats immediately. */
@@ -149,19 +198,71 @@ public class Node {
     /** Called by the ticker. If the deadline has passed and we are not leader, start an election. */
     private void checkElectionTimeout() {
         // TODO
-        throw new UnsupportedOperationException("TODO: checkElectionTimeout");
+       // throw new UnsupportedOperationException("TODO: checkElectionTimeout");
+       boolean shouldStartElection;
+        lock.lock();
+        try{
+            shouldStartElection = role != Role.LEADER && System.currentTimeMillis() > electionDeadlineMillis;
+        }
+        finally{
+            lock.unlock();
+        }
+        if(shouldStartElection){
+            startElection();
+        }
     }
 
     /** Become candidate, then send RequestVote to every peer (outside the lock). */
     private void startElection() {
         // TODO
-        throw new UnsupportedOperationException("TODO: startElection");
+       // throw new UnsupportedOperationException("TODO: startElection");
+       int termWhenSent;
+       RequestVoteArgs requestVoteArgs;
+       lock.lock();
+       try{
+        becomeCandidate();
+            requestVoteArgs = new RequestVoteArgs(currentTerm, nodeId, lastLogIndex(), lastLogTerm());
+            termWhenSent = getCurrentTerm();
+       }
+       finally{
+        lock.unlock();
+       }
+       for(int peerId: peerIds){
+            RequestVoteReply requestVoteReply =  transport.sendRequestVote(peerId, requestVoteArgs);
+            if(requestVoteReply != null){
+                handleRequestVoteReply(peerId, termWhenSent, requestVoteReply);
+            }
+       }
     }
 
     /** Process one vote reply. Ignore it if our term or role changed since we sent the request. */
     private void handleRequestVoteReply(int peerId, int termWhenSent, RequestVoteReply reply) {
         // TODO: count votes; majority -> becomeLeader; higher term in reply -> becomeFollower
-        throw new UnsupportedOperationException("TODO: handleRequestVoteReply");
+       // throw new UnsupportedOperationException("TODO: handleRequestVoteReply");
+       lock.lock();
+       try{
+        if(reply.getTerm() > getCurrentTerm()){
+            becomeFollower(reply.getTerm());
+            return;
+        }
+         // Ignore stale replies
+            if (role != Role.CANDIDATE || currentTerm != termWhenSent) {
+                return;
+            }
+
+            // Count granted votes
+            if (reply.isVoteGranted()) {
+                votesReceived++;
+
+                // Check if we have a majority
+                if (votesReceived >= majority()) {
+                    becomeLeader();
+                }
+            }
+
+        } finally {
+            lock.unlock();
+        }
     }
 
     // ======================================================================== RPC handlers (receiver side)
@@ -169,7 +270,27 @@ public class Node {
     /** Receiver implementation of RequestVote (Figure 2). */
     public RequestVoteReply handleRequestVote(RequestVoteArgs args) {
         // TODO: term checks, votedFor check, up-to-date log check (§5.4.1), reset timer if granting
-        throw new UnsupportedOperationException("TODO: handleRequestVote");
+        //throw new UnsupportedOperationException("TODO: handleRequestVote");
+        lock.lock();
+        RequestVoteReply requestVoteReply;
+        try{
+            if(args.getTerm() < getCurrentTerm()){
+                return new RequestVoteReply(getCurrentTerm(), false);
+            }
+            if(args.getTerm() > getCurrentTerm()){
+                becomeFollower(args.getTerm());
+            }
+            if((votedFor == NO_VOTE || votedFor == args.getCandidateId()) && isCandidateLogUpToDate(args.getLastLogIndex(), args.getLastLogTerm())){
+                votedFor = args.getCandidateId();
+                resetElectionTimer();
+
+                return new RequestVoteReply(currentTerm, true);
+            }
+            return new RequestVoteReply(currentTerm, false);
+        }
+        finally{
+            lock.unlock();
+        }
     }
 
     /** Receiver implementation of AppendEntries (Figure 2, steps 1-5). */
@@ -361,6 +482,7 @@ public class Node {
      */
     public CompletableFuture<Boolean> submitPut(String key, String value) {
         // TODO
+        CompletableFuture<Boolean> future = null;
         lock.lock();
         try{
             if(role!=Role.LEADER){
@@ -371,18 +493,18 @@ public class Node {
 
             int index = log.size()-1;
 
-            CompletableFuture<Boolean> future = new CompletableFuture<>();
+            future = new CompletableFuture<>();
             pendingRequests.put(index, future);
 
 
             advanceCommitIndex();
             applyCommittedEntries();
-
-            return future;
         }
         finally{
             lock.unlock();
         }
+        broadcastAppendEntries();
+        return future;
        // throw new UnsupportedOperationException("TODO: submitPut");
     }
 
@@ -414,7 +536,17 @@ public class Node {
     /** True if a candidate's log is at least as up-to-date as ours (§5.4.1). */
     private boolean isCandidateLogUpToDate(int candLastLogIndex, int candLastLogTerm) {
         // TODO: compare last terms first, then lengths
-        throw new UnsupportedOperationException("TODO: isCandidateLogUpToDate");
+        //throw new UnsupportedOperationException("TODO: isCandidateLogUpToDate");
+        boolean isIt = false;
+        if(candLastLogTerm > lastLogTerm()){
+            isIt = true;
+        }
+        else if (candLastLogTerm == lastLogTerm()){
+            if(candLastLogIndex >= lastLogIndex()){
+                isIt = true;
+            }
+        }
+        return isIt;
     }
 
     /** Pick a new random deadline in [MIN, MAX) ms from now. */

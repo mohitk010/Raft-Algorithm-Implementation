@@ -7,10 +7,22 @@ import java.util.List;
 import java.util.Map;
 import java.util.Random;
 import java.util.concurrent.CompletableFuture;
+import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
 import java.util.concurrent.ScheduledExecutorService;
 import java.util.concurrent.TimeUnit;
 import java.util.concurrent.locks.ReentrantLock;
+
+import java.io.DataInputStream;
+import java.io.DataOutputStream;
+import java.io.BufferedInputStream;
+import java.io.BufferedOutputStream;
+import java.io.IOException;
+
+import java.nio.file.Files;
+import java.nio.file.Path;
+import java.nio.file.Paths;
+import java.nio.file.StandardCopyOption;
 
 /**
  * A single Raft server (Figure 2).
@@ -37,6 +49,8 @@ public class Node {
     private final Transport transport;
     private final ReentrantLock lock = new ReentrantLock();
     private ScheduledExecutorService scheduler; // drives election timer + heartbeats
+
+    private final Path stateFile;
 
     // ---------------------------------------------------------------- role
     private Role role;
@@ -69,10 +83,14 @@ public class Node {
     // ---------------------------------------------------------------- failure simulation
     private volatile boolean alive;
 
+    //parallel RPC calls
+    private ExecutorService rpcExecutor;
+
     // ======================================================================== constructor
 
     public Node(int nodeId, List<Integer> peerIds, Transport transport) {
         this.nodeId = nodeId;
+        this.stateFile = Paths.get("node-" + nodeId + ".state");
         this.peerIds = Collections.unmodifiableList(new ArrayList<>(peerIds));
         this.transport = transport;
 
@@ -96,6 +114,14 @@ public class Node {
         this.alive = true;
 
         resetElectionTimer();
+
+        lock.lock();
+        try{
+            loadState();
+        }
+        finally{
+            lock.unlock();
+        }
     }
 
     // ======================================================================== lifecycle
@@ -104,7 +130,9 @@ public class Node {
     public void start() {
         // TODO
        // throw new UnsupportedOperationException("TODO: start"); I wanna go homeeee
-        scheduler = Executors.newSingleThreadScheduledExecutor();
+        scheduler = Executors.newScheduledThreadPool(2);
+
+        rpcExecutor = Executors.newCachedThreadPool();
 
         scheduler.scheduleAtFixedRate(() -> {
             try{
@@ -151,6 +179,9 @@ public class Node {
         if(scheduler != null){
             scheduler.shutdownNow();
         }
+        if(rpcExecutor != null){
+            rpcExecutor.shutdown();
+        }
     }
 
     // ======================================================================== role transitions
@@ -165,6 +196,7 @@ public class Node {
         }
         role = Role.FOLLOWER;
         resetElectionTimer();
+        persist();
         //throw new UnsupportedOperationException("TODO: becomeFollower");
     }
 
@@ -178,6 +210,7 @@ public class Node {
         role = Role.CANDIDATE;
         votesReceived = 1;
         resetElectionTimer();
+        persist();
     }
 
     /** Initialise nextIndex/matchIndex for every peer, then send heartbeats immediately. */
@@ -227,11 +260,15 @@ public class Node {
        finally{
         lock.unlock();
        }
+       final RequestVoteArgs args = requestVoteArgs;
+        final int electionTerm = termWhenSent;
        for(int peerId: peerIds){
-            RequestVoteReply requestVoteReply =  transport.sendRequestVote(peerId, requestVoteArgs);
-            if(requestVoteReply != null){
-                handleRequestVoteReply(peerId, termWhenSent, requestVoteReply);
+            rpcExecutor.execute(() -> {
+                RequestVoteReply requestVoteReply =  transport.sendRequestVote(peerId, args);
+                if(requestVoteReply != null){
+                handleRequestVoteReply(peerId, electionTerm, requestVoteReply);
             }
+            });
        }
     }
 
@@ -282,6 +319,7 @@ public class Node {
             }
             if((votedFor == NO_VOTE || votedFor == args.getCandidateId()) && isCandidateLogUpToDate(args.getLastLogIndex(), args.getLastLogTerm())){
                 votedFor = args.getCandidateId();
+                persist();
                 resetElectionTimer();
 
                 return new RequestVoteReply(currentTerm, true);
@@ -334,6 +372,7 @@ public class Node {
                 // Case 3: Same term at this index
                 // Nothing to do; keep our existing entry
             }
+            persist();
 
             if (args.getLeaderCommit() > commitIndex) {
 
@@ -356,7 +395,9 @@ public class Node {
     /** Send AppendEntries to every peer: heartbeat if nothing new, otherwise entries from nextIndex. */
     private void broadcastAppendEntries() {
        for(int peerId : peerIds){
-        replicateToPeer(peerId);
+        rpcExecutor.execute(() -> {
+            replicateToPeer(peerId);    
+       });
        }
     }
 
@@ -491,6 +532,7 @@ public class Node {
             LogEntry entry = new LogEntry(currentTerm, key, value);
             log.add(entry);
 
+            persist();
             int index = log.size()-1;
 
             future = new CompletableFuture<>();
@@ -588,4 +630,77 @@ public class Node {
             lock.unlock();
         }
     }
+
+    private void persist(){
+        lock.lock();
+
+        try{
+            Path tempFile = Paths.get(stateFile.toString() + ".tmp");
+
+            try(DataOutputStream out = new DataOutputStream(new BufferedOutputStream(Files.newOutputStream(tempFile)))){
+             // Save current term
+            out.writeInt(currentTerm);
+
+            // Save who this node voted for
+            out.writeInt(votedFor);
+
+            // Save number of actual log entries (excluding dummy entry)
+            out.writeInt(log.size() - 1);
+
+            // Save log entries starting from index 1
+            for (int i = 1; i < log.size(); i++) {
+                log.get(i).write(out);
+            }
+        }
+
+        // Atomically replace the old state file
+        Files.move(
+            tempFile,
+            stateFile,
+            StandardCopyOption.REPLACE_EXISTING,
+            StandardCopyOption.ATOMIC_MOVE
+        );
+    }
+          catch (IOException e) {
+            throw new RuntimeException("Failed to persist Node " + nodeId, e);
+        } finally {
+            lock.unlock();
+        }
+
+    }
+
+    private void loadState() {
+    lock.lock();
+
+    try {
+        // No previous state exists; keep constructor defaults
+        if (!Files.exists(stateFile)) {
+            return;
+        }
+
+        try (DataInputStream in = new DataInputStream(
+                new BufferedInputStream(Files.newInputStream(stateFile)))) {
+
+            // Restore current term
+            currentTerm = in.readInt();
+
+            // Restore previous vote
+            votedFor = in.readInt();
+
+            // Read number of actual log entries
+            int entryCount = in.readInt();
+
+            // Restore entries (dummy entry at index 0 already exists)
+            for (int i = 0; i < entryCount; i++) {
+                LogEntry entry = LogEntry.read(in);
+                log.add(entry);
+            }
+        }
+
+    } catch (IOException e) {
+        throw new RuntimeException("Failed to load Node " + nodeId + " state", e);
+    } finally {
+        lock.unlock();
+    }
+}
 }

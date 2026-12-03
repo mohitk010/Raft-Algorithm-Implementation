@@ -11,6 +11,7 @@ import java.util.HashMap;
 import java.util.Map;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
+import java.util.concurrent.TimeUnit;
 
 public class TcpTransport implements Transport {
 
@@ -176,6 +177,50 @@ public class TcpTransport implements Transport {
                     break;
                 }
 
+                case MessageType.CLIENT_PUT: {
+                    String key = in.readUTF();
+                    String value = in.readUTF();
+
+                    try{
+                        boolean success = node.submitPut(key, value).get(2, TimeUnit.SECONDS);
+
+                    if(success){
+                        out.writeInt(0);
+                    }
+                    else{
+                        out.writeInt(1);
+                        out.writeInt(node.getLeaderId());
+                    }
+                }
+                catch (InterruptedException e){
+                    out.writeInt(2); // failed case as discussed
+                }
+                catch (Exception e){
+                    out.writeInt(2);
+                }
+                break;
+
+                }
+
+                case MessageType.CLIENT_GET: {
+                    String key = in.readUTF();
+
+                    if(node.getRole() != Role.LEADER){
+                        out.writeInt(1);
+                        out.writeInt(node.getLeaderId());
+                    }
+                    else{
+                        String value = node.get(key);
+                        out.writeInt(0); //status 0
+                        boolean found = (value != null);
+                        out.writeBoolean(found);
+
+                        if(found){
+                            out.writeUTF(value);
+                        }
+                    }
+                    break;
+                }
                 default:
                     throw new IOException(
                             "Unknown message type: " + messageType);

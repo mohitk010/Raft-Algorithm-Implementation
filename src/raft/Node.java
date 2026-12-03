@@ -18,7 +18,7 @@ import java.io.DataOutputStream;
 import java.io.BufferedInputStream;
 import java.io.BufferedOutputStream;
 import java.io.IOException;
-
+import java.nio.file.AccessDeniedException;
 import java.nio.file.Files;
 import java.nio.file.Path;
 import java.nio.file.Paths;
@@ -689,16 +689,30 @@ public class Node {
                 log.get(i).write(out);
             }
         }
-
+        int maxTries = 10;
         // Atomically replace the old state file
-        Files.move(
+        for(int i=0; i< 10; i++){
+            try{
+            Files.move(
             tempFile,
             stateFile,
             StandardCopyOption.REPLACE_EXISTING,
             StandardCopyOption.ATOMIC_MOVE
-        );
+            );
+            break;
+            }
+            catch(AccessDeniedException e){
+                if(i == maxTries - 1){
+                    throw e;
+                }
+                Thread.sleep(5);
+            }
+        }
     }
           catch (IOException e) {
+            throw new RuntimeException("Failed to persist Node " + nodeId, e);
+        }
+        catch (Exception e){
             throw new RuntimeException("Failed to persist Node " + nodeId, e);
         } finally {
             lock.unlock();

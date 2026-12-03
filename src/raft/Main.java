@@ -206,15 +206,7 @@ public class Main {
                 "Socket test leader: Node " + leader.getNodeId()
             );
 
-            // Send CLIENT_PUT to the leader
-            testClientPut(
-                ports[leaderIndex],
-                "socket-key",
-                "socket-value",
-                0
-            );
-
-            // Find a follower and send CLIENT_PUT to it
+            // Find a follower
             int socketFollowerIndex =
                 findFollowerIndex(nodes, leaderIndex);
 
@@ -224,19 +216,44 @@ public class Main {
                 );
             }
 
+            int expectedLeaderId = leader.getNodeId();
+
+            // STEP 14: CLIENT_PUT to the leader
+            System.out.println("\nTesting CLIENT_PUT on leader...");
+
             testClientPut(
+                ports[leaderIndex],
+                "socket-key",
+                "socket-value",
+                0
+            );
+
+            // STEP 15: CLIENT_GET from the leader
+            System.out.println("\nTesting CLIENT_GET on leader...");
+
+            testClientGet(
+                ports[leaderIndex],
+                "socket-key",
+                0,
+                true,
+                "socket-value"
+            );
+
+            // STEP 16: CLIENT_GET from a follower
+            System.out.println("\nTesting CLIENT_GET on follower...");
+
+            testClientGet(
                 ports[socketFollowerIndex],
-                "rejected-key",
-                "rejected-value",
+                "socket-key",
                 1,
-                leader.getNodeId()
+                expectedLeaderId
             );
 
             System.out.println("\nSOCKET TEST PASSED!");
 
         } finally {
 
-            // STEP 14: Shut down all nodes and transports
+            // STEP 17: Shut down all nodes and transports
             for (Node node : nodes) {
                 node.setAlive(false);
                 node.stop();
@@ -333,23 +350,15 @@ public class Main {
         );
     }
 
-    // Send CLIENT_PUT and check the expected status
+    // ============================================================
+    // CLIENT_PUT socket test
+    // ============================================================
+
     private static void testClientPut(
             int port,
             String key,
             String value,
             int expectedStatus) throws Exception {
-
-        testClientPut(port, key, value, expectedStatus, -1);
-    }
-
-    // Overload also checks the leader ID for NOT_LEADER responses
-    private static void testClientPut(
-            int port,
-            String key,
-            String value,
-            int expectedStatus,
-            int expectedLeaderId) throws Exception {
 
         try (Socket socket = new Socket("localhost", port)) {
 
@@ -382,7 +391,139 @@ public class Main {
                 );
             }
 
-            // A follower should return NOT_LEADER and its leader ID
+            if (status == 1) {
+                int leaderId = in.readInt();
+
+                System.out.println(
+                    "Redirected to leader ID: " + leaderId
+                );
+            }
+
+            if (status == 2) {
+                throw new IllegalStateException(
+                    "CLIENT_PUT returned FAILED"
+                );
+            }
+
+            if (status == 0) {
+                System.out.println("CLIENT_PUT successful.");
+            }
+        }
+    }
+
+    // ============================================================
+    // CLIENT_GET socket test: leader
+    // ============================================================
+
+    private static void testClientGet(
+            int port,
+            String key,
+            int expectedStatus,
+            boolean expectedFound,
+            String expectedValue) throws Exception {
+
+        try (Socket socket = new Socket("localhost", port)) {
+
+            socket.setSoTimeout(3000);
+
+            DataOutputStream out =
+                new DataOutputStream(socket.getOutputStream());
+
+            DataInputStream in =
+                new DataInputStream(socket.getInputStream());
+
+            // Send CLIENT_GET request
+            out.writeInt(MessageType.CLIENT_GET);
+            out.writeUTF(key);
+            out.flush();
+
+            // Read status
+            int status = in.readInt();
+
+            System.out.println("CLIENT_GET status: " + status);
+
+            if (status != expectedStatus) {
+                throw new IllegalStateException(
+                    "Expected status " + expectedStatus
+                        + " but received " + status
+                );
+            }
+
+            if (status == 2) {
+                throw new IllegalStateException(
+                    "CLIENT_GET returned FAILED"
+                );
+            }
+
+            if (status == 0) {
+
+                boolean found = in.readBoolean();
+
+                System.out.println("Found: " + found);
+
+                if (found != expectedFound) {
+                    throw new IllegalStateException(
+                        "Expected found=" + expectedFound
+                            + " but received " + found
+                    );
+                }
+
+                if (found) {
+
+                    String value = in.readUTF();
+
+                    System.out.println("Value: " + value);
+
+                    if (!Objects.equals(expectedValue, value)) {
+                        throw new IllegalStateException(
+                            "Expected value " + expectedValue
+                                + " but received " + value
+                        );
+                    }
+                }
+
+                System.out.println("Leader CLIENT_GET successful.");
+            }
+        }
+    }
+
+    // ============================================================
+    // CLIENT_GET socket test: follower
+    // ============================================================
+
+    private static void testClientGet(
+            int port,
+            String key,
+            int expectedStatus,
+            int expectedLeaderId) throws Exception {
+
+        try (Socket socket = new Socket("localhost", port)) {
+
+            socket.setSoTimeout(3000);
+
+            DataOutputStream out =
+                new DataOutputStream(socket.getOutputStream());
+
+            DataInputStream in =
+                new DataInputStream(socket.getInputStream());
+
+            // Send CLIENT_GET request
+            out.writeInt(MessageType.CLIENT_GET);
+            out.writeUTF(key);
+            out.flush();
+
+            // Read status
+            int status = in.readInt();
+
+            System.out.println("CLIENT_GET status: " + status);
+
+            if (status != expectedStatus) {
+                throw new IllegalStateException(
+                    "Expected status " + expectedStatus
+                        + " but received " + status
+                );
+            }
+
             if (status == 1) {
 
                 int leaderId = in.readInt();
@@ -397,14 +538,18 @@ public class Main {
                             + " but received " + leaderId
                     );
                 }
-            }
 
-            if (status == 0) {
-                System.out.println("CLIENT_PUT successful.");
+                System.out.println("Follower CLIENT_GET successful.");
+
+            } else {
+                throw new IllegalStateException(
+                    "Expected NOT_LEADER response from follower."
+                );
             }
         }
     }
 }
+
 
     //     List<Integer> temp = new ArrayList<>();
     //     Node node = new Node(0, temp, null);

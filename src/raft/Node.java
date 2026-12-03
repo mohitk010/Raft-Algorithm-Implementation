@@ -79,6 +79,7 @@ public class Node {
     // ---------------------------------------------------------------- state machine & clients
     private final Map<String, String> kvStore;
     private final Map<Integer, CompletableFuture<Boolean>> pendingRequests; // log index -> waiting client
+    private final Map<Integer, CompletableFuture<String>> pendingGets;
 
     // ---------------------------------------------------------------- failure simulation
     private volatile boolean alive;
@@ -100,7 +101,7 @@ public class Node {
         this.currentTerm = 0;
         this.votedFor = NO_VOTE;
         this.log = new ArrayList<>();
-        this.log.add(new LogEntry(0, null, null));   // dummy entry at index 0
+        this.log.add(new LogEntry(0, null, null, LogEntryOperation.PUT));   // dummy entry at index 0
 
         this.commitIndex = 0;
         this.lastApplied = 0;
@@ -111,6 +112,7 @@ public class Node {
         this.votesReceived = 0;
         this.kvStore = new HashMap<>();
         this.pendingRequests = new HashMap<>();
+        this.pendingGets = new HashMap<>();
         this.alive = true;
 
         resetElectionTimer();
@@ -504,10 +506,18 @@ public class Node {
         while(lastApplied<commitIndex){
             lastApplied+=1;
             LogEntry entry = log.get(lastApplied);
-            kvStore.put(entry.getKey(), entry.getValue());
-            CompletableFuture<Boolean> recepit =  pendingRequests.remove(lastApplied);
-            if(recepit != null){
-                recepit.complete(true);
+            if(entry.getOperation() == LogEntryOperation.GET){
+                CompletableFuture<String> recepit =  pendingGets.remove(lastApplied);
+                if(recepit != null){
+                    recepit.complete(kvStore.get(entry.getKey()));
+                }
+            }
+            if(entry.getOperation() == LogEntryOperation.PUT){
+                kvStore.put(entry.getKey(), entry.getValue());
+                CompletableFuture<Boolean> recepit =  pendingRequests.remove(lastApplied);
+                if(recepit != null){
+                    recepit.complete(true);
+                }
             }
             
         }
@@ -529,7 +539,7 @@ public class Node {
             if(role!=Role.LEADER){
                 return CompletableFuture.completedFuture(false);
             }
-            LogEntry entry = new LogEntry(currentTerm, key, value);
+            LogEntry entry = new LogEntry(currentTerm, key, value, LogEntryOperation.PUT);
             log.add(entry);
 
             persist();
@@ -548,6 +558,33 @@ public class Node {
         broadcastAppendEntries();
         return future;
        // throw new UnsupportedOperationException("TODO: submitPut");
+    }
+
+    public CompletableFuture<String> submitGet(String key) {
+        CompletableFuture<String> future = null;
+        lock.lock();
+        try{
+            if(role!=Role.LEADER){
+                return null;
+            }
+            LogEntry entry = new LogEntry(currentTerm, key, null, LogEntryOperation.GET);
+            log.add(entry);
+
+            persist();
+            int index = log.size()-1;
+
+            future = new CompletableFuture<>();
+            pendingGets.put(index, future);
+
+
+            advanceCommitIndex();
+            applyCommittedEntries();
+        }
+        finally{
+            lock.unlock();
+        }
+        broadcastAppendEntries();
+        return future;
     }
 
     /** Read from the local store. Note: not linearizable (see paper §8); fine for this project. */

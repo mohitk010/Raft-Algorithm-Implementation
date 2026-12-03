@@ -9,6 +9,7 @@ import java.net.ServerSocket;
 import java.net.Socket;
 import java.util.HashMap;
 import java.util.Map;
+import java.util.concurrent.CompletableFuture;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
 import java.util.concurrent.TimeUnit;
@@ -117,7 +118,13 @@ public class TcpTransport implements Transport {
                     Socket socket = serverSocket.accept();
 
                     // Delegate connection handling to the pool
-                    threadPool.submit(() -> handleConnection(socket));
+                    threadPool.submit(() -> {
+                        try {
+                            handleConnection(socket);
+                        } catch (Exception e) {
+                            e.printStackTrace();
+                        }
+                    });
 
                 } catch (IOException e) {
 
@@ -136,7 +143,7 @@ public class TcpTransport implements Transport {
     }
 
     // STEP 3: Handle an individual incoming connection
-    private void handleConnection(Socket socket) {
+    private void handleConnection(Socket socket) throws Exception  {
 
         try (Socket clientSocket = socket) {
 
@@ -204,19 +211,24 @@ public class TcpTransport implements Transport {
 
                 case MessageType.CLIENT_GET: {
                     String key = in.readUTF();
+                    CompletableFuture<String> result = node.submitGet(key);
 
-                    if(node.getRole() != Role.LEADER){
+                    if(result == null){
                         out.writeInt(1);
                         out.writeInt(node.getLeaderId());
                     }
                     else{
-                        String value = node.get(key);
-                        out.writeInt(0); //status 0
-                        boolean found = (value != null);
-                        out.writeBoolean(found);
-
-                        if(found){
-                            out.writeUTF(value);
+                        try{
+                            String value = result.get(2, TimeUnit.SECONDS);
+                            out.writeInt(0); //status 0
+                            boolean found = (value != null);
+                            out.writeBoolean(found);
+                            if(found){
+                                out.writeUTF(value);
+                            }
+                        }
+                        catch(Exception e){
+                            out.writeInt(2);
                         }
                     }
                     break;

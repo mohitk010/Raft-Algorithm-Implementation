@@ -1,0 +1,31 @@
+========== New run: node 4 started at 2026-12-04 12:22:10.204 ==========
+2026-12-04 12:22:10.235, node 4, term 18, FOLLOWER, Became follower
+2026-12-04 12:22:22.839, node 4, term 18, FOLLOWER, Received 1 entries from leader: 1
+2026-12-04 12:22:22.881, node 4, term 18, FOLLOWER, Commit index advanced to 1
+2026-12-04 12:22:25.255, node 4, term 18, FOLLOWER, Received 1 entries from leader: 1
+2026-12-04 12:22:25.269, node 4, term 18, FOLLOWER, Commit index advanced to 2
+2026-12-04 12:22:27.276, node 4, term 18, FOLLOWER, Received 1 entries from leader: 1
+2026-12-04 12:22:27.319, node 4, term 18, FOLLOWER, Commit index advanced to 3
+2026-12-04 12:22:41.688, node 4, term 19, CANDIDATE, Election timeout; became candidate
+2026-12-04 12:22:41.703, node 4, term 19, CANDIDATE, Received vote from node 2 (2 of 3 needed)
+2026-12-04 12:22:41.705, node 4, term 19, CANDIDATE, Received vote from node 3 (3 of 3 needed)
+2026-12-04 12:22:41.705, node 4, term 19, LEADER, Became leader
+2026-12-04 12:22:54.606, node 4, term 3, LEADER, Commit index advanced to 19
+========== New run: node 4 started at 2026-12-04 12:26:34.570 ==========
+2026-12-04 12:26:34.606, node 4, term 17, FOLLOWER, Became follower
+2026-12-04 12:26:41.207, node 4, term 17, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 12:26:41.214, node 4, term 17, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 12:26:41.267, node 4, term 17, FOLLOWER, Commit index advanced to 1
+2026-12-04 12:26:42.946, node 4, term 17, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 12:26:42.960, node 4, term 17, FOLLOWER, Commit index advanced to 2
+2026-12-04 12:26:44.909, node 4, term 17, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 12:26:44.914, node 4, term 17, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 12:26:44.958, node 4, term 17, FOLLOWER, Commit index advanced to 3
+2026-12-04 12:26:49.710, node 4, term 18, CANDIDATE, Election timeout; became candidate
+2026-12-04 12:26:49.727, node 4, term 18, CANDIDATE, Received vote from node 1 (2 of 3 needed)
+2026-12-04 12:26:49.913, node 4, term 19, CANDIDATE, Election timeout; became candidate
+2026-12-04 12:26:49.919, node 4, term 19, CANDIDATE, Received vote from node 3 (2 of 3 needed)
+2026-12-04 12:26:49.919, node 4, term 19, CANDIDATE, Received vote from node 5 (3 of 3 needed)
+2026-12-04 12:26:49.919, node 4, term 19, LEADER, Became leader
+2026-12-04 12:26:53.477, node 4, term 19, LEADER, Commit index advanced to 4
+2026-12-04 12:27:01.299, node 4, term 19, LEADER, Commit index advanced to 5

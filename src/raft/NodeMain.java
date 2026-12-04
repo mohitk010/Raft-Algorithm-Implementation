@@ -54,6 +54,8 @@ public class NodeMain {
 
         TcpTransport transport = new TcpTransport(peerAddresses);
 
+        EventLog.init(nodeId);
+
         Node node = new Node(
                 nodeId,
                 config.peerIdsOf(nodeId),

@@ -192,14 +192,20 @@ public class Node {
     /** Step down: adopt the given term, clear vote if the term increased, become FOLLOWER. */
     private void becomeFollower(int term) {
         // TODO: "Rules for Servers, All Servers": seeing a higher term means convert to follower
+        boolean changed = term > currentTerm || role != Role.FOLLOWER;
         if(term > currentTerm){
             votedFor = NO_VOTE;
             currentTerm = term;
             leaderId = NO_LEADER;
+           // EventLog.log(term, role, "Became follower");
         }
         role = Role.FOLLOWER;
         resetElectionTimer();
         persist();
+
+        if (changed) {
+        EventLog.log(currentTerm, role, "Became follower");
+    }
         //throw new UnsupportedOperationException("TODO: becomeFollower");
     }
 
@@ -213,11 +219,13 @@ public class Node {
         resetElectionTimer();
         persist();
         leaderId = NO_LEADER;
+        EventLog.log(currentTerm, role, "Election timeout; became candidate");
     }
 
     /** Initialise nextIndex/matchIndex for every peer, then send heartbeats immediately. */
     private void becomeLeader() {
         role = Role.LEADER;
+        EventLog.log(currentTerm, role, "Became leader");
         leaderId = nodeId;
 
         //part uno
@@ -291,7 +299,9 @@ public class Node {
 
             // Count granted votes
             if (reply.isVoteGranted()) {
+                //EventLog.log(termWhenSent, role, "Received vote from node " + peerId + " (" + votesReceived + " of " + majority() + " needed)");
                 votesReceived++;
+                EventLog.log(termWhenSent, role, "Received vote from node " + peerId + " (" + votesReceived + " of " + majority() + " needed)");
 
                 // Check if we have a majority
                 if (votesReceived >= majority()) {
@@ -324,6 +334,7 @@ public class Node {
                 persist();
                 resetElectionTimer();
 
+                EventLog.log(currentTerm, role, "Voted for node "+votedFor);
                 return new RequestVoteReply(currentTerm, true);
             }
             return new RequestVoteReply(currentTerm, false);
@@ -335,7 +346,7 @@ public class Node {
 
     /** Receiver implementation of AppendEntries (Figure 2, steps 1-5). */
     public AppendEntriesReply handleAppendEntries(AppendEntriesArgs args) {
-        // TODO: term check, reset timer, record leaderId, consistency check on prevLogIndex/Term,
+        //  term check, reset timer, record leaderId, consistency check on prevLogIndex/Term,
         //       delete conflicting entries, append new ones, advance commitIndex, apply
         lock.lock();
         try{
@@ -350,7 +361,16 @@ public class Node {
             else if(log.get(args.getPrevLogIndex()).getTerm() != args.getPrevLogTerm()){
                 return new AppendEntriesReply(currentTerm, false);
             }
-            
+
+            if (!args.getEntries().isEmpty()) {
+                EventLog.log(
+                    currentTerm,
+                    role,
+                    "Received " + args.getEntries().size()
+                        + " entries from leader: " + args.getLeaderId()
+                );
+            }
+            // EventLog.log(currentTerm, role, "Received "+ args.getEntries().size()+" entries from leader: "+args.getLeaderId());
             for (int i = 0; i < args.getEntries().size(); i++) {
 
                 // Entry coming from the leader
@@ -371,8 +391,7 @@ public class Node {
                     log.add(incoming);
                 }
 
-                // Case 3: Same term at this index
-                // Nothing to do; keep our existing entry
+                
             }
             persist();
 
@@ -382,6 +401,7 @@ public class Node {
                     args.getLeaderCommit(),
                     args.getPrevLogIndex() + args.getEntries().size()
                 );
+                EventLog.log(currentTerm, role, "Commit index advanced to "+ commitIndex);
 
                 applyCommittedEntries();
             }
@@ -495,6 +515,7 @@ public class Node {
             }
             if(counter >= majority()){
                 commitIndex = i;
+                  EventLog.log(currentTerm, role, "Commit index advanced to " + i);
                 break;
             }
         }

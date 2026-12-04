@@ -1,0 +1,31 @@
+========== New run: node 3 started at 2026-12-04 12:22:08.394 ==========
+2026-12-04 12:22:08.440, node 3, term 18, FOLLOWER, Became follower
+2026-12-04 12:22:08.441, node 3, term 18, FOLLOWER, Voted for node 1
+2026-12-04 12:22:22.837, node 3, term 18, FOLLOWER, Received 1 entries from leader: 1
+2026-12-04 12:22:22.881, node 3, term 18, FOLLOWER, Commit index advanced to 1
+2026-12-04 12:22:25.255, node 3, term 18, FOLLOWER, Received 1 entries from leader: 1
+2026-12-04 12:22:25.268, node 3, term 18, FOLLOWER, Commit index advanced to 2
+2026-12-04 12:22:27.276, node 3, term 18, FOLLOWER, Received 1 entries from leader: 1
+2026-12-04 12:22:27.319, node 3, term 18, FOLLOWER, Commit index advanced to 3
+2026-12-04 12:22:41.702, node 3, term 19, FOLLOWER, Became follower
+2026-12-04 12:22:41.705, node 3, term 19, FOLLOWER, Voted for node 4
+2026-12-04 12:22:54.603, node 3, term 19, FOLLOWER, Received 1 entries from leader: 4
+2026-12-04 12:22:54.624, node 3, term 19, FOLLOWER, Commit index advanced to 4
+========== New run: node 3 started at 2026-12-04 12:26:32.867 ==========
+2026-12-04 12:26:33.049, node 3, term 17, FOLLOWER, Became follower
+2026-12-04 12:26:33.051, node 3, term 17, FOLLOWER, Voted for node 2
+2026-12-04 12:26:41.207, node 3, term 17, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 12:26:41.214, node 3, term 17, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 12:26:41.267, node 3, term 17, FOLLOWER, Commit index advanced to 1
+2026-12-04 12:26:42.948, node 3, term 17, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 12:26:42.962, node 3, term 17, FOLLOWER, Commit index advanced to 2
+2026-12-04 12:26:44.909, node 3, term 17, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 12:26:44.918, node 3, term 17, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 12:26:44.959, node 3, term 17, FOLLOWER, Commit index advanced to 3
+2026-12-04 12:26:49.710, node 3, term 18, CANDIDATE, Election timeout; became candidate
+2026-12-04 12:26:49.916, node 3, term 19, FOLLOWER, Became follower
+2026-12-04 12:26:49.918, node 3, term 19, FOLLOWER, Voted for node 4
+2026-12-04 12:26:53.475, node 3, term 19, FOLLOWER, Received 1 entries from leader: 4
+2026-12-04 12:26:53.486, node 3, term 19, FOLLOWER, Commit index advanced to 4
+2026-12-04 12:27:01.296, node 3, term 19, FOLLOWER, Received 1 entries from leader: 4
+2026-12-04 12:27:01.353, node 3, term 19, FOLLOWER, Commit index advanced to 5

@@ -12,9 +12,9 @@ import java.util.Scanner;
 public class ClientMain {
 
     // Response status codes
-    private static final int STATUS_OK = 0;
-    private static final int STATUS_NOT_LEADER = 1;
-    private static final int STATUS_FAILED = 2;
+     static final int STATUS_OK = 0;
+     static final int STATUS_NOT_LEADER = 1;
+     static final int STATUS_FAILED = 2;
 
     // Client-side socket timeouts
     private static final int CONNECT_TIMEOUT_MS = 1000;
@@ -28,7 +28,7 @@ public class ClientMain {
     // 1. Result holder
     // --------------------------------------------------
 
-    private static class Result {
+     static class Result {
         final int status;
         final int leaderId;
         final boolean found;
@@ -94,7 +94,7 @@ public class ClientMain {
     // 3. Send GET request
     // --------------------------------------------------
 
-    private static Result sendGet(
+     static Result sendGet(
             InetSocketAddress address,
             String key) {
 

@@ -2,3 +2,5 @@ out/
 *.class
 *.jar
 *.state
+*.out
+*.csv

@@ -10,5 +10,7 @@ public class MessageType {
 
     public static final int CLIENT_PUT = 3;
     public static final int CLIENT_GET = 4;
+
+    public static final int CLIENT_DUMP =5;
     
 }

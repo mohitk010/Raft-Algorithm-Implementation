@@ -1,5 +1,22 @@
+# Compiled classes
 out/
 *.class
-*.jar
-*.state
-*.out
+
+# Runtime state (recreated on every run)
+node-*.state
+node-*.state.tmp
+
+# Logs and node output
+event_log_node*.txt
+bench-node*.out
+test-node*.out
+
+# Store dumps from the tests
+kv_dump_node*.txt
+
+# IDE / OS clutter
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db

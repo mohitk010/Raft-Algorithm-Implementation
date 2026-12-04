@@ -6,6 +6,7 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.Random;
+import java.util.TreeMap;
 import java.util.concurrent.CompletableFuture;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
@@ -15,6 +16,7 @@ import java.util.concurrent.locks.ReentrantLock;
 
 import java.io.DataInputStream;
 import java.io.DataOutputStream;
+import java.io.FileWriter;
 import java.io.BufferedInputStream;
 import java.io.BufferedOutputStream;
 import java.io.IOException;
@@ -197,11 +199,11 @@ public class Node {
             votedFor = NO_VOTE;
             currentTerm = term;
             leaderId = NO_LEADER;
+            persist();
            // EventLog.log(term, role, "Became follower");
         }
         role = Role.FOLLOWER;
         resetElectionTimer();
-        persist();
 
         if (changed) {
         EventLog.log(currentTerm, role, "Became follower");
@@ -355,11 +357,18 @@ public class Node {
             }
             becomeFollower(args.getTerm());
             leaderId = args.getLeaderId();
-            if(lastLogIndex() < args.getPrevLogIndex()){
-                return new AppendEntriesReply(currentTerm, false);
+            if (lastLogIndex() < args.getPrevLogIndex()) {
+                // My log is too short: resume right after my last entry.
+                return new AppendEntriesReply(currentTerm, false, lastLogIndex() + 1);
             }
-            else if(log.get(args.getPrevLogIndex()).getTerm() != args.getPrevLogTerm()){
-                return new AppendEntriesReply(currentTerm, false);
+            else if (log.get(args.getPrevLogIndex()).getTerm() != args.getPrevLogTerm()) {
+                // Conflicting term: skip back over that whole term at once.
+                int conflictTerm = log.get(args.getPrevLogIndex()).getTerm();
+                int idx = args.getPrevLogIndex();
+                while (idx > 1 && log.get(idx - 1).getTerm() == conflictTerm) {
+                    idx--;
+                }
+                return new AppendEntriesReply(currentTerm, false, idx);
             }
 
             if (!args.getEntries().isEmpty()) {
@@ -370,6 +379,7 @@ public class Node {
                         + " entries from leader: " + args.getLeaderId()
                 );
             }
+            boolean logChanged = false;
             // EventLog.log(currentTerm, role, "Received "+ args.getEntries().size()+" entries from leader: "+args.getLeaderId());
             for (int i = 0; i < args.getEntries().size(); i++) {
 
@@ -382,6 +392,7 @@ public class Node {
                 if (index > lastLogIndex()) {
                     // Case 1: We don't have this entry yet
                     log.add(incoming);
+                    logChanged = true;
                 }
                 else if (log.get(index).getTerm() != incoming.getTerm()) {
                     // Case 2: We have a conflicting entry
@@ -389,11 +400,14 @@ public class Node {
 
                     // Replace conflicting entry with leader's entry
                     log.add(incoming);
+                    logChanged = true;
                 }
 
                 
             }
-            persist();
+            if(logChanged){
+                persist();
+            }
 
             if (args.getLeaderCommit() > commitIndex) {
 
@@ -437,7 +451,8 @@ public class Node {
             int prevLogIndex = next - 1;
             int prevLogTerm = log.get(prevLogIndex).getTerm();
 
-            List<LogEntry> entries = log.subList(next, log.size());
+            int end = Math.min(log.size(), next + 100);
+            List<LogEntry> entries = log.subList(next, end);
 
             args = new AppendEntriesArgs(
             currentTerm,
@@ -489,7 +504,10 @@ public class Node {
 
             } else {
                 // 4. Handle failed replication
-                nextIndex.put(peerId, Math.max(1, nextIndex.get(peerId) - 1));
+                int current = nextIndex.get(peerId);
+                int hint = reply.getConflictIndex();
+                int next = (hint > 0) ? Math.min(current - 1, hint) : current - 1;
+                nextIndex.put(peerId, Math.max(1, next));
             }
 
         } finally {
@@ -773,6 +791,26 @@ public class Node {
         throw new RuntimeException("Failed to load Node " + nodeId + " state", e);
     } finally {
         lock.unlock();
+    }
+}
+public void dumpStore(){
+    TreeMap<String, String> nodeDump;
+    lock.lock();
+    try{
+        nodeDump = new TreeMap<>(kvStore);
+    }
+    finally{
+        lock.unlock();
+    }
+    String fileName = "kv_dump_node" + nodeId + ".txt";
+    try(FileWriter writer = new FileWriter(fileName, false)){
+        for(Map.Entry<String, String> entry : nodeDump.entrySet()){
+            writer.write(entry.getKey() + "=" + entry.getValue()
+                    + System.lineSeparator());
+        }
+    }
+    catch(Exception e){
+        e.printStackTrace();
     }
 }
 }

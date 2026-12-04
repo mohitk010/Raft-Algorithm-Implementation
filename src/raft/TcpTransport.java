@@ -1,6 +1,8 @@
 
 package raft;
 
+import java.io.BufferedInputStream;
+import java.io.BufferedOutputStream;
 import java.io.DataInputStream;
 import java.io.DataOutputStream;
 import java.io.IOException;
@@ -46,15 +48,15 @@ public class TcpTransport implements Transport {
             socket.connect(address, CONNECT_TIMEOUT_MS);
             socket.setSoTimeout(READ_TIMEOUT_MS);
 
-            DataOutputStream out =
-                    new DataOutputStream(socket.getOutputStream());
+            socket.setTcpNoDelay(true);
+            DataOutputStream out = new DataOutputStream(new BufferedOutputStream(socket.getOutputStream()));
+            DataInputStream in  = new DataInputStream(new BufferedInputStream(socket.getInputStream()));
 
             out.writeInt(MessageType.REQUEST_VOTE);
             args.write(out);
             out.flush();
 
-            DataInputStream in =
-                    new DataInputStream(socket.getInputStream());
+
 
             return RequestVoteReply.read(in);
 
@@ -77,15 +79,13 @@ public class TcpTransport implements Transport {
             socket.connect(address, CONNECT_TIMEOUT_MS);
             socket.setSoTimeout(READ_TIMEOUT_MS);
 
-            DataOutputStream out =
-                    new DataOutputStream(socket.getOutputStream());
+            socket.setTcpNoDelay(true);
+            DataOutputStream out = new DataOutputStream(new BufferedOutputStream(socket.getOutputStream()));
+            DataInputStream in  = new DataInputStream(new BufferedInputStream(socket.getInputStream()));
 
             out.writeInt(MessageType.APPEND_ENTRIES);
             args.write(out);
             out.flush();
-
-            DataInputStream in =
-                    new DataInputStream(socket.getInputStream());
 
             return AppendEntriesReply.read(in);
 
@@ -149,11 +149,9 @@ public class TcpTransport implements Transport {
 
             clientSocket.setSoTimeout(READ_TIMEOUT_MS);
 
-            DataInputStream in =
-                    new DataInputStream(clientSocket.getInputStream());
-
-            DataOutputStream out =
-                    new DataOutputStream(clientSocket.getOutputStream());
+            socket.setTcpNoDelay(true);
+            DataOutputStream out = new DataOutputStream(new BufferedOutputStream(socket.getOutputStream()));
+            DataInputStream in  = new DataInputStream(new BufferedInputStream(socket.getInputStream()));
 
             // Read the message type
             int messageType = in.readInt();
@@ -233,10 +231,19 @@ public class TcpTransport implements Transport {
                     }
                     break;
                 }
+                case MessageType.CLIENT_DUMP: {
+                node.dumpStore();
+                // Write status 0 to the client
+                out.writeInt(0);
+                out.flush();
+                break;
+
+            }
                 default:
                     throw new IOException(
                             "Unknown message type: " + messageType);
             }
+
 
             // Send the reply
             out.flush();

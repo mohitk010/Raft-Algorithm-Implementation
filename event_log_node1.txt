@@ -1,79 +1,2205 @@
-========== New run: node 1 started at 2026-12-04 12:22:04.651 ==========
-2026-12-04 12:22:04.841, node 1, term 1, CANDIDATE, Election timeout; became candidate
-2026-12-04 12:22:05.012, node 1, term 2, CANDIDATE, Election timeout; became candidate
-2026-12-04 12:22:05.186, node 1, term 3, CANDIDATE, Election timeout; became candidate
-2026-12-04 12:22:05.357, node 1, term 4, CANDIDATE, Election timeout; became candidate
-2026-12-04 12:22:05.573, node 1, term 5, CANDIDATE, Election timeout; became candidate
-2026-12-04 12:22:05.743, node 1, term 6, CANDIDATE, Election timeout; became candidate
-2026-12-04 12:22:06.042, node 1, term 7, CANDIDATE, Election timeout; became candidate
-2026-12-04 12:22:06.247, node 1, term 8, CANDIDATE, Election timeout; became candidate
-2026-12-04 12:22:06.464, node 1, term 9, CANDIDATE, Election timeout; became candidate
-2026-12-04 12:22:06.763, node 1, term 10, CANDIDATE, Election timeout; became candidate
-2026-12-04 12:22:06.770, node 1, term 10, CANDIDATE, Received vote from node 2 (2 of 3 needed)
-2026-12-04 12:22:06.972, node 1, term 11, FOLLOWER, Became follower
-2026-12-04 12:22:06.974, node 1, term 11, FOLLOWER, Voted for node 2
-2026-12-04 12:22:07.185, node 1, term 12, CANDIDATE, Election timeout; became candidate
-2026-12-04 12:22:07.190, node 1, term 12, CANDIDATE, Received vote from node 2 (2 of 3 needed)
-2026-12-04 12:22:07.408, node 1, term 13, FOLLOWER, Became follower
-2026-12-04 12:22:07.410, node 1, term 13, FOLLOWER, Voted for node 2
-2026-12-04 12:22:07.654, node 1, term 14, CANDIDATE, Election timeout; became candidate
-2026-12-04 12:22:07.659, node 1, term 14, CANDIDATE, Received vote from node 2 (2 of 3 needed)
-2026-12-04 12:22:07.877, node 1, term 15, FOLLOWER, Became follower
-2026-12-04 12:22:07.878, node 1, term 15, FOLLOWER, Voted for node 2
-2026-12-04 12:22:08.106, node 1, term 16, CANDIDATE, Election timeout; became candidate
-2026-12-04 12:22:08.263, node 1, term 17, CANDIDATE, Election timeout; became candidate
-2026-12-04 12:22:08.268, node 1, term 17, CANDIDATE, Received vote from node 2 (2 of 3 needed)
-2026-12-04 12:22:08.434, node 1, term 18, CANDIDATE, Election timeout; became candidate
-2026-12-04 12:22:08.439, node 1, term 18, CANDIDATE, Received vote from node 2 (2 of 3 needed)
-2026-12-04 12:22:08.442, node 1, term 18, CANDIDATE, Received vote from node 3 (3 of 3 needed)
-2026-12-04 12:22:08.442, node 1, term 18, LEADER, Became leader
-2026-12-04 12:22:22.841, node 1, term 3, LEADER, Commit index advanced to 18
-2026-12-04 12:22:25.257, node 1, term 3, LEADER, Commit index advanced to 18
-2026-12-04 12:22:27.278, node 1, term 3, LEADER, Commit index advanced to 18
-========== New run: node 1 started at 2026-12-04 12:23:11.465 ==========
-2026-12-04 12:23:11.537, node 1, term 19, FOLLOWER, Became follower
-2026-12-04 12:23:11.537, node 1, term 19, FOLLOWER, Received 1 entries from leader: 4
-2026-12-04 12:23:11.539, node 1, term 19, FOLLOWER, Commit index advanced to 4
-========== New run: node 1 started at 2026-12-04 12:26:29.210 ==========
-2026-12-04 12:26:29.457, node 1, term 1, CANDIDATE, Election timeout; became candidate
-2026-12-04 12:26:29.768, node 1, term 2, CANDIDATE, Election timeout; became candidate
-2026-12-04 12:26:29.924, node 1, term 3, CANDIDATE, Election timeout; became candidate
-2026-12-04 12:26:30.110, node 1, term 4, CANDIDATE, Election timeout; became candidate
-2026-12-04 12:26:30.346, node 1, term 5, CANDIDATE, Election timeout; became candidate
-2026-12-04 12:26:30.578, node 1, term 6, CANDIDATE, Election timeout; became candidate
-2026-12-04 12:26:30.844, node 1, term 7, CANDIDATE, Election timeout; became candidate
-2026-12-04 12:26:31.095, node 1, term 8, CANDIDATE, Election timeout; became candidate
-2026-12-04 12:26:31.362, node 1, term 9, CANDIDATE, Election timeout; became candidate
-2026-12-04 12:26:31.371, node 1, term 9, CANDIDATE, Received vote from node 2 (2 of 3 needed)
-2026-12-04 12:26:31.551, node 1, term 10, CANDIDATE, Election timeout; became candidate
-2026-12-04 12:26:31.558, node 1, term 10, CANDIDATE, Received vote from node 2 (2 of 3 needed)
-2026-12-04 12:26:31.755, node 1, term 11, CANDIDATE, Election timeout; became candidate
-2026-12-04 12:26:31.760, node 1, term 11, CANDIDATE, Received vote from node 2 (2 of 3 needed)
-2026-12-04 12:26:31.937, node 1, term 12, FOLLOWER, Became follower
-2026-12-04 12:26:31.939, node 1, term 12, FOLLOWER, Voted for node 2
-2026-12-04 12:26:32.201, node 1, term 13, FOLLOWER, Became follower
-2026-12-04 12:26:32.203, node 1, term 13, FOLLOWER, Voted for node 2
-2026-12-04 12:26:32.391, node 1, term 14, FOLLOWER, Became follower
-2026-12-04 12:26:32.393, node 1, term 14, FOLLOWER, Voted for node 2
-2026-12-04 12:26:32.603, node 1, term 15, CANDIDATE, Election timeout; became candidate
-2026-12-04 12:26:32.609, node 1, term 15, CANDIDATE, Received vote from node 2 (2 of 3 needed)
-2026-12-04 12:26:32.868, node 1, term 16, CANDIDATE, Election timeout; became candidate
-2026-12-04 12:26:32.873, node 1, term 16, CANDIDATE, Received vote from node 2 (2 of 3 needed)
-2026-12-04 12:26:33.045, node 1, term 17, FOLLOWER, Became follower
-2026-12-04 12:26:33.047, node 1, term 17, FOLLOWER, Voted for node 2
-2026-12-04 12:26:41.208, node 1, term 17, FOLLOWER, Received 1 entries from leader: 2
-2026-12-04 12:26:41.214, node 1, term 17, FOLLOWER, Received 1 entries from leader: 2
-2026-12-04 12:26:41.267, node 1, term 17, FOLLOWER, Commit index advanced to 1
-2026-12-04 12:26:42.946, node 1, term 17, FOLLOWER, Received 1 entries from leader: 2
-2026-12-04 12:26:42.961, node 1, term 17, FOLLOWER, Commit index advanced to 2
-2026-12-04 12:26:44.908, node 1, term 17, FOLLOWER, Received 1 entries from leader: 2
-2026-12-04 12:26:44.911, node 1, term 17, FOLLOWER, Received 1 entries from leader: 2
-2026-12-04 12:26:44.959, node 1, term 17, FOLLOWER, Commit index advanced to 3
-2026-12-04 12:26:49.724, node 1, term 18, FOLLOWER, Became follower
-2026-12-04 12:26:49.726, node 1, term 18, FOLLOWER, Voted for node 4
-2026-12-04 12:26:49.916, node 1, term 19, FOLLOWER, Became follower
-2026-12-04 12:26:49.918, node 1, term 19, FOLLOWER, Voted for node 4
-2026-12-04 12:26:53.474, node 1, term 19, FOLLOWER, Received 1 entries from leader: 4
-2026-12-04 12:26:53.486, node 1, term 19, FOLLOWER, Commit index advanced to 4
-2026-12-04 12:27:01.296, node 1, term 19, FOLLOWER, Received 1 entries from leader: 4
-2026-12-04 12:27:01.352, node 1, term 19, FOLLOWER, Commit index advanced to 5
+========== New run: node 1 started at 2026-12-04 15:47:16.529 ==========
+2026-12-04 15:47:16.728, node 1, term 1, FOLLOWER, Became follower
+2026-12-04 15:47:16.730, node 1, term 1, FOLLOWER, Voted for node 2
+2026-12-04 15:47:16.767, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:16.774, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:16.777, node 1, term 1, FOLLOWER, Commit index advanced to 1
+2026-12-04 15:47:16.781, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:16.783, node 1, term 1, FOLLOWER, Commit index advanced to 2
+2026-12-04 15:47:16.788, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:16.790, node 1, term 1, FOLLOWER, Commit index advanced to 3
+2026-12-04 15:47:16.795, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:16.797, node 1, term 1, FOLLOWER, Commit index advanced to 4
+2026-12-04 15:47:16.801, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:16.804, node 1, term 1, FOLLOWER, Commit index advanced to 5
+2026-12-04 15:47:16.807, node 1, term 1, FOLLOWER, Commit index advanced to 6
+2026-12-04 15:47:16.809, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:16.816, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:16.818, node 1, term 1, FOLLOWER, Commit index advanced to 7
+2026-12-04 15:47:16.823, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:16.825, node 1, term 1, FOLLOWER, Commit index advanced to 8
+2026-12-04 15:47:16.830, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:16.834, node 1, term 1, FOLLOWER, Commit index advanced to 9
+2026-12-04 15:47:16.838, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:16.842, node 1, term 1, FOLLOWER, Commit index advanced to 10
+2026-12-04 15:47:16.846, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:16.849, node 1, term 1, FOLLOWER, Commit index advanced to 11
+2026-12-04 15:47:16.851, node 1, term 1, FOLLOWER, Commit index advanced to 12
+2026-12-04 15:47:16.854, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:16.862, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:16.864, node 1, term 1, FOLLOWER, Commit index advanced to 13
+2026-12-04 15:47:16.869, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:16.872, node 1, term 1, FOLLOWER, Commit index advanced to 14
+2026-12-04 15:47:16.877, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:16.879, node 1, term 1, FOLLOWER, Commit index advanced to 15
+2026-12-04 15:47:16.884, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:16.886, node 1, term 1, FOLLOWER, Commit index advanced to 16
+2026-12-04 15:47:16.892, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:16.896, node 1, term 1, FOLLOWER, Commit index advanced to 17
+2026-12-04 15:47:16.902, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:16.905, node 1, term 1, FOLLOWER, Commit index advanced to 18
+2026-12-04 15:47:16.905, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:16.909, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:16.913, node 1, term 1, FOLLOWER, Commit index advanced to 19
+2026-12-04 15:47:16.919, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:16.923, node 1, term 1, FOLLOWER, Commit index advanced to 20
+2026-12-04 15:47:16.927, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:16.931, node 1, term 1, FOLLOWER, Commit index advanced to 21
+2026-12-04 15:47:16.936, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:16.939, node 1, term 1, FOLLOWER, Commit index advanced to 22
+2026-12-04 15:47:16.944, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:16.947, node 1, term 1, FOLLOWER, Commit index advanced to 23
+2026-12-04 15:47:16.952, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:16.956, node 1, term 1, FOLLOWER, Commit index advanced to 24
+2026-12-04 15:47:16.960, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:16.962, node 1, term 1, FOLLOWER, Commit index advanced to 25
+2026-12-04 15:47:16.964, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:16.967, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:16.970, node 1, term 1, FOLLOWER, Commit index advanced to 26
+2026-12-04 15:47:16.974, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:16.979, node 1, term 1, FOLLOWER, Commit index advanced to 27
+2026-12-04 15:47:16.982, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:16.985, node 1, term 1, FOLLOWER, Commit index advanced to 28
+2026-12-04 15:47:16.989, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:16.995, node 1, term 1, FOLLOWER, Commit index advanced to 29
+2026-12-04 15:47:16.997, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.001, node 1, term 1, FOLLOWER, Commit index advanced to 30
+2026-12-04 15:47:17.006, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.008, node 1, term 1, FOLLOWER, Commit index advanced to 31
+2026-12-04 15:47:17.010, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.013, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.017, node 1, term 1, FOLLOWER, Commit index advanced to 32
+2026-12-04 15:47:17.021, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.024, node 1, term 1, FOLLOWER, Commit index advanced to 33
+2026-12-04 15:47:17.029, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.031, node 1, term 1, FOLLOWER, Commit index advanced to 34
+2026-12-04 15:47:17.036, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.039, node 1, term 1, FOLLOWER, Commit index advanced to 35
+2026-12-04 15:47:17.043, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.046, node 1, term 1, FOLLOWER, Commit index advanced to 36
+2026-12-04 15:47:17.050, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.053, node 1, term 1, FOLLOWER, Commit index advanced to 37
+2026-12-04 15:47:17.054, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.058, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.061, node 1, term 1, FOLLOWER, Commit index advanced to 38
+2026-12-04 15:47:17.066, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.069, node 1, term 1, FOLLOWER, Commit index advanced to 39
+2026-12-04 15:47:17.074, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.078, node 1, term 1, FOLLOWER, Commit index advanced to 40
+2026-12-04 15:47:17.083, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.085, node 1, term 1, FOLLOWER, Commit index advanced to 41
+2026-12-04 15:47:17.091, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.094, node 1, term 1, FOLLOWER, Commit index advanced to 42
+2026-12-04 15:47:17.100, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.102, node 1, term 1, FOLLOWER, Commit index advanced to 43
+2026-12-04 15:47:17.103, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.107, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.111, node 1, term 1, FOLLOWER, Commit index advanced to 44
+2026-12-04 15:47:17.115, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.121, node 1, term 1, FOLLOWER, Commit index advanced to 45
+2026-12-04 15:47:17.124, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.127, node 1, term 1, FOLLOWER, Commit index advanced to 46
+2026-12-04 15:47:17.132, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.138, node 1, term 1, FOLLOWER, Commit index advanced to 47
+2026-12-04 15:47:17.143, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.147, node 1, term 1, FOLLOWER, Commit index advanced to 48
+2026-12-04 15:47:17.147, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.154, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.156, node 1, term 1, FOLLOWER, Commit index advanced to 49
+2026-12-04 15:47:17.162, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.164, node 1, term 1, FOLLOWER, Commit index advanced to 50
+2026-12-04 15:47:17.170, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.172, node 1, term 1, FOLLOWER, Commit index advanced to 51
+2026-12-04 15:47:17.177, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.179, node 1, term 1, FOLLOWER, Commit index advanced to 52
+2026-12-04 15:47:17.187, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.190, node 1, term 1, FOLLOWER, Commit index advanced to 53
+2026-12-04 15:47:17.196, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.198, node 1, term 1, FOLLOWER, Commit index advanced to 54
+2026-12-04 15:47:17.205, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.207, node 1, term 1, FOLLOWER, Commit index advanced to 55
+2026-12-04 15:47:17.214, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.217, node 1, term 1, FOLLOWER, Commit index advanced to 56
+2026-12-04 15:47:17.226, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.229, node 1, term 1, FOLLOWER, Commit index advanced to 57
+2026-12-04 15:47:17.235, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.237, node 1, term 1, FOLLOWER, Commit index advanced to 58
+2026-12-04 15:47:17.246, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.248, node 1, term 1, FOLLOWER, Commit index advanced to 59
+2026-12-04 15:47:17.256, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.260, node 1, term 1, FOLLOWER, Commit index advanced to 60
+2026-12-04 15:47:17.260, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.265, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.269, node 1, term 1, FOLLOWER, Commit index advanced to 61
+2026-12-04 15:47:17.274, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.278, node 1, term 1, FOLLOWER, Commit index advanced to 62
+2026-12-04 15:47:17.284, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.289, node 1, term 1, FOLLOWER, Commit index advanced to 63
+2026-12-04 15:47:17.294, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.297, node 1, term 1, FOLLOWER, Commit index advanced to 64
+2026-12-04 15:47:17.303, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.306, node 1, term 1, FOLLOWER, Commit index advanced to 65
+2026-12-04 15:47:17.306, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.311, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.315, node 1, term 1, FOLLOWER, Commit index advanced to 66
+2026-12-04 15:47:17.320, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.324, node 1, term 1, FOLLOWER, Commit index advanced to 67
+2026-12-04 15:47:17.337, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.340, node 1, term 1, FOLLOWER, Commit index advanced to 68
+2026-12-04 15:47:17.344, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.352, node 1, term 1, FOLLOWER, Commit index advanced to 69
+2026-12-04 15:47:17.352, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.355, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.358, node 1, term 1, FOLLOWER, Commit index advanced to 70
+2026-12-04 15:47:17.364, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.366, node 1, term 1, FOLLOWER, Commit index advanced to 71
+2026-12-04 15:47:17.371, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.375, node 1, term 1, FOLLOWER, Commit index advanced to 72
+2026-12-04 15:47:17.380, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.383, node 1, term 1, FOLLOWER, Commit index advanced to 73
+2026-12-04 15:47:17.389, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.393, node 1, term 1, FOLLOWER, Commit index advanced to 74
+2026-12-04 15:47:17.397, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.401, node 1, term 1, FOLLOWER, Commit index advanced to 75
+2026-12-04 15:47:17.405, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.408, node 1, term 1, FOLLOWER, Commit index advanced to 76
+2026-12-04 15:47:17.409, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.413, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.417, node 1, term 1, FOLLOWER, Commit index advanced to 77
+2026-12-04 15:47:17.422, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.424, node 1, term 1, FOLLOWER, Commit index advanced to 78
+2026-12-04 15:47:17.430, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.434, node 1, term 1, FOLLOWER, Commit index advanced to 79
+2026-12-04 15:47:17.439, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.442, node 1, term 1, FOLLOWER, Commit index advanced to 80
+2026-12-04 15:47:17.447, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.451, node 1, term 1, FOLLOWER, Commit index advanced to 81
+2026-12-04 15:47:17.455, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.458, node 1, term 1, FOLLOWER, Commit index advanced to 82
+2026-12-04 15:47:17.458, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.464, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.467, node 1, term 1, FOLLOWER, Commit index advanced to 83
+2026-12-04 15:47:17.472, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.476, node 1, term 1, FOLLOWER, Commit index advanced to 84
+2026-12-04 15:47:17.481, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.483, node 1, term 1, FOLLOWER, Commit index advanced to 85
+2026-12-04 15:47:17.488, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.492, node 1, term 1, FOLLOWER, Commit index advanced to 86
+2026-12-04 15:47:17.496, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.500, node 1, term 1, FOLLOWER, Commit index advanced to 87
+2026-12-04 15:47:17.502, node 1, term 1, FOLLOWER, Commit index advanced to 88
+2026-12-04 15:47:17.506, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.518, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.519, node 1, term 1, FOLLOWER, Commit index advanced to 89
+2026-12-04 15:47:17.521, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.525, node 1, term 1, FOLLOWER, Commit index advanced to 90
+2026-12-04 15:47:17.529, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.531, node 1, term 1, FOLLOWER, Commit index advanced to 91
+2026-12-04 15:47:17.537, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.539, node 1, term 1, FOLLOWER, Commit index advanced to 92
+2026-12-04 15:47:17.544, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.547, node 1, term 1, FOLLOWER, Commit index advanced to 93
+2026-12-04 15:47:17.549, node 1, term 1, FOLLOWER, Commit index advanced to 94
+2026-12-04 15:47:17.551, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.558, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.566, node 1, term 1, FOLLOWER, Commit index advanced to 95
+2026-12-04 15:47:17.567, node 1, term 1, FOLLOWER, Received 2 entries from leader: 2
+2026-12-04 15:47:17.571, node 1, term 1, FOLLOWER, Commit index advanced to 96
+2026-12-04 15:47:17.575, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.580, node 1, term 1, FOLLOWER, Commit index advanced to 97
+2026-12-04 15:47:17.584, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.588, node 1, term 1, FOLLOWER, Commit index advanced to 98
+2026-12-04 15:47:17.592, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.598, node 1, term 1, FOLLOWER, Commit index advanced to 99
+2026-12-04 15:47:17.599, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.602, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.608, node 1, term 1, FOLLOWER, Commit index advanced to 100
+2026-12-04 15:47:17.613, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.616, node 1, term 1, FOLLOWER, Commit index advanced to 101
+2026-12-04 15:47:17.621, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.625, node 1, term 1, FOLLOWER, Commit index advanced to 102
+2026-12-04 15:47:17.631, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.634, node 1, term 1, FOLLOWER, Commit index advanced to 103
+2026-12-04 15:47:17.639, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.641, node 1, term 1, FOLLOWER, Commit index advanced to 104
+2026-12-04 15:47:17.647, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.651, node 1, term 1, FOLLOWER, Commit index advanced to 105
+2026-12-04 15:47:17.655, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.660, node 1, term 1, FOLLOWER, Commit index advanced to 106
+2026-12-04 15:47:17.661, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.666, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.669, node 1, term 1, FOLLOWER, Commit index advanced to 107
+2026-12-04 15:47:17.674, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.677, node 1, term 1, FOLLOWER, Commit index advanced to 108
+2026-12-04 15:47:17.683, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.685, node 1, term 1, FOLLOWER, Commit index advanced to 109
+2026-12-04 15:47:17.690, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.693, node 1, term 1, FOLLOWER, Commit index advanced to 110
+2026-12-04 15:47:17.699, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.702, node 1, term 1, FOLLOWER, Commit index advanced to 111
+2026-12-04 15:47:17.704, node 1, term 1, FOLLOWER, Commit index advanced to 112
+2026-12-04 15:47:17.706, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.714, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.717, node 1, term 1, FOLLOWER, Commit index advanced to 113
+2026-12-04 15:47:17.722, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.727, node 1, term 1, FOLLOWER, Commit index advanced to 114
+2026-12-04 15:47:17.730, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.733, node 1, term 1, FOLLOWER, Commit index advanced to 115
+2026-12-04 15:47:17.739, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.743, node 1, term 1, FOLLOWER, Commit index advanced to 116
+2026-12-04 15:47:17.747, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.757, node 1, term 1, FOLLOWER, Commit index advanced to 117
+2026-12-04 15:47:17.758, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.758, node 1, term 1, FOLLOWER, Commit index advanced to 118
+2026-12-04 15:47:17.760, node 1, term 1, FOLLOWER, Received 2 entries from leader: 2
+2026-12-04 15:47:17.778, node 1, term 1, FOLLOWER, Received 2 entries from leader: 2
+2026-12-04 15:47:17.780, node 1, term 1, FOLLOWER, Commit index advanced to 119
+2026-12-04 15:47:17.781, node 1, term 1, FOLLOWER, Received 3 entries from leader: 2
+2026-12-04 15:47:17.783, node 1, term 1, FOLLOWER, Commit index advanced to 121
+2026-12-04 15:47:17.783, node 1, term 1, FOLLOWER, Received 3 entries from leader: 2
+2026-12-04 15:47:17.789, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.793, node 1, term 1, FOLLOWER, Commit index advanced to 122
+2026-12-04 15:47:17.797, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.800, node 1, term 1, FOLLOWER, Commit index advanced to 123
+2026-12-04 15:47:17.803, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.807, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.811, node 1, term 1, FOLLOWER, Commit index advanced to 124
+2026-12-04 15:47:17.816, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.820, node 1, term 1, FOLLOWER, Commit index advanced to 125
+2026-12-04 15:47:17.825, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.828, node 1, term 1, FOLLOWER, Commit index advanced to 126
+2026-12-04 15:47:17.832, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.836, node 1, term 1, FOLLOWER, Commit index advanced to 127
+2026-12-04 15:47:17.841, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.843, node 1, term 1, FOLLOWER, Commit index advanced to 128
+2026-12-04 15:47:17.845, node 1, term 1, FOLLOWER, Commit index advanced to 129
+2026-12-04 15:47:17.849, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.858, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.861, node 1, term 1, FOLLOWER, Commit index advanced to 130
+2026-12-04 15:47:17.866, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.871, node 1, term 1, FOLLOWER, Commit index advanced to 131
+2026-12-04 15:47:17.874, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.877, node 1, term 1, FOLLOWER, Commit index advanced to 132
+2026-12-04 15:47:17.883, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.887, node 1, term 1, FOLLOWER, Commit index advanced to 133
+2026-12-04 15:47:17.892, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.897, node 1, term 1, FOLLOWER, Commit index advanced to 134
+2026-12-04 15:47:17.902, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.905, node 1, term 1, FOLLOWER, Commit index advanced to 135
+2026-12-04 15:47:17.907, node 1, term 1, FOLLOWER, Commit index advanced to 136
+2026-12-04 15:47:17.910, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.918, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.922, node 1, term 1, FOLLOWER, Commit index advanced to 137
+2026-12-04 15:47:17.928, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.933, node 1, term 1, FOLLOWER, Commit index advanced to 138
+2026-12-04 15:47:17.937, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.941, node 1, term 1, FOLLOWER, Commit index advanced to 139
+2026-12-04 15:47:17.945, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.951, node 1, term 1, FOLLOWER, Commit index advanced to 140
+2026-12-04 15:47:17.954, node 1, term 1, FOLLOWER, Commit index advanced to 141
+2026-12-04 15:47:17.957, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.971, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.981, node 1, term 1, FOLLOWER, Commit index advanced to 142
+2026-12-04 15:47:17.981, node 1, term 1, FOLLOWER, Received 2 entries from leader: 2
+2026-12-04 15:47:17.984, node 1, term 1, FOLLOWER, Commit index advanced to 143
+2026-12-04 15:47:17.988, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:17.991, node 1, term 1, FOLLOWER, Commit index advanced to 144
+2026-12-04 15:47:17.998, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.022, node 1, term 1, FOLLOWER, Commit index advanced to 145
+2026-12-04 15:47:18.023, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.026, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.034, node 1, term 1, FOLLOWER, Commit index advanced to 146
+2026-12-04 15:47:18.035, node 1, term 1, FOLLOWER, Received 2 entries from leader: 2
+2026-12-04 15:47:18.037, node 1, term 1, FOLLOWER, Commit index advanced to 147
+2026-12-04 15:47:18.049, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.052, node 1, term 1, FOLLOWER, Commit index advanced to 148
+2026-12-04 15:47:18.052, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.055, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.059, node 1, term 1, FOLLOWER, Commit index advanced to 149
+2026-12-04 15:47:18.065, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.069, node 1, term 1, FOLLOWER, Commit index advanced to 150
+2026-12-04 15:47:18.074, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.076, node 1, term 1, FOLLOWER, Commit index advanced to 151
+2026-12-04 15:47:18.081, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.084, node 1, term 1, FOLLOWER, Commit index advanced to 152
+2026-12-04 15:47:18.090, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.093, node 1, term 1, FOLLOWER, Commit index advanced to 153
+2026-12-04 15:47:18.098, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.102, node 1, term 1, FOLLOWER, Commit index advanced to 154
+2026-12-04 15:47:18.107, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.109, node 1, term 1, FOLLOWER, Commit index advanced to 155
+2026-12-04 15:47:18.111, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.114, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.118, node 1, term 1, FOLLOWER, Commit index advanced to 156
+2026-12-04 15:47:18.122, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.128, node 1, term 1, FOLLOWER, Commit index advanced to 157
+2026-12-04 15:47:18.131, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.135, node 1, term 1, FOLLOWER, Commit index advanced to 158
+2026-12-04 15:47:18.142, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.146, node 1, term 1, FOLLOWER, Commit index advanced to 159
+2026-12-04 15:47:18.152, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.155, node 1, term 1, FOLLOWER, Commit index advanced to 160
+2026-12-04 15:47:18.159, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.162, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.168, node 1, term 1, FOLLOWER, Commit index advanced to 161
+2026-12-04 15:47:18.174, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.176, node 1, term 1, FOLLOWER, Commit index advanced to 162
+2026-12-04 15:47:18.181, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.184, node 1, term 1, FOLLOWER, Commit index advanced to 163
+2026-12-04 15:47:18.189, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.192, node 1, term 1, FOLLOWER, Commit index advanced to 164
+2026-12-04 15:47:18.197, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.200, node 1, term 1, FOLLOWER, Commit index advanced to 165
+2026-12-04 15:47:18.201, node 1, term 1, FOLLOWER, Commit index advanced to 166
+2026-12-04 15:47:18.205, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.214, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.217, node 1, term 1, FOLLOWER, Commit index advanced to 167
+2026-12-04 15:47:18.222, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.224, node 1, term 1, FOLLOWER, Commit index advanced to 168
+2026-12-04 15:47:18.230, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.232, node 1, term 1, FOLLOWER, Commit index advanced to 169
+2026-12-04 15:47:18.238, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.240, node 1, term 1, FOLLOWER, Commit index advanced to 170
+2026-12-04 15:47:18.245, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.249, node 1, term 1, FOLLOWER, Commit index advanced to 171
+2026-12-04 15:47:18.249, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.253, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.255, node 1, term 1, FOLLOWER, Commit index advanced to 172
+2026-12-04 15:47:18.262, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.266, node 1, term 1, FOLLOWER, Commit index advanced to 173
+2026-12-04 15:47:18.272, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.277, node 1, term 1, FOLLOWER, Commit index advanced to 174
+2026-12-04 15:47:18.282, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.288, node 1, term 1, FOLLOWER, Commit index advanced to 175
+2026-12-04 15:47:18.294, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.299, node 1, term 1, FOLLOWER, Commit index advanced to 176
+2026-12-04 15:47:18.299, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.304, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.306, node 1, term 1, FOLLOWER, Commit index advanced to 177
+2026-12-04 15:47:18.313, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.317, node 1, term 1, FOLLOWER, Commit index advanced to 178
+2026-12-04 15:47:18.322, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.329, node 1, term 1, FOLLOWER, Commit index advanced to 179
+2026-12-04 15:47:18.333, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.337, node 1, term 1, FOLLOWER, Commit index advanced to 180
+2026-12-04 15:47:18.342, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.346, node 1, term 1, FOLLOWER, Commit index advanced to 181
+2026-12-04 15:47:18.352, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.355, node 1, term 1, FOLLOWER, Commit index advanced to 182
+2026-12-04 15:47:18.361, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.364, node 1, term 1, FOLLOWER, Commit index advanced to 183
+2026-12-04 15:47:18.365, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.369, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.372, node 1, term 1, FOLLOWER, Commit index advanced to 184
+2026-12-04 15:47:18.376, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.381, node 1, term 1, FOLLOWER, Commit index advanced to 185
+2026-12-04 15:47:18.386, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.389, node 1, term 1, FOLLOWER, Commit index advanced to 186
+2026-12-04 15:47:18.394, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.398, node 1, term 1, FOLLOWER, Commit index advanced to 187
+2026-12-04 15:47:18.404, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.407, node 1, term 1, FOLLOWER, Commit index advanced to 188
+2026-12-04 15:47:18.408, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.412, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.417, node 1, term 1, FOLLOWER, Commit index advanced to 189
+2026-12-04 15:47:18.425, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.431, node 1, term 1, FOLLOWER, Commit index advanced to 190
+2026-12-04 15:47:18.434, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.438, node 1, term 1, FOLLOWER, Commit index advanced to 191
+2026-12-04 15:47:18.444, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.447, node 1, term 1, FOLLOWER, Commit index advanced to 192
+2026-12-04 15:47:18.453, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.457, node 1, term 1, FOLLOWER, Commit index advanced to 193
+2026-12-04 15:47:18.457, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.461, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.465, node 1, term 1, FOLLOWER, Commit index advanced to 194
+2026-12-04 15:47:18.470, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.473, node 1, term 1, FOLLOWER, Commit index advanced to 195
+2026-12-04 15:47:18.478, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.482, node 1, term 1, FOLLOWER, Commit index advanced to 196
+2026-12-04 15:47:18.487, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.489, node 1, term 1, FOLLOWER, Commit index advanced to 197
+2026-12-04 15:47:18.495, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.501, node 1, term 1, FOLLOWER, Commit index advanced to 198
+2026-12-04 15:47:18.501, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.504, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.507, node 1, term 1, FOLLOWER, Commit index advanced to 199
+2026-12-04 15:47:18.512, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.515, node 1, term 1, FOLLOWER, Commit index advanced to 200
+2026-12-04 15:47:18.522, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.525, node 1, term 1, FOLLOWER, Commit index advanced to 201
+2026-12-04 15:47:18.529, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.532, node 1, term 1, FOLLOWER, Commit index advanced to 202
+2026-12-04 15:47:18.537, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.540, node 1, term 1, FOLLOWER, Commit index advanced to 203
+2026-12-04 15:47:18.545, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.549, node 1, term 1, FOLLOWER, Commit index advanced to 204
+2026-12-04 15:47:18.549, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.554, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.558, node 1, term 1, FOLLOWER, Commit index advanced to 205
+2026-12-04 15:47:18.562, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.566, node 1, term 1, FOLLOWER, Commit index advanced to 206
+2026-12-04 15:47:18.570, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.573, node 1, term 1, FOLLOWER, Commit index advanced to 207
+2026-12-04 15:47:18.579, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.582, node 1, term 1, FOLLOWER, Commit index advanced to 208
+2026-12-04 15:47:18.587, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.590, node 1, term 1, FOLLOWER, Commit index advanced to 209
+2026-12-04 15:47:18.595, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.599, node 1, term 1, FOLLOWER, Commit index advanced to 210
+2026-12-04 15:47:18.604, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.609, node 1, term 1, FOLLOWER, Commit index advanced to 211
+2026-12-04 15:47:18.611, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.614, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.619, node 1, term 1, FOLLOWER, Commit index advanced to 212
+2026-12-04 15:47:18.625, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.629, node 1, term 1, FOLLOWER, Commit index advanced to 213
+2026-12-04 15:47:18.634, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.638, node 1, term 1, FOLLOWER, Commit index advanced to 214
+2026-12-04 15:47:18.643, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.645, node 1, term 1, FOLLOWER, Commit index advanced to 215
+2026-12-04 15:47:18.651, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.656, node 1, term 1, FOLLOWER, Commit index advanced to 216
+2026-12-04 15:47:18.658, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.662, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.665, node 1, term 1, FOLLOWER, Commit index advanced to 217
+2026-12-04 15:47:18.670, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.672, node 1, term 1, FOLLOWER, Commit index advanced to 218
+2026-12-04 15:47:18.676, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.679, node 1, term 1, FOLLOWER, Commit index advanced to 219
+2026-12-04 15:47:18.685, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.688, node 1, term 1, FOLLOWER, Commit index advanced to 220
+2026-12-04 15:47:18.692, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.695, node 1, term 1, FOLLOWER, Commit index advanced to 221
+2026-12-04 15:47:18.701, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.704, node 1, term 1, FOLLOWER, Commit index advanced to 222
+2026-12-04 15:47:18.704, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.708, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.712, node 1, term 1, FOLLOWER, Commit index advanced to 223
+2026-12-04 15:47:18.718, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.721, node 1, term 1, FOLLOWER, Commit index advanced to 224
+2026-12-04 15:47:18.727, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.731, node 1, term 1, FOLLOWER, Commit index advanced to 225
+2026-12-04 15:47:18.735, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.738, node 1, term 1, FOLLOWER, Commit index advanced to 226
+2026-12-04 15:47:18.743, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.749, node 1, term 1, FOLLOWER, Commit index advanced to 227
+2026-12-04 15:47:18.750, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.755, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.757, node 1, term 1, FOLLOWER, Commit index advanced to 228
+2026-12-04 15:47:18.763, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.766, node 1, term 1, FOLLOWER, Commit index advanced to 229
+2026-12-04 15:47:18.771, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.774, node 1, term 1, FOLLOWER, Commit index advanced to 230
+2026-12-04 15:47:18.779, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.781, node 1, term 1, FOLLOWER, Commit index advanced to 231
+2026-12-04 15:47:18.787, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.790, node 1, term 1, FOLLOWER, Commit index advanced to 232
+2026-12-04 15:47:18.795, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.798, node 1, term 1, FOLLOWER, Commit index advanced to 233
+2026-12-04 15:47:18.803, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.807, node 1, term 1, FOLLOWER, Commit index advanced to 234
+2026-12-04 15:47:18.808, node 1, term 1, FOLLOWER, Commit index advanced to 235
+2026-12-04 15:47:18.811, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.819, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.822, node 1, term 1, FOLLOWER, Commit index advanced to 236
+2026-12-04 15:47:18.827, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.831, node 1, term 1, FOLLOWER, Commit index advanced to 237
+2026-12-04 15:47:18.836, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.840, node 1, term 1, FOLLOWER, Commit index advanced to 238
+2026-12-04 15:47:18.844, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.848, node 1, term 1, FOLLOWER, Commit index advanced to 239
+2026-12-04 15:47:18.854, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.857, node 1, term 1, FOLLOWER, Commit index advanced to 240
+2026-12-04 15:47:18.858, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.864, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.867, node 1, term 1, FOLLOWER, Commit index advanced to 241
+2026-12-04 15:47:18.871, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.874, node 1, term 1, FOLLOWER, Commit index advanced to 242
+2026-12-04 15:47:18.879, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.883, node 1, term 1, FOLLOWER, Commit index advanced to 243
+2026-12-04 15:47:18.888, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.891, node 1, term 1, FOLLOWER, Commit index advanced to 244
+2026-12-04 15:47:18.896, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.901, node 1, term 1, FOLLOWER, Commit index advanced to 245
+2026-12-04 15:47:18.902, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.905, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.909, node 1, term 1, FOLLOWER, Commit index advanced to 246
+2026-12-04 15:47:18.914, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.918, node 1, term 1, FOLLOWER, Commit index advanced to 247
+2026-12-04 15:47:18.923, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.927, node 1, term 1, FOLLOWER, Commit index advanced to 248
+2026-12-04 15:47:18.932, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.939, node 1, term 1, FOLLOWER, Commit index advanced to 249
+2026-12-04 15:47:18.944, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.948, node 1, term 1, FOLLOWER, Commit index advanced to 250
+2026-12-04 15:47:18.949, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.953, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.956, node 1, term 1, FOLLOWER, Commit index advanced to 251
+2026-12-04 15:47:18.961, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.967, node 1, term 1, FOLLOWER, Commit index advanced to 252
+2026-12-04 15:47:18.971, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.974, node 1, term 1, FOLLOWER, Commit index advanced to 253
+2026-12-04 15:47:18.987, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:18.996, node 1, term 1, FOLLOWER, Commit index advanced to 254
+2026-12-04 15:47:18.997, node 1, term 1, FOLLOWER, Commit index advanced to 255
+2026-12-04 15:47:19.008, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.017, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.019, node 1, term 1, FOLLOWER, Commit index advanced to 256
+2026-12-04 15:47:19.025, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.028, node 1, term 1, FOLLOWER, Commit index advanced to 257
+2026-12-04 15:47:19.033, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.037, node 1, term 1, FOLLOWER, Commit index advanced to 258
+2026-12-04 15:47:19.042, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.045, node 1, term 1, FOLLOWER, Commit index advanced to 259
+2026-12-04 15:47:19.050, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.052, node 1, term 1, FOLLOWER, Commit index advanced to 260
+2026-12-04 15:47:19.058, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.061, node 1, term 1, FOLLOWER, Commit index advanced to 261
+2026-12-04 15:47:19.061, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.066, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.069, node 1, term 1, FOLLOWER, Commit index advanced to 262
+2026-12-04 15:47:19.074, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.078, node 1, term 1, FOLLOWER, Commit index advanced to 263
+2026-12-04 15:47:19.083, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.087, node 1, term 1, FOLLOWER, Commit index advanced to 264
+2026-12-04 15:47:19.092, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.095, node 1, term 1, FOLLOWER, Commit index advanced to 265
+2026-12-04 15:47:19.100, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.103, node 1, term 1, FOLLOWER, Commit index advanced to 266
+2026-12-04 15:47:19.104, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.110, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.115, node 1, term 1, FOLLOWER, Commit index advanced to 267
+2026-12-04 15:47:19.120, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.123, node 1, term 1, FOLLOWER, Commit index advanced to 268
+2026-12-04 15:47:19.127, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.130, node 1, term 1, FOLLOWER, Commit index advanced to 269
+2026-12-04 15:47:19.135, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.139, node 1, term 1, FOLLOWER, Commit index advanced to 270
+2026-12-04 15:47:19.143, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.147, node 1, term 1, FOLLOWER, Commit index advanced to 271
+2026-12-04 15:47:19.152, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.156, node 1, term 1, FOLLOWER, Commit index advanced to 272
+2026-12-04 15:47:19.156, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.161, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.164, node 1, term 1, FOLLOWER, Commit index advanced to 273
+2026-12-04 15:47:19.169, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.174, node 1, term 1, FOLLOWER, Commit index advanced to 274
+2026-12-04 15:47:19.178, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.182, node 1, term 1, FOLLOWER, Commit index advanced to 275
+2026-12-04 15:47:19.187, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.191, node 1, term 1, FOLLOWER, Commit index advanced to 276
+2026-12-04 15:47:19.196, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.201, node 1, term 1, FOLLOWER, Commit index advanced to 277
+2026-12-04 15:47:19.201, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.205, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.210, node 1, term 1, FOLLOWER, Commit index advanced to 278
+2026-12-04 15:47:19.215, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.219, node 1, term 1, FOLLOWER, Commit index advanced to 279
+2026-12-04 15:47:19.225, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.228, node 1, term 1, FOLLOWER, Commit index advanced to 280
+2026-12-04 15:47:19.233, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.236, node 1, term 1, FOLLOWER, Commit index advanced to 281
+2026-12-04 15:47:19.242, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.245, node 1, term 1, FOLLOWER, Commit index advanced to 282
+2026-12-04 15:47:19.250, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.254, node 1, term 1, FOLLOWER, Commit index advanced to 283
+2026-12-04 15:47:19.259, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.262, node 1, term 1, FOLLOWER, Commit index advanced to 284
+2026-12-04 15:47:19.262, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.267, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.271, node 1, term 1, FOLLOWER, Commit index advanced to 285
+2026-12-04 15:47:19.277, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.280, node 1, term 1, FOLLOWER, Commit index advanced to 286
+2026-12-04 15:47:19.285, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.290, node 1, term 1, FOLLOWER, Commit index advanced to 287
+2026-12-04 15:47:19.293, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.297, node 1, term 1, FOLLOWER, Commit index advanced to 288
+2026-12-04 15:47:19.302, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.305, node 1, term 1, FOLLOWER, Commit index advanced to 289
+2026-12-04 15:47:19.306, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.310, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.313, node 1, term 1, FOLLOWER, Commit index advanced to 290
+2026-12-04 15:47:19.318, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.321, node 1, term 1, FOLLOWER, Commit index advanced to 291
+2026-12-04 15:47:19.326, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.330, node 1, term 1, FOLLOWER, Commit index advanced to 292
+2026-12-04 15:47:19.334, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.338, node 1, term 1, FOLLOWER, Commit index advanced to 293
+2026-12-04 15:47:19.342, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.345, node 1, term 1, FOLLOWER, Commit index advanced to 294
+2026-12-04 15:47:19.349, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.354, node 1, term 1, FOLLOWER, Commit index advanced to 295
+2026-12-04 15:47:19.354, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.354, node 1, term 1, FOLLOWER, Commit index advanced to 296
+2026-12-04 15:47:19.357, node 1, term 1, FOLLOWER, Received 2 entries from leader: 2
+2026-12-04 15:47:19.365, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.383, node 1, term 1, FOLLOWER, Commit index advanced to 297
+2026-12-04 15:47:19.384, node 1, term 1, FOLLOWER, Received 2 entries from leader: 2
+2026-12-04 15:47:19.387, node 1, term 1, FOLLOWER, Commit index advanced to 298
+2026-12-04 15:47:19.392, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.395, node 1, term 1, FOLLOWER, Commit index advanced to 299
+2026-12-04 15:47:19.400, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.404, node 1, term 1, FOLLOWER, Commit index advanced to 300
+2026-12-04 15:47:19.404, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.409, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.412, node 1, term 1, FOLLOWER, Commit index advanced to 301
+2026-12-04 15:47:19.418, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.422, node 1, term 1, FOLLOWER, Commit index advanced to 302
+2026-12-04 15:47:19.426, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.429, node 1, term 1, FOLLOWER, Commit index advanced to 303
+2026-12-04 15:47:19.437, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.440, node 1, term 1, FOLLOWER, Commit index advanced to 304
+2026-12-04 15:47:19.445, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.448, node 1, term 1, FOLLOWER, Commit index advanced to 305
+2026-12-04 15:47:19.448, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.452, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.455, node 1, term 1, FOLLOWER, Commit index advanced to 306
+2026-12-04 15:47:19.461, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.465, node 1, term 1, FOLLOWER, Commit index advanced to 307
+2026-12-04 15:47:19.469, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.473, node 1, term 1, FOLLOWER, Commit index advanced to 308
+2026-12-04 15:47:19.478, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.480, node 1, term 1, FOLLOWER, Commit index advanced to 309
+2026-12-04 15:47:19.485, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.489, node 1, term 1, FOLLOWER, Commit index advanced to 310
+2026-12-04 15:47:19.493, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.497, node 1, term 1, FOLLOWER, Commit index advanced to 311
+2026-12-04 15:47:19.501, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.504, node 1, term 1, FOLLOWER, Commit index advanced to 312
+2026-12-04 15:47:19.508, node 1, term 1, FOLLOWER, Commit index advanced to 313
+2026-12-04 15:47:19.511, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.519, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.523, node 1, term 1, FOLLOWER, Commit index advanced to 314
+2026-12-04 15:47:19.529, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.533, node 1, term 1, FOLLOWER, Commit index advanced to 315
+2026-12-04 15:47:19.539, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.542, node 1, term 1, FOLLOWER, Commit index advanced to 316
+2026-12-04 15:47:19.549, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.553, node 1, term 1, FOLLOWER, Commit index advanced to 317
+2026-12-04 15:47:19.555, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.559, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.562, node 1, term 1, FOLLOWER, Commit index advanced to 318
+2026-12-04 15:47:19.567, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.572, node 1, term 1, FOLLOWER, Commit index advanced to 319
+2026-12-04 15:47:19.577, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.581, node 1, term 1, FOLLOWER, Commit index advanced to 320
+2026-12-04 15:47:19.587, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.590, node 1, term 1, FOLLOWER, Commit index advanced to 321
+2026-12-04 15:47:19.595, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.598, node 1, term 1, FOLLOWER, Commit index advanced to 322
+2026-12-04 15:47:19.601, node 1, term 1, FOLLOWER, Commit index advanced to 323
+2026-12-04 15:47:19.606, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.614, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.617, node 1, term 1, FOLLOWER, Commit index advanced to 324
+2026-12-04 15:47:19.624, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.627, node 1, term 1, FOLLOWER, Commit index advanced to 325
+2026-12-04 15:47:19.632, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.635, node 1, term 1, FOLLOWER, Commit index advanced to 326
+2026-12-04 15:47:19.641, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.643, node 1, term 1, FOLLOWER, Commit index advanced to 327
+2026-12-04 15:47:19.649, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.651, node 1, term 1, FOLLOWER, Commit index advanced to 328
+2026-12-04 15:47:19.651, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.656, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.660, node 1, term 1, FOLLOWER, Commit index advanced to 329
+2026-12-04 15:47:19.677, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.682, node 1, term 1, FOLLOWER, Commit index advanced to 330
+2026-12-04 15:47:19.692, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.718, node 1, term 1, FOLLOWER, Commit index advanced to 331
+2026-12-04 15:47:19.721, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.725, node 1, term 1, FOLLOWER, Commit index advanced to 332
+2026-12-04 15:47:19.732, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.742, node 1, term 1, FOLLOWER, Commit index advanced to 333
+2026-12-04 15:47:19.742, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.742, node 1, term 1, FOLLOWER, Commit index advanced to 334
+2026-12-04 15:47:19.742, node 1, term 1, FOLLOWER, Received 2 entries from leader: 2
+2026-12-04 15:47:19.748, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.752, node 1, term 1, FOLLOWER, Commit index advanced to 335
+2026-12-04 15:47:19.756, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.759, node 1, term 1, FOLLOWER, Commit index advanced to 336
+2026-12-04 15:47:19.760, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.765, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.768, node 1, term 1, FOLLOWER, Commit index advanced to 337
+2026-12-04 15:47:19.773, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.775, node 1, term 1, FOLLOWER, Commit index advanced to 338
+2026-12-04 15:47:19.781, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.785, node 1, term 1, FOLLOWER, Commit index advanced to 339
+2026-12-04 15:47:19.789, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.791, node 1, term 1, FOLLOWER, Commit index advanced to 340
+2026-12-04 15:47:19.797, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.800, node 1, term 1, FOLLOWER, Commit index advanced to 341
+2026-12-04 15:47:19.800, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.805, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.807, node 1, term 1, FOLLOWER, Commit index advanced to 342
+2026-12-04 15:47:19.813, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.815, node 1, term 1, FOLLOWER, Commit index advanced to 343
+2026-12-04 15:47:19.822, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.825, node 1, term 1, FOLLOWER, Commit index advanced to 344
+2026-12-04 15:47:19.829, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.834, node 1, term 1, FOLLOWER, Commit index advanced to 345
+2026-12-04 15:47:19.839, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.842, node 1, term 1, FOLLOWER, Commit index advanced to 346
+2026-12-04 15:47:19.847, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.852, node 1, term 1, FOLLOWER, Commit index advanced to 347
+2026-12-04 15:47:19.852, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.856, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.859, node 1, term 1, FOLLOWER, Commit index advanced to 348
+2026-12-04 15:47:19.864, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.869, node 1, term 1, FOLLOWER, Commit index advanced to 349
+2026-12-04 15:47:19.874, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.878, node 1, term 1, FOLLOWER, Commit index advanced to 350
+2026-12-04 15:47:19.883, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.887, node 1, term 1, FOLLOWER, Commit index advanced to 351
+2026-12-04 15:47:19.892, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.894, node 1, term 1, FOLLOWER, Commit index advanced to 352
+2026-12-04 15:47:19.897, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.897, node 1, term 1, FOLLOWER, Commit index advanced to 353
+2026-12-04 15:47:19.901, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.908, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.912, node 1, term 1, FOLLOWER, Commit index advanced to 354
+2026-12-04 15:47:19.917, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.921, node 1, term 1, FOLLOWER, Commit index advanced to 355
+2026-12-04 15:47:19.926, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.930, node 1, term 1, FOLLOWER, Commit index advanced to 356
+2026-12-04 15:47:19.935, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.949, node 1, term 1, FOLLOWER, Commit index advanced to 357
+2026-12-04 15:47:19.952, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.964, node 1, term 1, FOLLOWER, Commit index advanced to 358
+2026-12-04 15:47:19.964, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.984, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:19.986, node 1, term 1, FOLLOWER, Commit index advanced to 359
+2026-12-04 15:47:20.001, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.005, node 1, term 1, FOLLOWER, Commit index advanced to 360
+2026-12-04 15:47:20.012, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.019, node 1, term 1, FOLLOWER, Commit index advanced to 361
+2026-12-04 15:47:20.019, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.019, node 1, term 1, FOLLOWER, Commit index advanced to 362
+2026-12-04 15:47:20.026, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.031, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.035, node 1, term 1, FOLLOWER, Commit index advanced to 363
+2026-12-04 15:47:20.042, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.044, node 1, term 1, FOLLOWER, Commit index advanced to 364
+2026-12-04 15:47:20.050, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.053, node 1, term 1, FOLLOWER, Commit index advanced to 365
+2026-12-04 15:47:20.055, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.058, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.061, node 1, term 1, FOLLOWER, Commit index advanced to 366
+2026-12-04 15:47:20.067, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.069, node 1, term 1, FOLLOWER, Commit index advanced to 367
+2026-12-04 15:47:20.074, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.077, node 1, term 1, FOLLOWER, Commit index advanced to 368
+2026-12-04 15:47:20.087, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.090, node 1, term 1, FOLLOWER, Commit index advanced to 369
+2026-12-04 15:47:20.095, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.105, node 1, term 1, FOLLOWER, Commit index advanced to 370
+2026-12-04 15:47:20.105, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.110, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.112, node 1, term 1, FOLLOWER, Commit index advanced to 371
+2026-12-04 15:47:20.123, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.132, node 1, term 1, FOLLOWER, Commit index advanced to 372
+2026-12-04 15:47:20.137, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.142, node 1, term 1, FOLLOWER, Commit index advanced to 373
+2026-12-04 15:47:20.149, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.155, node 1, term 1, FOLLOWER, Commit index advanced to 374
+2026-12-04 15:47:20.156, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.162, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.166, node 1, term 1, FOLLOWER, Commit index advanced to 375
+2026-12-04 15:47:20.173, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.286, node 1, term 1, FOLLOWER, Commit index advanced to 376
+2026-12-04 15:47:20.286, node 1, term 1, FOLLOWER, Received 2 entries from leader: 2
+2026-12-04 15:47:20.288, node 1, term 1, FOLLOWER, Commit index advanced to 377
+2026-12-04 15:47:20.288, node 1, term 1, FOLLOWER, Received 2 entries from leader: 2
+2026-12-04 15:47:20.288, node 1, term 1, FOLLOWER, Commit index advanced to 378
+2026-12-04 15:47:20.288, node 1, term 1, FOLLOWER, Received 3 entries from leader: 2
+2026-12-04 15:47:20.383, node 1, term 1, FOLLOWER, Received 3 entries from leader: 2
+2026-12-04 15:47:20.383, node 1, term 1, FOLLOWER, Commit index advanced to 379
+2026-12-04 15:47:20.383, node 1, term 1, FOLLOWER, Received 3 entries from leader: 2
+2026-12-04 15:47:20.384, node 1, term 1, FOLLOWER, Received 3 entries from leader: 2
+2026-12-04 15:47:20.388, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.406, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.415, node 1, term 1, FOLLOWER, Commit index advanced to 380
+2026-12-04 15:47:20.416, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.420, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.422, node 1, term 1, FOLLOWER, Commit index advanced to 381
+2026-12-04 15:47:20.428, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.432, node 1, term 1, FOLLOWER, Commit index advanced to 382
+2026-12-04 15:47:20.439, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.444, node 1, term 1, FOLLOWER, Commit index advanced to 383
+2026-12-04 15:47:20.459, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.464, node 1, term 1, FOLLOWER, Commit index advanced to 384
+2026-12-04 15:47:20.464, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.467, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.471, node 1, term 1, FOLLOWER, Commit index advanced to 385
+2026-12-04 15:47:20.476, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.479, node 1, term 1, FOLLOWER, Commit index advanced to 386
+2026-12-04 15:47:20.483, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.485, node 1, term 1, FOLLOWER, Commit index advanced to 387
+2026-12-04 15:47:20.492, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.495, node 1, term 1, FOLLOWER, Commit index advanced to 388
+2026-12-04 15:47:20.501, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.506, node 1, term 1, FOLLOWER, Commit index advanced to 389
+2026-12-04 15:47:20.507, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.511, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.513, node 1, term 1, FOLLOWER, Commit index advanced to 390
+2026-12-04 15:47:20.519, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.523, node 1, term 1, FOLLOWER, Commit index advanced to 391
+2026-12-04 15:47:20.528, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.531, node 1, term 1, FOLLOWER, Commit index advanced to 392
+2026-12-04 15:47:20.538, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.543, node 1, term 1, FOLLOWER, Commit index advanced to 393
+2026-12-04 15:47:20.546, node 1, term 1, FOLLOWER, Received 2 entries from leader: 2
+2026-12-04 15:47:20.549, node 1, term 1, FOLLOWER, Commit index advanced to 394
+2026-12-04 15:47:20.553, node 1, term 1, FOLLOWER, Received 2 entries from leader: 2
+2026-12-04 15:47:20.559, node 1, term 1, FOLLOWER, Commit index advanced to 395
+2026-12-04 15:47:20.559, node 1, term 1, FOLLOWER, Received 2 entries from leader: 2
+2026-12-04 15:47:20.564, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.573, node 1, term 1, FOLLOWER, Commit index advanced to 396
+2026-12-04 15:47:20.578, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.582, node 1, term 1, FOLLOWER, Commit index advanced to 397
+2026-12-04 15:47:20.588, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.593, node 1, term 1, FOLLOWER, Commit index advanced to 398
+2026-12-04 15:47:20.596, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.609, node 1, term 1, FOLLOWER, Commit index advanced to 399
+2026-12-04 15:47:20.609, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.610, node 1, term 1, FOLLOWER, Received 2 entries from leader: 2
+2026-12-04 15:47:20.613, node 1, term 1, FOLLOWER, Commit index advanced to 400
+2026-12-04 15:47:20.621, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.625, node 1, term 1, FOLLOWER, Commit index advanced to 401
+2026-12-04 15:47:20.631, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.635, node 1, term 1, FOLLOWER, Commit index advanced to 402
+2026-12-04 15:47:20.639, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.644, node 1, term 1, FOLLOWER, Commit index advanced to 403
+2026-12-04 15:47:20.649, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.652, node 1, term 1, FOLLOWER, Commit index advanced to 404
+2026-12-04 15:47:20.657, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.661, node 1, term 1, FOLLOWER, Commit index advanced to 405
+2026-12-04 15:47:20.661, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.665, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.675, node 1, term 1, FOLLOWER, Commit index advanced to 406
+2026-12-04 15:47:20.675, node 1, term 1, FOLLOWER, Received 2 entries from leader: 2
+2026-12-04 15:47:20.678, node 1, term 1, FOLLOWER, Commit index advanced to 407
+2026-12-04 15:47:20.681, node 1, term 1, FOLLOWER, Received 2 entries from leader: 2
+2026-12-04 15:47:20.685, node 1, term 1, FOLLOWER, Commit index advanced to 408
+2026-12-04 15:47:20.690, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.693, node 1, term 1, FOLLOWER, Commit index advanced to 409
+2026-12-04 15:47:20.698, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.702, node 1, term 1, FOLLOWER, Commit index advanced to 410
+2026-12-04 15:47:20.707, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.711, node 1, term 1, FOLLOWER, Commit index advanced to 411
+2026-12-04 15:47:20.711, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.716, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.719, node 1, term 1, FOLLOWER, Commit index advanced to 412
+2026-12-04 15:47:20.724, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.737, node 1, term 1, FOLLOWER, Commit index advanced to 413
+2026-12-04 15:47:20.743, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.748, node 1, term 1, FOLLOWER, Commit index advanced to 414
+2026-12-04 15:47:20.749, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.752, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.756, node 1, term 1, FOLLOWER, Commit index advanced to 415
+2026-12-04 15:47:20.761, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.764, node 1, term 1, FOLLOWER, Commit index advanced to 416
+2026-12-04 15:47:20.769, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.773, node 1, term 1, FOLLOWER, Commit index advanced to 417
+2026-12-04 15:47:20.778, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.782, node 1, term 1, FOLLOWER, Commit index advanced to 418
+2026-12-04 15:47:20.787, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.790, node 1, term 1, FOLLOWER, Commit index advanced to 419
+2026-12-04 15:47:20.796, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.799, node 1, term 1, FOLLOWER, Commit index advanced to 420
+2026-12-04 15:47:20.804, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.807, node 1, term 1, FOLLOWER, Commit index advanced to 421
+2026-12-04 15:47:20.808, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.812, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.815, node 1, term 1, FOLLOWER, Commit index advanced to 422
+2026-12-04 15:47:20.820, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.823, node 1, term 1, FOLLOWER, Commit index advanced to 423
+2026-12-04 15:47:20.828, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.830, node 1, term 1, FOLLOWER, Commit index advanced to 424
+2026-12-04 15:47:20.835, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.839, node 1, term 1, FOLLOWER, Commit index advanced to 425
+2026-12-04 15:47:20.847, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.849, node 1, term 1, FOLLOWER, Commit index advanced to 426
+2026-12-04 15:47:20.850, node 1, term 1, FOLLOWER, Received 2 entries from leader: 2
+2026-12-04 15:47:20.855, node 1, term 1, FOLLOWER, Commit index advanced to 427
+2026-12-04 15:47:20.855, node 1, term 1, FOLLOWER, Received 2 entries from leader: 2
+2026-12-04 15:47:20.859, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.862, node 1, term 1, FOLLOWER, Commit index advanced to 428
+2026-12-04 15:47:20.868, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.872, node 1, term 1, FOLLOWER, Commit index advanced to 429
+2026-12-04 15:47:20.878, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.881, node 1, term 1, FOLLOWER, Commit index advanced to 430
+2026-12-04 15:47:20.885, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.889, node 1, term 1, FOLLOWER, Commit index advanced to 431
+2026-12-04 15:47:20.893, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.898, node 1, term 1, FOLLOWER, Commit index advanced to 432
+2026-12-04 15:47:20.898, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.902, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.905, node 1, term 1, FOLLOWER, Commit index advanced to 433
+2026-12-04 15:47:20.910, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.912, node 1, term 1, FOLLOWER, Commit index advanced to 434
+2026-12-04 15:47:20.918, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.920, node 1, term 1, FOLLOWER, Commit index advanced to 435
+2026-12-04 15:47:20.925, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.928, node 1, term 1, FOLLOWER, Commit index advanced to 436
+2026-12-04 15:47:20.933, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.936, node 1, term 1, FOLLOWER, Commit index advanced to 437
+2026-12-04 15:47:20.940, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.943, node 1, term 1, FOLLOWER, Commit index advanced to 438
+2026-12-04 15:47:20.949, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.951, node 1, term 1, FOLLOWER, Commit index advanced to 439
+2026-12-04 15:47:20.956, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.961, node 1, term 1, FOLLOWER, Commit index advanced to 440
+2026-12-04 15:47:20.961, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.965, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.968, node 1, term 1, FOLLOWER, Commit index advanced to 441
+2026-12-04 15:47:20.974, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.978, node 1, term 1, FOLLOWER, Commit index advanced to 442
+2026-12-04 15:47:20.983, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.985, node 1, term 1, FOLLOWER, Commit index advanced to 443
+2026-12-04 15:47:20.991, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:20.994, node 1, term 1, FOLLOWER, Commit index advanced to 444
+2026-12-04 15:47:20.999, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.001, node 1, term 1, FOLLOWER, Commit index advanced to 445
+2026-12-04 15:47:21.007, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.011, node 1, term 1, FOLLOWER, Commit index advanced to 446
+2026-12-04 15:47:21.011, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.016, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.019, node 1, term 1, FOLLOWER, Commit index advanced to 447
+2026-12-04 15:47:21.025, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.028, node 1, term 1, FOLLOWER, Commit index advanced to 448
+2026-12-04 15:47:21.033, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.036, node 1, term 1, FOLLOWER, Commit index advanced to 449
+2026-12-04 15:47:21.042, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.044, node 1, term 1, FOLLOWER, Commit index advanced to 450
+2026-12-04 15:47:21.050, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.053, node 1, term 1, FOLLOWER, Commit index advanced to 451
+2026-12-04 15:47:21.054, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.058, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.061, node 1, term 1, FOLLOWER, Commit index advanced to 452
+2026-12-04 15:47:21.067, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.069, node 1, term 1, FOLLOWER, Commit index advanced to 453
+2026-12-04 15:47:21.074, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.078, node 1, term 1, FOLLOWER, Commit index advanced to 454
+2026-12-04 15:47:21.082, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.086, node 1, term 1, FOLLOWER, Commit index advanced to 455
+2026-12-04 15:47:21.091, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.095, node 1, term 1, FOLLOWER, Commit index advanced to 456
+2026-12-04 15:47:21.098, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.102, node 1, term 1, FOLLOWER, Commit index advanced to 457
+2026-12-04 15:47:21.102, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.106, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.108, node 1, term 1, FOLLOWER, Commit index advanced to 458
+2026-12-04 15:47:21.114, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.117, node 1, term 1, FOLLOWER, Commit index advanced to 459
+2026-12-04 15:47:21.122, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.125, node 1, term 1, FOLLOWER, Commit index advanced to 460
+2026-12-04 15:47:21.130, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.133, node 1, term 1, FOLLOWER, Commit index advanced to 461
+2026-12-04 15:47:21.139, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.141, node 1, term 1, FOLLOWER, Commit index advanced to 462
+2026-12-04 15:47:21.147, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.150, node 1, term 1, FOLLOWER, Commit index advanced to 463
+2026-12-04 15:47:21.150, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.154, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.158, node 1, term 1, FOLLOWER, Commit index advanced to 464
+2026-12-04 15:47:21.163, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.166, node 1, term 1, FOLLOWER, Commit index advanced to 465
+2026-12-04 15:47:21.171, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.174, node 1, term 1, FOLLOWER, Commit index advanced to 466
+2026-12-04 15:47:21.179, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.183, node 1, term 1, FOLLOWER, Commit index advanced to 467
+2026-12-04 15:47:21.187, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.190, node 1, term 1, FOLLOWER, Commit index advanced to 468
+2026-12-04 15:47:21.196, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.200, node 1, term 1, FOLLOWER, Commit index advanced to 469
+2026-12-04 15:47:21.200, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.205, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.208, node 1, term 1, FOLLOWER, Commit index advanced to 470
+2026-12-04 15:47:21.214, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.217, node 1, term 1, FOLLOWER, Commit index advanced to 471
+2026-12-04 15:47:21.222, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.226, node 1, term 1, FOLLOWER, Commit index advanced to 472
+2026-12-04 15:47:21.230, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.232, node 1, term 1, FOLLOWER, Commit index advanced to 473
+2026-12-04 15:47:21.238, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.241, node 1, term 1, FOLLOWER, Commit index advanced to 474
+2026-12-04 15:47:21.247, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.251, node 1, term 1, FOLLOWER, Commit index advanced to 475
+2026-12-04 15:47:21.255, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.259, node 1, term 1, FOLLOWER, Commit index advanced to 476
+2026-12-04 15:47:21.260, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.264, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.267, node 1, term 1, FOLLOWER, Commit index advanced to 477
+2026-12-04 15:47:21.271, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.276, node 1, term 1, FOLLOWER, Commit index advanced to 478
+2026-12-04 15:47:21.280, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.283, node 1, term 1, FOLLOWER, Commit index advanced to 479
+2026-12-04 15:47:21.289, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.293, node 1, term 1, FOLLOWER, Commit index advanced to 480
+2026-12-04 15:47:21.298, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.301, node 1, term 1, FOLLOWER, Commit index advanced to 481
+2026-12-04 15:47:21.305, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.309, node 1, term 1, FOLLOWER, Commit index advanced to 482
+2026-12-04 15:47:21.309, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.315, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.317, node 1, term 1, FOLLOWER, Commit index advanced to 483
+2026-12-04 15:47:21.323, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.326, node 1, term 1, FOLLOWER, Commit index advanced to 484
+2026-12-04 15:47:21.332, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.337, node 1, term 1, FOLLOWER, Commit index advanced to 485
+2026-12-04 15:47:21.348, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.352, node 1, term 1, FOLLOWER, Commit index advanced to 486
+2026-12-04 15:47:21.353, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.357, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.360, node 1, term 1, FOLLOWER, Commit index advanced to 487
+2026-12-04 15:47:21.366, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.368, node 1, term 1, FOLLOWER, Commit index advanced to 488
+2026-12-04 15:47:21.374, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.377, node 1, term 1, FOLLOWER, Commit index advanced to 489
+2026-12-04 15:47:21.382, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.387, node 1, term 1, FOLLOWER, Commit index advanced to 490
+2026-12-04 15:47:21.392, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.395, node 1, term 1, FOLLOWER, Commit index advanced to 491
+2026-12-04 15:47:21.398, node 1, term 1, FOLLOWER, Commit index advanced to 492
+2026-12-04 15:47:21.401, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.409, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.414, node 1, term 1, FOLLOWER, Commit index advanced to 493
+2026-12-04 15:47:21.419, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.423, node 1, term 1, FOLLOWER, Commit index advanced to 494
+2026-12-04 15:47:21.427, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.431, node 1, term 1, FOLLOWER, Commit index advanced to 495
+2026-12-04 15:47:21.436, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.439, node 1, term 1, FOLLOWER, Commit index advanced to 496
+2026-12-04 15:47:21.445, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.450, node 1, term 1, FOLLOWER, Commit index advanced to 497
+2026-12-04 15:47:21.452, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.455, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.458, node 1, term 1, FOLLOWER, Commit index advanced to 498
+2026-12-04 15:47:21.463, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.468, node 1, term 1, FOLLOWER, Commit index advanced to 499
+2026-12-04 15:47:21.473, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.477, node 1, term 1, FOLLOWER, Commit index advanced to 500
+2026-12-04 15:47:21.482, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.484, node 1, term 1, FOLLOWER, Commit index advanced to 501
+2026-12-04 15:47:21.489, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.492, node 1, term 1, FOLLOWER, Commit index advanced to 502
+2026-12-04 15:47:21.497, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.501, node 1, term 1, FOLLOWER, Commit index advanced to 503
+2026-12-04 15:47:21.507, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.512, node 1, term 1, FOLLOWER, Commit index advanced to 504
+2026-12-04 15:47:21.512, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.517, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.521, node 1, term 1, FOLLOWER, Commit index advanced to 505
+2026-12-04 15:47:21.527, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.530, node 1, term 1, FOLLOWER, Commit index advanced to 506
+2026-12-04 15:47:21.535, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.539, node 1, term 1, FOLLOWER, Commit index advanced to 507
+2026-12-04 15:47:21.543, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.547, node 1, term 1, FOLLOWER, Commit index advanced to 508
+2026-12-04 15:47:21.553, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.557, node 1, term 1, FOLLOWER, Commit index advanced to 509
+2026-12-04 15:47:21.558, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.568, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.572, node 1, term 1, FOLLOWER, Commit index advanced to 510
+2026-12-04 15:47:21.577, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.581, node 1, term 1, FOLLOWER, Commit index advanced to 511
+2026-12-04 15:47:21.584, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.588, node 1, term 1, FOLLOWER, Commit index advanced to 512
+2026-12-04 15:47:21.593, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.598, node 1, term 1, FOLLOWER, Commit index advanced to 513
+2026-12-04 15:47:21.602, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.605, node 1, term 1, FOLLOWER, Commit index advanced to 514
+2026-12-04 15:47:21.605, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.610, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.614, node 1, term 1, FOLLOWER, Commit index advanced to 515
+2026-12-04 15:47:21.618, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.623, node 1, term 1, FOLLOWER, Commit index advanced to 516
+2026-12-04 15:47:21.628, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.631, node 1, term 1, FOLLOWER, Commit index advanced to 517
+2026-12-04 15:47:21.636, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.642, node 1, term 1, FOLLOWER, Commit index advanced to 518
+2026-12-04 15:47:21.646, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.652, node 1, term 1, FOLLOWER, Commit index advanced to 519
+2026-12-04 15:47:21.652, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.656, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.661, node 1, term 1, FOLLOWER, Commit index advanced to 520
+2026-12-04 15:47:21.665, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.672, node 1, term 1, FOLLOWER, Commit index advanced to 521
+2026-12-04 15:47:21.676, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.679, node 1, term 1, FOLLOWER, Commit index advanced to 522
+2026-12-04 15:47:21.685, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.688, node 1, term 1, FOLLOWER, Commit index advanced to 523
+2026-12-04 15:47:21.693, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.698, node 1, term 1, FOLLOWER, Commit index advanced to 524
+2026-12-04 15:47:21.698, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.703, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.705, node 1, term 1, FOLLOWER, Commit index advanced to 525
+2026-12-04 15:47:21.711, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.717, node 1, term 1, FOLLOWER, Commit index advanced to 526
+2026-12-04 15:47:21.720, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.723, node 1, term 1, FOLLOWER, Commit index advanced to 527
+2026-12-04 15:47:21.728, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.734, node 1, term 1, FOLLOWER, Commit index advanced to 528
+2026-12-04 15:47:21.737, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.740, node 1, term 1, FOLLOWER, Commit index advanced to 529
+2026-12-04 15:47:21.745, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.749, node 1, term 1, FOLLOWER, Commit index advanced to 530
+2026-12-04 15:47:21.754, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.761, node 1, term 1, FOLLOWER, Commit index advanced to 531
+2026-12-04 15:47:21.762, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.766, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.770, node 1, term 1, FOLLOWER, Commit index advanced to 532
+2026-12-04 15:47:21.775, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.778, node 1, term 1, FOLLOWER, Commit index advanced to 533
+2026-12-04 15:47:21.784, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.788, node 1, term 1, FOLLOWER, Commit index advanced to 534
+2026-12-04 15:47:21.792, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.797, node 1, term 1, FOLLOWER, Commit index advanced to 535
+2026-12-04 15:47:21.802, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.806, node 1, term 1, FOLLOWER, Commit index advanced to 536
+2026-12-04 15:47:21.807, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.812, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.816, node 1, term 1, FOLLOWER, Commit index advanced to 537
+2026-12-04 15:47:21.820, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.823, node 1, term 1, FOLLOWER, Commit index advanced to 538
+2026-12-04 15:47:21.828, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.832, node 1, term 1, FOLLOWER, Commit index advanced to 539
+2026-12-04 15:47:21.836, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.840, node 1, term 1, FOLLOWER, Commit index advanced to 540
+2026-12-04 15:47:21.845, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.850, node 1, term 1, FOLLOWER, Commit index advanced to 541
+2026-12-04 15:47:21.850, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.850, node 1, term 1, FOLLOWER, Commit index advanced to 542
+2026-12-04 15:47:21.852, node 1, term 1, FOLLOWER, Received 2 entries from leader: 2
+2026-12-04 15:47:21.860, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.864, node 1, term 1, FOLLOWER, Commit index advanced to 543
+2026-12-04 15:47:21.869, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.872, node 1, term 1, FOLLOWER, Commit index advanced to 544
+2026-12-04 15:47:21.878, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.880, node 1, term 1, FOLLOWER, Commit index advanced to 545
+2026-12-04 15:47:21.886, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.889, node 1, term 1, FOLLOWER, Commit index advanced to 546
+2026-12-04 15:47:21.894, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.896, node 1, term 1, FOLLOWER, Commit index advanced to 547
+2026-12-04 15:47:21.898, node 1, term 1, FOLLOWER, Commit index advanced to 548
+2026-12-04 15:47:21.901, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.909, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.912, node 1, term 1, FOLLOWER, Commit index advanced to 549
+2026-12-04 15:47:21.917, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.920, node 1, term 1, FOLLOWER, Commit index advanced to 550
+2026-12-04 15:47:21.925, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.928, node 1, term 1, FOLLOWER, Commit index advanced to 551
+2026-12-04 15:47:21.933, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.936, node 1, term 1, FOLLOWER, Commit index advanced to 552
+2026-12-04 15:47:21.941, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.944, node 1, term 1, FOLLOWER, Commit index advanced to 553
+2026-12-04 15:47:21.945, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.949, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.952, node 1, term 1, FOLLOWER, Commit index advanced to 554
+2026-12-04 15:47:21.957, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.963, node 1, term 1, FOLLOWER, Commit index advanced to 555
+2026-12-04 15:47:21.967, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.971, node 1, term 1, FOLLOWER, Commit index advanced to 556
+2026-12-04 15:47:21.977, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.979, node 1, term 1, FOLLOWER, Commit index advanced to 557
+2026-12-04 15:47:21.988, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.992, node 1, term 1, FOLLOWER, Commit index advanced to 558
+2026-12-04 15:47:21.995, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:21.999, node 1, term 1, FOLLOWER, Commit index advanced to 559
+2026-12-04 15:47:22.003, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.007, node 1, term 1, FOLLOWER, Commit index advanced to 560
+2026-12-04 15:47:22.009, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.010, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.014, node 1, term 1, FOLLOWER, Commit index advanced to 561
+2026-12-04 15:47:22.019, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.025, node 1, term 1, FOLLOWER, Commit index advanced to 562
+2026-12-04 15:47:22.027, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.031, node 1, term 1, FOLLOWER, Commit index advanced to 563
+2026-12-04 15:47:22.035, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.040, node 1, term 1, FOLLOWER, Commit index advanced to 564
+2026-12-04 15:47:22.044, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.054, node 1, term 1, FOLLOWER, Commit index advanced to 565
+2026-12-04 15:47:22.056, node 1, term 1, FOLLOWER, Received 2 entries from leader: 2
+2026-12-04 15:47:22.058, node 1, term 1, FOLLOWER, Commit index advanced to 566
+2026-12-04 15:47:22.058, node 1, term 1, FOLLOWER, Received 2 entries from leader: 2
+2026-12-04 15:47:22.058, node 1, term 1, FOLLOWER, Received 2 entries from leader: 2
+2026-12-04 15:47:22.061, node 1, term 1, FOLLOWER, Commit index advanced to 567
+2026-12-04 15:47:22.066, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.069, node 1, term 1, FOLLOWER, Commit index advanced to 568
+2026-12-04 15:47:22.075, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.078, node 1, term 1, FOLLOWER, Commit index advanced to 569
+2026-12-04 15:47:22.083, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.105, node 1, term 1, FOLLOWER, Commit index advanced to 570
+2026-12-04 15:47:22.107, node 1, term 1, FOLLOWER, Received 2 entries from leader: 2
+2026-12-04 15:47:22.109, node 1, term 1, FOLLOWER, Commit index advanced to 571
+2026-12-04 15:47:22.109, node 1, term 1, FOLLOWER, Received 2 entries from leader: 2
+2026-12-04 15:47:22.109, node 1, term 1, FOLLOWER, Received 2 entries from leader: 2
+2026-12-04 15:47:22.112, node 1, term 1, FOLLOWER, Commit index advanced to 572
+2026-12-04 15:47:22.117, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.119, node 1, term 1, FOLLOWER, Commit index advanced to 573
+2026-12-04 15:47:22.125, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.131, node 1, term 1, FOLLOWER, Commit index advanced to 574
+2026-12-04 15:47:22.136, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.139, node 1, term 1, FOLLOWER, Commit index advanced to 575
+2026-12-04 15:47:22.145, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.148, node 1, term 1, FOLLOWER, Commit index advanced to 576
+2026-12-04 15:47:22.148, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.152, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.156, node 1, term 1, FOLLOWER, Commit index advanced to 577
+2026-12-04 15:47:22.161, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.164, node 1, term 1, FOLLOWER, Commit index advanced to 578
+2026-12-04 15:47:22.170, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.173, node 1, term 1, FOLLOWER, Commit index advanced to 579
+2026-12-04 15:47:22.178, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.181, node 1, term 1, FOLLOWER, Commit index advanced to 580
+2026-12-04 15:47:22.186, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.191, node 1, term 1, FOLLOWER, Commit index advanced to 581
+2026-12-04 15:47:22.196, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.207, node 1, term 1, FOLLOWER, Commit index advanced to 582
+2026-12-04 15:47:22.208, node 1, term 1, FOLLOWER, Received 2 entries from leader: 2
+2026-12-04 15:47:22.214, node 1, term 1, FOLLOWER, Commit index advanced to 583
+2026-12-04 15:47:22.214, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.215, node 1, term 1, FOLLOWER, Received 2 entries from leader: 2
+2026-12-04 15:47:22.220, node 1, term 1, FOLLOWER, Commit index advanced to 584
+2026-12-04 15:47:22.224, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.226, node 1, term 1, FOLLOWER, Commit index advanced to 585
+2026-12-04 15:47:22.232, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.236, node 1, term 1, FOLLOWER, Commit index advanced to 586
+2026-12-04 15:47:22.241, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.246, node 1, term 1, FOLLOWER, Commit index advanced to 587
+2026-12-04 15:47:22.252, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.256, node 1, term 1, FOLLOWER, Commit index advanced to 588
+2026-12-04 15:47:22.257, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.260, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.264, node 1, term 1, FOLLOWER, Commit index advanced to 589
+2026-12-04 15:47:22.271, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.273, node 1, term 1, FOLLOWER, Commit index advanced to 590
+2026-12-04 15:47:22.279, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.282, node 1, term 1, FOLLOWER, Commit index advanced to 591
+2026-12-04 15:47:22.287, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.290, node 1, term 1, FOLLOWER, Commit index advanced to 592
+2026-12-04 15:47:22.297, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.302, node 1, term 1, FOLLOWER, Commit index advanced to 593
+2026-12-04 15:47:22.303, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.308, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.311, node 1, term 1, FOLLOWER, Commit index advanced to 594
+2026-12-04 15:47:22.316, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.321, node 1, term 1, FOLLOWER, Commit index advanced to 595
+2026-12-04 15:47:22.326, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.330, node 1, term 1, FOLLOWER, Commit index advanced to 596
+2026-12-04 15:47:22.335, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.340, node 1, term 1, FOLLOWER, Commit index advanced to 597
+2026-12-04 15:47:22.344, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.351, node 1, term 1, FOLLOWER, Commit index advanced to 598
+2026-12-04 15:47:22.351, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.355, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.359, node 1, term 1, FOLLOWER, Commit index advanced to 599
+2026-12-04 15:47:22.364, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.367, node 1, term 1, FOLLOWER, Commit index advanced to 600
+2026-12-04 15:47:22.374, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.378, node 1, term 1, FOLLOWER, Commit index advanced to 601
+2026-12-04 15:47:22.384, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.387, node 1, term 1, FOLLOWER, Commit index advanced to 602
+2026-12-04 15:47:22.393, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.396, node 1, term 1, FOLLOWER, Commit index advanced to 603
+2026-12-04 15:47:22.401, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.404, node 1, term 1, FOLLOWER, Commit index advanced to 604
+2026-12-04 15:47:22.411, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.416, node 1, term 1, FOLLOWER, Commit index advanced to 605
+2026-12-04 15:47:22.416, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.419, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.422, node 1, term 1, FOLLOWER, Commit index advanced to 606
+2026-12-04 15:47:22.427, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.431, node 1, term 1, FOLLOWER, Commit index advanced to 607
+2026-12-04 15:47:22.436, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.439, node 1, term 1, FOLLOWER, Commit index advanced to 608
+2026-12-04 15:47:22.445, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.449, node 1, term 1, FOLLOWER, Commit index advanced to 609
+2026-12-04 15:47:22.454, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.459, node 1, term 1, FOLLOWER, Commit index advanced to 610
+2026-12-04 15:47:22.461, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.465, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.469, node 1, term 1, FOLLOWER, Commit index advanced to 611
+2026-12-04 15:47:22.473, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.477, node 1, term 1, FOLLOWER, Commit index advanced to 612
+2026-12-04 15:47:22.482, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.485, node 1, term 1, FOLLOWER, Commit index advanced to 613
+2026-12-04 15:47:22.491, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.498, node 1, term 1, FOLLOWER, Commit index advanced to 614
+2026-12-04 15:47:22.503, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.506, node 1, term 1, FOLLOWER, Commit index advanced to 615
+2026-12-04 15:47:22.506, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.513, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.516, node 1, term 1, FOLLOWER, Commit index advanced to 616
+2026-12-04 15:47:22.522, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.526, node 1, term 1, FOLLOWER, Commit index advanced to 617
+2026-12-04 15:47:22.531, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.534, node 1, term 1, FOLLOWER, Commit index advanced to 618
+2026-12-04 15:47:22.538, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.542, node 1, term 1, FOLLOWER, Commit index advanced to 619
+2026-12-04 15:47:22.547, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.550, node 1, term 1, FOLLOWER, Commit index advanced to 620
+2026-12-04 15:47:22.551, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.557, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.564, node 1, term 1, FOLLOWER, Commit index advanced to 621
+2026-12-04 15:47:22.564, node 1, term 1, FOLLOWER, Received 2 entries from leader: 2
+2026-12-04 15:47:22.567, node 1, term 1, FOLLOWER, Commit index advanced to 622
+2026-12-04 15:47:22.571, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.575, node 1, term 1, FOLLOWER, Commit index advanced to 623
+2026-12-04 15:47:22.579, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.583, node 1, term 1, FOLLOWER, Commit index advanced to 624
+2026-12-04 15:47:22.588, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.592, node 1, term 1, FOLLOWER, Commit index advanced to 625
+2026-12-04 15:47:22.597, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.600, node 1, term 1, FOLLOWER, Commit index advanced to 626
+2026-12-04 15:47:22.601, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.605, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.609, node 1, term 1, FOLLOWER, Commit index advanced to 627
+2026-12-04 15:47:22.614, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.618, node 1, term 1, FOLLOWER, Commit index advanced to 628
+2026-12-04 15:47:22.623, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.626, node 1, term 1, FOLLOWER, Commit index advanced to 629
+2026-12-04 15:47:22.631, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.635, node 1, term 1, FOLLOWER, Commit index advanced to 630
+2026-12-04 15:47:22.640, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.645, node 1, term 1, FOLLOWER, Commit index advanced to 631
+2026-12-04 15:47:22.650, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.654, node 1, term 1, FOLLOWER, Commit index advanced to 632
+2026-12-04 15:47:22.660, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.663, node 1, term 1, FOLLOWER, Commit index advanced to 633
+2026-12-04 15:47:22.664, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.668, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.672, node 1, term 1, FOLLOWER, Commit index advanced to 634
+2026-12-04 15:47:22.677, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.684, node 1, term 1, FOLLOWER, Commit index advanced to 635
+2026-12-04 15:47:22.689, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.691, node 1, term 1, FOLLOWER, Commit index advanced to 636
+2026-12-04 15:47:22.696, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.699, node 1, term 1, FOLLOWER, Commit index advanced to 637
+2026-12-04 15:47:22.706, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.709, node 1, term 1, FOLLOWER, Commit index advanced to 638
+2026-12-04 15:47:22.709, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.715, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.718, node 1, term 1, FOLLOWER, Commit index advanced to 639
+2026-12-04 15:47:22.723, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.726, node 1, term 1, FOLLOWER, Commit index advanced to 640
+2026-12-04 15:47:22.732, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.735, node 1, term 1, FOLLOWER, Commit index advanced to 641
+2026-12-04 15:47:22.740, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.744, node 1, term 1, FOLLOWER, Commit index advanced to 642
+2026-12-04 15:47:22.749, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.752, node 1, term 1, FOLLOWER, Commit index advanced to 643
+2026-12-04 15:47:22.753, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.756, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.759, node 1, term 1, FOLLOWER, Commit index advanced to 644
+2026-12-04 15:47:22.765, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.768, node 1, term 1, FOLLOWER, Commit index advanced to 645
+2026-12-04 15:47:22.773, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.777, node 1, term 1, FOLLOWER, Commit index advanced to 646
+2026-12-04 15:47:22.782, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.785, node 1, term 1, FOLLOWER, Commit index advanced to 647
+2026-12-04 15:47:22.790, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.793, node 1, term 1, FOLLOWER, Commit index advanced to 648
+2026-12-04 15:47:22.800, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.804, node 1, term 1, FOLLOWER, Commit index advanced to 649
+2026-12-04 15:47:22.804, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.810, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.812, node 1, term 1, FOLLOWER, Commit index advanced to 650
+2026-12-04 15:47:22.818, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.820, node 1, term 1, FOLLOWER, Commit index advanced to 651
+2026-12-04 15:47:22.826, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.829, node 1, term 1, FOLLOWER, Commit index advanced to 652
+2026-12-04 15:47:22.835, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.839, node 1, term 1, FOLLOWER, Commit index advanced to 653
+2026-12-04 15:47:22.845, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.848, node 1, term 1, FOLLOWER, Commit index advanced to 654
+2026-12-04 15:47:22.849, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.854, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.858, node 1, term 1, FOLLOWER, Commit index advanced to 655
+2026-12-04 15:47:22.863, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.868, node 1, term 1, FOLLOWER, Commit index advanced to 656
+2026-12-04 15:47:22.873, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.877, node 1, term 1, FOLLOWER, Commit index advanced to 657
+2026-12-04 15:47:22.883, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.886, node 1, term 1, FOLLOWER, Commit index advanced to 658
+2026-12-04 15:47:22.892, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.895, node 1, term 1, FOLLOWER, Commit index advanced to 659
+2026-12-04 15:47:22.902, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.905, node 1, term 1, FOLLOWER, Commit index advanced to 660
+2026-12-04 15:47:22.908, node 1, term 1, FOLLOWER, Commit index advanced to 661
+2026-12-04 15:47:22.911, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.923, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.926, node 1, term 1, FOLLOWER, Commit index advanced to 662
+2026-12-04 15:47:22.931, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.936, node 1, term 1, FOLLOWER, Commit index advanced to 663
+2026-12-04 15:47:22.942, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.948, node 1, term 1, FOLLOWER, Commit index advanced to 664
+2026-12-04 15:47:22.954, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.958, node 1, term 1, FOLLOWER, Commit index advanced to 665
+2026-12-04 15:47:22.958, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.965, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.968, node 1, term 1, FOLLOWER, Commit index advanced to 666
+2026-12-04 15:47:22.974, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.977, node 1, term 1, FOLLOWER, Commit index advanced to 667
+2026-12-04 15:47:22.983, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.987, node 1, term 1, FOLLOWER, Commit index advanced to 668
+2026-12-04 15:47:22.991, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:22.995, node 1, term 1, FOLLOWER, Commit index advanced to 669
+2026-12-04 15:47:23.001, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.005, node 1, term 1, FOLLOWER, Commit index advanced to 670
+2026-12-04 15:47:23.005, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.010, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.016, node 1, term 1, FOLLOWER, Commit index advanced to 671
+2026-12-04 15:47:23.022, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.025, node 1, term 1, FOLLOWER, Commit index advanced to 672
+2026-12-04 15:47:23.031, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.035, node 1, term 1, FOLLOWER, Commit index advanced to 673
+2026-12-04 15:47:23.040, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.043, node 1, term 1, FOLLOWER, Commit index advanced to 674
+2026-12-04 15:47:23.049, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.054, node 1, term 1, FOLLOWER, Commit index advanced to 675
+2026-12-04 15:47:23.056, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.060, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.064, node 1, term 1, FOLLOWER, Commit index advanced to 676
+2026-12-04 15:47:23.070, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.073, node 1, term 1, FOLLOWER, Commit index advanced to 677
+2026-12-04 15:47:23.078, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.083, node 1, term 1, FOLLOWER, Commit index advanced to 678
+2026-12-04 15:47:23.088, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.092, node 1, term 1, FOLLOWER, Commit index advanced to 679
+2026-12-04 15:47:23.097, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.102, node 1, term 1, FOLLOWER, Commit index advanced to 680
+2026-12-04 15:47:23.103, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.108, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.113, node 1, term 1, FOLLOWER, Commit index advanced to 681
+2026-12-04 15:47:23.118, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.120, node 1, term 1, FOLLOWER, Commit index advanced to 682
+2026-12-04 15:47:23.126, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.133, node 1, term 1, FOLLOWER, Commit index advanced to 683
+2026-12-04 15:47:23.136, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.139, node 1, term 1, FOLLOWER, Commit index advanced to 684
+2026-12-04 15:47:23.145, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.149, node 1, term 1, FOLLOWER, Commit index advanced to 685
+2026-12-04 15:47:23.155, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.161, node 1, term 1, FOLLOWER, Commit index advanced to 686
+2026-12-04 15:47:23.161, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.167, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.170, node 1, term 1, FOLLOWER, Commit index advanced to 687
+2026-12-04 15:47:23.175, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.178, node 1, term 1, FOLLOWER, Commit index advanced to 688
+2026-12-04 15:47:23.184, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.187, node 1, term 1, FOLLOWER, Commit index advanced to 689
+2026-12-04 15:47:23.193, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.196, node 1, term 1, FOLLOWER, Commit index advanced to 690
+2026-12-04 15:47:23.202, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.204, node 1, term 1, FOLLOWER, Commit index advanced to 691
+2026-12-04 15:47:23.208, node 1, term 1, FOLLOWER, Commit index advanced to 692
+2026-12-04 15:47:23.211, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.219, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.222, node 1, term 1, FOLLOWER, Commit index advanced to 693
+2026-12-04 15:47:23.228, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.231, node 1, term 1, FOLLOWER, Commit index advanced to 694
+2026-12-04 15:47:23.237, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.240, node 1, term 1, FOLLOWER, Commit index advanced to 695
+2026-12-04 15:47:23.245, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.247, node 1, term 1, FOLLOWER, Commit index advanced to 696
+2026-12-04 15:47:23.254, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.258, node 1, term 1, FOLLOWER, Commit index advanced to 697
+2026-12-04 15:47:23.258, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.263, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.267, node 1, term 1, FOLLOWER, Commit index advanced to 698
+2026-12-04 15:47:23.274, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.278, node 1, term 1, FOLLOWER, Commit index advanced to 699
+2026-12-04 15:47:23.284, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.286, node 1, term 1, FOLLOWER, Commit index advanced to 700
+2026-12-04 15:47:23.292, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.296, node 1, term 1, FOLLOWER, Commit index advanced to 701
+2026-12-04 15:47:23.302, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.305, node 1, term 1, FOLLOWER, Commit index advanced to 702
+2026-12-04 15:47:23.305, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.311, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.314, node 1, term 1, FOLLOWER, Commit index advanced to 703
+2026-12-04 15:47:23.319, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.321, node 1, term 1, FOLLOWER, Commit index advanced to 704
+2026-12-04 15:47:23.328, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.333, node 1, term 1, FOLLOWER, Commit index advanced to 705
+2026-12-04 15:47:23.340, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.344, node 1, term 1, FOLLOWER, Commit index advanced to 706
+2026-12-04 15:47:23.347, node 1, term 1, FOLLOWER, Commit index advanced to 707
+2026-12-04 15:47:23.350, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.358, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.363, node 1, term 1, FOLLOWER, Commit index advanced to 708
+2026-12-04 15:47:23.367, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.370, node 1, term 1, FOLLOWER, Commit index advanced to 709
+2026-12-04 15:47:23.376, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.380, node 1, term 1, FOLLOWER, Commit index advanced to 710
+2026-12-04 15:47:23.384, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.387, node 1, term 1, FOLLOWER, Commit index advanced to 711
+2026-12-04 15:47:23.393, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.398, node 1, term 1, FOLLOWER, Commit index advanced to 712
+2026-12-04 15:47:23.405, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.408, node 1, term 1, FOLLOWER, Commit index advanced to 713
+2026-12-04 15:47:23.408, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.413, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.416, node 1, term 1, FOLLOWER, Commit index advanced to 714
+2026-12-04 15:47:23.421, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.425, node 1, term 1, FOLLOWER, Commit index advanced to 715
+2026-12-04 15:47:23.443, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.446, node 1, term 1, FOLLOWER, Commit index advanced to 716
+2026-12-04 15:47:23.453, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.474, node 1, term 1, FOLLOWER, Commit index advanced to 717
+2026-12-04 15:47:23.475, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.480, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.484, node 1, term 1, FOLLOWER, Commit index advanced to 718
+2026-12-04 15:47:23.489, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.492, node 1, term 1, FOLLOWER, Commit index advanced to 719
+2026-12-04 15:47:23.497, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.500, node 1, term 1, FOLLOWER, Commit index advanced to 720
+2026-12-04 15:47:23.501, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.505, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.511, node 1, term 1, FOLLOWER, Commit index advanced to 721
+2026-12-04 15:47:23.517, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.520, node 1, term 1, FOLLOWER, Commit index advanced to 722
+2026-12-04 15:47:23.525, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.529, node 1, term 1, FOLLOWER, Commit index advanced to 723
+2026-12-04 15:47:23.534, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.536, node 1, term 1, FOLLOWER, Commit index advanced to 724
+2026-12-04 15:47:23.541, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.545, node 1, term 1, FOLLOWER, Commit index advanced to 725
+2026-12-04 15:47:23.547, node 1, term 1, FOLLOWER, Commit index advanced to 726
+2026-12-04 15:47:23.551, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.559, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.562, node 1, term 1, FOLLOWER, Commit index advanced to 727
+2026-12-04 15:47:23.569, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.573, node 1, term 1, FOLLOWER, Commit index advanced to 728
+2026-12-04 15:47:23.577, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.581, node 1, term 1, FOLLOWER, Commit index advanced to 729
+2026-12-04 15:47:23.585, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.590, node 1, term 1, FOLLOWER, Commit index advanced to 730
+2026-12-04 15:47:23.595, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.598, node 1, term 1, FOLLOWER, Commit index advanced to 731
+2026-12-04 15:47:23.598, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.605, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.608, node 1, term 1, FOLLOWER, Commit index advanced to 732
+2026-12-04 15:47:23.613, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.616, node 1, term 1, FOLLOWER, Commit index advanced to 733
+2026-12-04 15:47:23.622, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.626, node 1, term 1, FOLLOWER, Commit index advanced to 734
+2026-12-04 15:47:23.631, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.636, node 1, term 1, FOLLOWER, Commit index advanced to 735
+2026-12-04 15:47:23.641, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.644, node 1, term 1, FOLLOWER, Commit index advanced to 736
+2026-12-04 15:47:23.650, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.654, node 1, term 1, FOLLOWER, Commit index advanced to 737
+2026-12-04 15:47:23.657, node 1, term 1, FOLLOWER, Commit index advanced to 738
+2026-12-04 15:47:23.660, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.669, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.673, node 1, term 1, FOLLOWER, Commit index advanced to 739
+2026-12-04 15:47:23.678, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.682, node 1, term 1, FOLLOWER, Commit index advanced to 740
+2026-12-04 15:47:23.687, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.691, node 1, term 1, FOLLOWER, Commit index advanced to 741
+2026-12-04 15:47:23.696, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.699, node 1, term 1, FOLLOWER, Commit index advanced to 742
+2026-12-04 15:47:23.705, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.708, node 1, term 1, FOLLOWER, Commit index advanced to 743
+2026-12-04 15:47:23.708, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.713, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.716, node 1, term 1, FOLLOWER, Commit index advanced to 744
+2026-12-04 15:47:23.722, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.725, node 1, term 1, FOLLOWER, Commit index advanced to 745
+2026-12-04 15:47:23.730, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.733, node 1, term 1, FOLLOWER, Commit index advanced to 746
+2026-12-04 15:47:23.738, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.742, node 1, term 1, FOLLOWER, Commit index advanced to 747
+2026-12-04 15:47:23.747, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.751, node 1, term 1, FOLLOWER, Commit index advanced to 748
+2026-12-04 15:47:23.751, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.756, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.762, node 1, term 1, FOLLOWER, Commit index advanced to 749
+2026-12-04 15:47:23.766, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.772, node 1, term 1, FOLLOWER, Commit index advanced to 750
+2026-12-04 15:47:23.777, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.782, node 1, term 1, FOLLOWER, Commit index advanced to 751
+2026-12-04 15:47:23.787, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.792, node 1, term 1, FOLLOWER, Commit index advanced to 752
+2026-12-04 15:47:23.799, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.802, node 1, term 1, FOLLOWER, Commit index advanced to 753
+2026-12-04 15:47:23.802, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.808, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.814, node 1, term 1, FOLLOWER, Commit index advanced to 754
+2026-12-04 15:47:23.819, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.821, node 1, term 1, FOLLOWER, Commit index advanced to 755
+2026-12-04 15:47:23.827, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.830, node 1, term 1, FOLLOWER, Commit index advanced to 756
+2026-12-04 15:47:23.843, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.847, node 1, term 1, FOLLOWER, Commit index advanced to 757
+2026-12-04 15:47:23.854, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.859, node 1, term 1, FOLLOWER, Commit index advanced to 758
+2026-12-04 15:47:23.859, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.865, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.869, node 1, term 1, FOLLOWER, Commit index advanced to 759
+2026-12-04 15:47:23.875, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.881, node 1, term 1, FOLLOWER, Commit index advanced to 760
+2026-12-04 15:47:23.885, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.888, node 1, term 1, FOLLOWER, Commit index advanced to 761
+2026-12-04 15:47:23.894, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.897, node 1, term 1, FOLLOWER, Commit index advanced to 762
+2026-12-04 15:47:23.904, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.911, node 1, term 1, FOLLOWER, Commit index advanced to 763
+2026-12-04 15:47:23.911, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.914, node 1, term 1, FOLLOWER, Received 2 entries from leader: 2
+2026-12-04 15:47:23.918, node 1, term 1, FOLLOWER, Commit index advanced to 764
+2026-12-04 15:47:23.925, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.929, node 1, term 1, FOLLOWER, Commit index advanced to 765
+2026-12-04 15:47:23.935, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.941, node 1, term 1, FOLLOWER, Commit index advanced to 766
+2026-12-04 15:47:23.946, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.949, node 1, term 1, FOLLOWER, Commit index advanced to 767
+2026-12-04 15:47:23.954, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.959, node 1, term 1, FOLLOWER, Commit index advanced to 768
+2026-12-04 15:47:23.959, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.965, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.968, node 1, term 1, FOLLOWER, Commit index advanced to 769
+2026-12-04 15:47:23.973, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.976, node 1, term 1, FOLLOWER, Commit index advanced to 770
+2026-12-04 15:47:23.982, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.986, node 1, term 1, FOLLOWER, Commit index advanced to 771
+2026-12-04 15:47:23.992, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:23.996, node 1, term 1, FOLLOWER, Commit index advanced to 772
+2026-12-04 15:47:24.000, node 1, term 1, FOLLOWER, Commit index advanced to 773
+2026-12-04 15:47:24.002, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.011, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.016, node 1, term 1, FOLLOWER, Commit index advanced to 774
+2026-12-04 15:47:24.020, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.024, node 1, term 1, FOLLOWER, Commit index advanced to 775
+2026-12-04 15:47:24.029, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.033, node 1, term 1, FOLLOWER, Commit index advanced to 776
+2026-12-04 15:47:24.037, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.040, node 1, term 1, FOLLOWER, Commit index advanced to 777
+2026-12-04 15:47:24.045, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.049, node 1, term 1, FOLLOWER, Commit index advanced to 778
+2026-12-04 15:47:24.049, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.055, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.058, node 1, term 1, FOLLOWER, Commit index advanced to 779
+2026-12-04 15:47:24.066, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.070, node 1, term 1, FOLLOWER, Commit index advanced to 780
+2026-12-04 15:47:24.077, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.080, node 1, term 1, FOLLOWER, Commit index advanced to 781
+2026-12-04 15:47:24.086, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.090, node 1, term 1, FOLLOWER, Commit index advanced to 782
+2026-12-04 15:47:24.095, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.100, node 1, term 1, FOLLOWER, Commit index advanced to 783
+2026-12-04 15:47:24.105, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.109, node 1, term 1, FOLLOWER, Commit index advanced to 784
+2026-12-04 15:47:24.110, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.115, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.119, node 1, term 1, FOLLOWER, Commit index advanced to 785
+2026-12-04 15:47:24.125, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.129, node 1, term 1, FOLLOWER, Commit index advanced to 786
+2026-12-04 15:47:24.140, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.145, node 1, term 1, FOLLOWER, Commit index advanced to 787
+2026-12-04 15:47:24.151, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.155, node 1, term 1, FOLLOWER, Commit index advanced to 788
+2026-12-04 15:47:24.156, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.160, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.163, node 1, term 1, FOLLOWER, Commit index advanced to 789
+2026-12-04 15:47:24.170, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.172, node 1, term 1, FOLLOWER, Commit index advanced to 790
+2026-12-04 15:47:24.179, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.183, node 1, term 1, FOLLOWER, Commit index advanced to 791
+2026-12-04 15:47:24.188, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.192, node 1, term 1, FOLLOWER, Commit index advanced to 792
+2026-12-04 15:47:24.197, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.203, node 1, term 1, FOLLOWER, Commit index advanced to 793
+2026-12-04 15:47:24.204, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.209, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.212, node 1, term 1, FOLLOWER, Commit index advanced to 794
+2026-12-04 15:47:24.218, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.222, node 1, term 1, FOLLOWER, Commit index advanced to 795
+2026-12-04 15:47:24.229, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.232, node 1, term 1, FOLLOWER, Commit index advanced to 796
+2026-12-04 15:47:24.239, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.241, node 1, term 1, FOLLOWER, Commit index advanced to 797
+2026-12-04 15:47:24.246, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.250, node 1, term 1, FOLLOWER, Commit index advanced to 798
+2026-12-04 15:47:24.250, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.256, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.260, node 1, term 1, FOLLOWER, Commit index advanced to 799
+2026-12-04 15:47:24.265, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.267, node 1, term 1, FOLLOWER, Commit index advanced to 800
+2026-12-04 15:47:24.278, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.281, node 1, term 1, FOLLOWER, Commit index advanced to 801
+2026-12-04 15:47:24.286, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.289, node 1, term 1, FOLLOWER, Commit index advanced to 802
+2026-12-04 15:47:24.296, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.298, node 1, term 1, FOLLOWER, Commit index advanced to 803
+2026-12-04 15:47:24.299, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.304, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.307, node 1, term 1, FOLLOWER, Commit index advanced to 804
+2026-12-04 15:47:24.314, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.320, node 1, term 1, FOLLOWER, Commit index advanced to 805
+2026-12-04 15:47:24.326, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.330, node 1, term 1, FOLLOWER, Commit index advanced to 806
+2026-12-04 15:47:24.336, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.340, node 1, term 1, FOLLOWER, Commit index advanced to 807
+2026-12-04 15:47:24.347, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.350, node 1, term 1, FOLLOWER, Commit index advanced to 808
+2026-12-04 15:47:24.354, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.360, node 1, term 1, FOLLOWER, Commit index advanced to 809
+2026-12-04 15:47:24.361, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.365, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.369, node 1, term 1, FOLLOWER, Commit index advanced to 810
+2026-12-04 15:47:24.374, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.376, node 1, term 1, FOLLOWER, Commit index advanced to 811
+2026-12-04 15:47:24.384, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.386, node 1, term 1, FOLLOWER, Commit index advanced to 812
+2026-12-04 15:47:24.391, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.395, node 1, term 1, FOLLOWER, Commit index advanced to 813
+2026-12-04 15:47:24.401, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.406, node 1, term 1, FOLLOWER, Commit index advanced to 814
+2026-12-04 15:47:24.406, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.411, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.415, node 1, term 1, FOLLOWER, Commit index advanced to 815
+2026-12-04 15:47:24.420, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.423, node 1, term 1, FOLLOWER, Commit index advanced to 816
+2026-12-04 15:47:24.429, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.433, node 1, term 1, FOLLOWER, Commit index advanced to 817
+2026-12-04 15:47:24.439, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.442, node 1, term 1, FOLLOWER, Commit index advanced to 818
+2026-12-04 15:47:24.447, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.451, node 1, term 1, FOLLOWER, Commit index advanced to 819
+2026-12-04 15:47:24.451, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.455, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.459, node 1, term 1, FOLLOWER, Commit index advanced to 820
+2026-12-04 15:47:24.465, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.469, node 1, term 1, FOLLOWER, Commit index advanced to 821
+2026-12-04 15:47:24.475, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.479, node 1, term 1, FOLLOWER, Commit index advanced to 822
+2026-12-04 15:47:24.484, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.487, node 1, term 1, FOLLOWER, Commit index advanced to 823
+2026-12-04 15:47:24.492, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.496, node 1, term 1, FOLLOWER, Commit index advanced to 824
+2026-12-04 15:47:24.498, node 1, term 1, FOLLOWER, Commit index advanced to 825
+2026-12-04 15:47:24.501, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.510, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.516, node 1, term 1, FOLLOWER, Commit index advanced to 826
+2026-12-04 15:47:24.523, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.525, node 1, term 1, FOLLOWER, Commit index advanced to 827
+2026-12-04 15:47:24.531, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.534, node 1, term 1, FOLLOWER, Commit index advanced to 828
+2026-12-04 15:47:24.540, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.545, node 1, term 1, FOLLOWER, Commit index advanced to 829
+2026-12-04 15:47:24.546, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.550, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.553, node 1, term 1, FOLLOWER, Commit index advanced to 830
+2026-12-04 15:47:24.559, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.563, node 1, term 1, FOLLOWER, Commit index advanced to 831
+2026-12-04 15:47:24.568, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.572, node 1, term 1, FOLLOWER, Commit index advanced to 832
+2026-12-04 15:47:24.578, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.581, node 1, term 1, FOLLOWER, Commit index advanced to 833
+2026-12-04 15:47:24.587, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.592, node 1, term 1, FOLLOWER, Commit index advanced to 834
+2026-12-04 15:47:24.599, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.602, node 1, term 1, FOLLOWER, Commit index advanced to 835
+2026-12-04 15:47:24.608, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.614, node 1, term 1, FOLLOWER, Commit index advanced to 836
+2026-12-04 15:47:24.614, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.618, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.623, node 1, term 1, FOLLOWER, Commit index advanced to 837
+2026-12-04 15:47:24.629, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.633, node 1, term 1, FOLLOWER, Commit index advanced to 838
+2026-12-04 15:47:24.641, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.644, node 1, term 1, FOLLOWER, Commit index advanced to 839
+2026-12-04 15:47:24.650, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.654, node 1, term 1, FOLLOWER, Commit index advanced to 840
+2026-12-04 15:47:24.654, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.660, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.663, node 1, term 1, FOLLOWER, Commit index advanced to 841
+2026-12-04 15:47:24.669, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.672, node 1, term 1, FOLLOWER, Commit index advanced to 842
+2026-12-04 15:47:24.678, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.684, node 1, term 1, FOLLOWER, Commit index advanced to 843
+2026-12-04 15:47:24.688, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.692, node 1, term 1, FOLLOWER, Commit index advanced to 844
+2026-12-04 15:47:24.697, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.702, node 1, term 1, FOLLOWER, Commit index advanced to 845
+2026-12-04 15:47:24.703, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.707, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.711, node 1, term 1, FOLLOWER, Commit index advanced to 846
+2026-12-04 15:47:24.716, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.720, node 1, term 1, FOLLOWER, Commit index advanced to 847
+2026-12-04 15:47:24.726, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.731, node 1, term 1, FOLLOWER, Commit index advanced to 848
+2026-12-04 15:47:24.736, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.740, node 1, term 1, FOLLOWER, Commit index advanced to 849
+2026-12-04 15:47:24.746, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.750, node 1, term 1, FOLLOWER, Commit index advanced to 850
+2026-12-04 15:47:24.750, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.755, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.758, node 1, term 1, FOLLOWER, Commit index advanced to 851
+2026-12-04 15:47:24.763, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.767, node 1, term 1, FOLLOWER, Commit index advanced to 852
+2026-12-04 15:47:24.771, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.774, node 1, term 1, FOLLOWER, Commit index advanced to 853
+2026-12-04 15:47:24.781, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.784, node 1, term 1, FOLLOWER, Commit index advanced to 854
+2026-12-04 15:47:24.790, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.797, node 1, term 1, FOLLOWER, Commit index advanced to 855
+2026-12-04 15:47:24.798, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.802, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.805, node 1, term 1, FOLLOWER, Commit index advanced to 856
+2026-12-04 15:47:24.835, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.839, node 1, term 1, FOLLOWER, Commit index advanced to 857
+2026-12-04 15:47:24.846, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.849, node 1, term 1, FOLLOWER, Commit index advanced to 858
+2026-12-04 15:47:24.854, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.858, node 1, term 1, FOLLOWER, Commit index advanced to 859
+2026-12-04 15:47:24.858, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.865, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.870, node 1, term 1, FOLLOWER, Commit index advanced to 860
+2026-12-04 15:47:24.875, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.880, node 1, term 1, FOLLOWER, Commit index advanced to 861
+2026-12-04 15:47:24.886, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.891, node 1, term 1, FOLLOWER, Commit index advanced to 862
+2026-12-04 15:47:24.897, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.905, node 1, term 1, FOLLOWER, Commit index advanced to 863
+2026-12-04 15:47:24.906, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.909, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.912, node 1, term 1, FOLLOWER, Commit index advanced to 864
+2026-12-04 15:47:24.918, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.922, node 1, term 1, FOLLOWER, Commit index advanced to 865
+2026-12-04 15:47:24.927, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.932, node 1, term 1, FOLLOWER, Commit index advanced to 866
+2026-12-04 15:47:24.938, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.940, node 1, term 1, FOLLOWER, Commit index advanced to 867
+2026-12-04 15:47:24.946, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.948, node 1, term 1, FOLLOWER, Commit index advanced to 868
+2026-12-04 15:47:24.951, node 1, term 1, FOLLOWER, Commit index advanced to 869
+2026-12-04 15:47:24.954, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.967, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.969, node 1, term 1, FOLLOWER, Commit index advanced to 870
+2026-12-04 15:47:24.975, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.979, node 1, term 1, FOLLOWER, Commit index advanced to 871
+2026-12-04 15:47:24.983, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.985, node 1, term 1, FOLLOWER, Commit index advanced to 872
+2026-12-04 15:47:24.991, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:24.995, node 1, term 1, FOLLOWER, Commit index advanced to 873
+2026-12-04 15:47:24.997, node 1, term 1, FOLLOWER, Commit index advanced to 874
+2026-12-04 15:47:25.001, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.010, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.013, node 1, term 1, FOLLOWER, Commit index advanced to 875
+2026-12-04 15:47:25.020, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.029, node 1, term 1, FOLLOWER, Commit index advanced to 876
+2026-12-04 15:47:25.034, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.038, node 1, term 1, FOLLOWER, Commit index advanced to 877
+2026-12-04 15:47:25.044, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.067, node 1, term 1, FOLLOWER, Commit index advanced to 878
+2026-12-04 15:47:25.067, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.074, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.076, node 1, term 1, FOLLOWER, Commit index advanced to 879
+2026-12-04 15:47:25.083, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.086, node 1, term 1, FOLLOWER, Commit index advanced to 880
+2026-12-04 15:47:25.220, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.226, node 1, term 1, FOLLOWER, Commit index advanced to 881
+2026-12-04 15:47:25.226, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.227, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.227, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.232, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.247, node 1, term 1, FOLLOWER, Commit index advanced to 882
+2026-12-04 15:47:25.249, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.255, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.258, node 1, term 1, FOLLOWER, Commit index advanced to 883
+2026-12-04 15:47:25.266, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.270, node 1, term 1, FOLLOWER, Commit index advanced to 884
+2026-12-04 15:47:25.275, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.279, node 1, term 1, FOLLOWER, Commit index advanced to 885
+2026-12-04 15:47:25.285, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.289, node 1, term 1, FOLLOWER, Commit index advanced to 886
+2026-12-04 15:47:25.294, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.298, node 1, term 1, FOLLOWER, Commit index advanced to 887
+2026-12-04 15:47:25.301, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.312, node 1, term 1, FOLLOWER, Commit index advanced to 888
+2026-12-04 15:47:25.313, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.317, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.321, node 1, term 1, FOLLOWER, Commit index advanced to 889
+2026-12-04 15:47:25.327, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.331, node 1, term 1, FOLLOWER, Commit index advanced to 890
+2026-12-04 15:47:25.336, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.355, node 1, term 1, FOLLOWER, Commit index advanced to 891
+2026-12-04 15:47:25.355, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.360, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.364, node 1, term 1, FOLLOWER, Commit index advanced to 892
+2026-12-04 15:47:25.370, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.375, node 1, term 1, FOLLOWER, Commit index advanced to 893
+2026-12-04 15:47:25.379, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.382, node 1, term 1, FOLLOWER, Commit index advanced to 894
+2026-12-04 15:47:25.389, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.392, node 1, term 1, FOLLOWER, Commit index advanced to 895
+2026-12-04 15:47:25.397, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.401, node 1, term 1, FOLLOWER, Commit index advanced to 896
+2026-12-04 15:47:25.402, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.407, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.414, node 1, term 1, FOLLOWER, Commit index advanced to 897
+2026-12-04 15:47:25.417, node 1, term 1, FOLLOWER, Received 2 entries from leader: 2
+2026-12-04 15:47:25.420, node 1, term 1, FOLLOWER, Commit index advanced to 898
+2026-12-04 15:47:25.425, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.428, node 1, term 1, FOLLOWER, Commit index advanced to 899
+2026-12-04 15:47:25.435, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.439, node 1, term 1, FOLLOWER, Commit index advanced to 900
+2026-12-04 15:47:25.445, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.462, node 1, term 1, FOLLOWER, Commit index advanced to 901
+2026-12-04 15:47:25.462, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.468, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.471, node 1, term 1, FOLLOWER, Commit index advanced to 902
+2026-12-04 15:47:25.477, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.479, node 1, term 1, FOLLOWER, Commit index advanced to 903
+2026-12-04 15:47:25.484, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.487, node 1, term 1, FOLLOWER, Commit index advanced to 904
+2026-12-04 15:47:25.492, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.496, node 1, term 1, FOLLOWER, Commit index advanced to 905
+2026-12-04 15:47:25.496, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.501, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.505, node 1, term 1, FOLLOWER, Commit index advanced to 906
+2026-12-04 15:47:25.510, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.513, node 1, term 1, FOLLOWER, Commit index advanced to 907
+2026-12-04 15:47:25.521, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.528, node 1, term 1, FOLLOWER, Commit index advanced to 908
+2026-12-04 15:47:25.532, node 1, term 1, FOLLOWER, Received 2 entries from leader: 2
+2026-12-04 15:47:25.545, node 1, term 1, FOLLOWER, Commit index advanced to 909
+2026-12-04 15:47:25.550, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.554, node 1, term 1, FOLLOWER, Commit index advanced to 910
+2026-12-04 15:47:25.561, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.565, node 1, term 1, FOLLOWER, Commit index advanced to 911
+2026-12-04 15:47:25.571, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.574, node 1, term 1, FOLLOWER, Commit index advanced to 912
+2026-12-04 15:47:25.582, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.588, node 1, term 1, FOLLOWER, Commit index advanced to 913
+2026-12-04 15:47:25.589, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.594, node 1, term 1, FOLLOWER, Commit index advanced to 914
+2026-12-04 15:47:25.599, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.604, node 1, term 1, FOLLOWER, Commit index advanced to 915
+2026-12-04 15:47:25.604, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.611, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.615, node 1, term 1, FOLLOWER, Commit index advanced to 916
+2026-12-04 15:47:25.621, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.624, node 1, term 1, FOLLOWER, Commit index advanced to 917
+2026-12-04 15:47:25.629, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.632, node 1, term 1, FOLLOWER, Commit index advanced to 918
+2026-12-04 15:47:25.639, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.641, node 1, term 1, FOLLOWER, Commit index advanced to 919
+2026-12-04 15:47:25.648, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.651, node 1, term 1, FOLLOWER, Commit index advanced to 920
+2026-12-04 15:47:25.652, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.657, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.660, node 1, term 1, FOLLOWER, Commit index advanced to 921
+2026-12-04 15:47:25.666, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.672, node 1, term 1, FOLLOWER, Commit index advanced to 922
+2026-12-04 15:47:25.676, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.680, node 1, term 1, FOLLOWER, Commit index advanced to 923
+2026-12-04 15:47:25.687, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.690, node 1, term 1, FOLLOWER, Commit index advanced to 924
+2026-12-04 15:47:25.696, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.699, node 1, term 1, FOLLOWER, Commit index advanced to 925
+2026-12-04 15:47:25.701, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.705, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.709, node 1, term 1, FOLLOWER, Commit index advanced to 926
+2026-12-04 15:47:25.715, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.718, node 1, term 1, FOLLOWER, Commit index advanced to 927
+2026-12-04 15:47:25.723, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.727, node 1, term 1, FOLLOWER, Commit index advanced to 928
+2026-12-04 15:47:25.733, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.736, node 1, term 1, FOLLOWER, Commit index advanced to 929
+2026-12-04 15:47:25.742, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.746, node 1, term 1, FOLLOWER, Commit index advanced to 930
+2026-12-04 15:47:25.752, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.756, node 1, term 1, FOLLOWER, Commit index advanced to 931
+2026-12-04 15:47:25.758, node 1, term 1, FOLLOWER, Commit index advanced to 932
+2026-12-04 15:47:25.762, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.772, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.776, node 1, term 1, FOLLOWER, Commit index advanced to 933
+2026-12-04 15:47:25.783, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.786, node 1, term 1, FOLLOWER, Commit index advanced to 934
+2026-12-04 15:47:25.792, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.796, node 1, term 1, FOLLOWER, Commit index advanced to 935
+2026-12-04 15:47:25.802, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.808, node 1, term 1, FOLLOWER, Commit index advanced to 936
+2026-12-04 15:47:25.808, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.813, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.815, node 1, term 1, FOLLOWER, Commit index advanced to 937
+2026-12-04 15:47:25.821, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.825, node 1, term 1, FOLLOWER, Commit index advanced to 938
+2026-12-04 15:47:25.831, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.836, node 1, term 1, FOLLOWER, Commit index advanced to 939
+2026-12-04 15:47:25.841, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.845, node 1, term 1, FOLLOWER, Commit index advanced to 940
+2026-12-04 15:47:25.851, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.855, node 1, term 1, FOLLOWER, Commit index advanced to 941
+2026-12-04 15:47:25.855, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.861, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.865, node 1, term 1, FOLLOWER, Commit index advanced to 942
+2026-12-04 15:47:25.871, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.875, node 1, term 1, FOLLOWER, Commit index advanced to 943
+2026-12-04 15:47:25.880, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.884, node 1, term 1, FOLLOWER, Commit index advanced to 944
+2026-12-04 15:47:25.890, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.927, node 1, term 1, FOLLOWER, Commit index advanced to 945
+2026-12-04 15:47:25.928, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.934, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.938, node 1, term 1, FOLLOWER, Commit index advanced to 946
+2026-12-04 15:47:25.945, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.948, node 1, term 1, FOLLOWER, Commit index advanced to 947
+2026-12-04 15:47:25.948, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.956, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.958, node 1, term 1, FOLLOWER, Commit index advanced to 948
+2026-12-04 15:47:25.964, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.969, node 1, term 1, FOLLOWER, Commit index advanced to 949
+2026-12-04 15:47:25.974, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.977, node 1, term 1, FOLLOWER, Commit index advanced to 950
+2026-12-04 15:47:25.984, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.988, node 1, term 1, FOLLOWER, Commit index advanced to 951
+2026-12-04 15:47:25.994, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:25.997, node 1, term 1, FOLLOWER, Commit index advanced to 952
+2026-12-04 15:47:26.003, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:26.007, node 1, term 1, FOLLOWER, Commit index advanced to 953
+2026-12-04 15:47:26.008, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:26.013, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:26.016, node 1, term 1, FOLLOWER, Commit index advanced to 954
+2026-12-04 15:47:26.038, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:26.043, node 1, term 1, FOLLOWER, Commit index advanced to 955
+2026-12-04 15:47:26.048, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:26.052, node 1, term 1, FOLLOWER, Commit index advanced to 956
+2026-12-04 15:47:26.057, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:26.060, node 1, term 1, FOLLOWER, Commit index advanced to 957
+2026-12-04 15:47:26.060, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:26.066, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:26.069, node 1, term 1, FOLLOWER, Commit index advanced to 958
+2026-12-04 15:47:26.076, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:26.080, node 1, term 1, FOLLOWER, Commit index advanced to 959
+2026-12-04 15:47:26.086, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:26.090, node 1, term 1, FOLLOWER, Commit index advanced to 960
+2026-12-04 15:47:26.095, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:26.100, node 1, term 1, FOLLOWER, Commit index advanced to 961
+2026-12-04 15:47:26.103, node 1, term 1, FOLLOWER, Commit index advanced to 962
+2026-12-04 15:47:26.108, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:26.116, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:26.120, node 1, term 1, FOLLOWER, Commit index advanced to 963
+2026-12-04 15:47:26.126, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:26.131, node 1, term 1, FOLLOWER, Commit index advanced to 964
+2026-12-04 15:47:26.135, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:26.138, node 1, term 1, FOLLOWER, Commit index advanced to 965
+2026-12-04 15:47:26.144, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:26.147, node 1, term 1, FOLLOWER, Commit index advanced to 966
+2026-12-04 15:47:26.149, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:26.153, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:26.157, node 1, term 1, FOLLOWER, Commit index advanced to 967
+2026-12-04 15:47:26.162, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:26.165, node 1, term 1, FOLLOWER, Commit index advanced to 968
+2026-12-04 15:47:26.170, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:26.174, node 1, term 1, FOLLOWER, Commit index advanced to 969
+2026-12-04 15:47:26.178, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:26.189, node 1, term 1, FOLLOWER, Commit index advanced to 970
+2026-12-04 15:47:26.196, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:26.199, node 1, term 1, FOLLOWER, Commit index advanced to 971
+2026-12-04 15:47:26.199, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:26.206, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:26.210, node 1, term 1, FOLLOWER, Commit index advanced to 972
+2026-12-04 15:47:26.215, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:26.219, node 1, term 1, FOLLOWER, Commit index advanced to 973
+2026-12-04 15:47:26.224, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:26.228, node 1, term 1, FOLLOWER, Commit index advanced to 974
+2026-12-04 15:47:26.233, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:26.237, node 1, term 1, FOLLOWER, Commit index advanced to 975
+2026-12-04 15:47:26.242, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:26.246, node 1, term 1, FOLLOWER, Commit index advanced to 976
+2026-12-04 15:47:26.253, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:26.258, node 1, term 1, FOLLOWER, Commit index advanced to 977
+2026-12-04 15:47:26.258, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:26.263, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:26.267, node 1, term 1, FOLLOWER, Commit index advanced to 978
+2026-12-04 15:47:26.273, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:26.275, node 1, term 1, FOLLOWER, Commit index advanced to 979
+2026-12-04 15:47:26.283, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:26.287, node 1, term 1, FOLLOWER, Commit index advanced to 980
+2026-12-04 15:47:26.292, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:26.295, node 1, term 1, FOLLOWER, Commit index advanced to 981
+2026-12-04 15:47:26.301, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:26.305, node 1, term 1, FOLLOWER, Commit index advanced to 982
+2026-12-04 15:47:26.305, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:26.310, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:26.313, node 1, term 1, FOLLOWER, Commit index advanced to 983
+2026-12-04 15:47:26.318, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:26.321, node 1, term 1, FOLLOWER, Commit index advanced to 984
+2026-12-04 15:47:26.328, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:26.331, node 1, term 1, FOLLOWER, Commit index advanced to 985
+2026-12-04 15:47:26.337, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:26.339, node 1, term 1, FOLLOWER, Commit index advanced to 986
+2026-12-04 15:47:26.346, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:26.349, node 1, term 1, FOLLOWER, Commit index advanced to 987
+2026-12-04 15:47:26.349, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:26.357, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:26.360, node 1, term 1, FOLLOWER, Commit index advanced to 988
+2026-12-04 15:47:26.366, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:26.371, node 1, term 1, FOLLOWER, Commit index advanced to 989
+2026-12-04 15:47:26.377, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:26.384, node 1, term 1, FOLLOWER, Commit index advanced to 990
+2026-12-04 15:47:26.387, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:26.392, node 1, term 1, FOLLOWER, Commit index advanced to 991
+2026-12-04 15:47:26.398, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:26.402, node 1, term 1, FOLLOWER, Commit index advanced to 992
+2026-12-04 15:47:26.402, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:26.407, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:26.410, node 1, term 1, FOLLOWER, Commit index advanced to 993
+2026-12-04 15:47:26.417, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:26.422, node 1, term 1, FOLLOWER, Commit index advanced to 994
+2026-12-04 15:47:26.428, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:26.431, node 1, term 1, FOLLOWER, Commit index advanced to 995
+2026-12-04 15:47:26.437, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:26.440, node 1, term 1, FOLLOWER, Commit index advanced to 996
+2026-12-04 15:47:26.474, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:26.478, node 1, term 1, FOLLOWER, Commit index advanced to 997
+2026-12-04 15:47:26.478, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:26.483, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:26.486, node 1, term 1, FOLLOWER, Commit index advanced to 998
+2026-12-04 15:47:26.492, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:26.495, node 1, term 1, FOLLOWER, Commit index advanced to 999
+2026-12-04 15:47:26.502, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:26.505, node 1, term 1, FOLLOWER, Commit index advanced to 1000
+2026-12-04 15:47:26.505, node 1, term 1, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:47:26.551, node 1, term 1, FOLLOWER, Commit index advanced to 1001
+========== New run: node 1 started at 2026-12-04 15:48:23.114 ==========
+2026-12-04 15:48:23.357, node 1, term 1, CANDIDATE, Election timeout; became candidate
+2026-12-04 15:48:23.375, node 1, term 1, CANDIDATE, Received vote from node 2 (2 of 3 needed)
+2026-12-04 15:48:23.375, node 1, term 1, CANDIDATE, Received vote from node 3 (3 of 3 needed)
+2026-12-04 15:48:23.375, node 1, term 1, LEADER, Became leader
+2026-12-04 15:48:23.407, node 1, term 1, LEADER, Commit index advanced to 1
+2026-12-04 15:48:23.420, node 1, term 1, LEADER, Commit index advanced to 2
+========== New run: node 1 started at 2026-12-04 15:48:23.758 ==========
+2026-12-04 15:48:23.797, node 1, term 2, FOLLOWER, Became follower
+2026-12-04 15:48:23.798, node 1, term 2, FOLLOWER, Received 1 entries from leader: 4
+2026-12-04 15:48:23.799, node 1, term 2, FOLLOWER, Commit index advanced to 3
+2026-12-04 15:48:25.618, node 1, term 2, FOLLOWER, Received 1 entries from leader: 4
+2026-12-04 15:48:25.791, node 1, term 3, FOLLOWER, Became follower
+2026-12-04 15:48:25.793, node 1, term 3, FOLLOWER, Voted for node 2
+2026-12-04 15:48:25.802, node 1, term 3, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:48:25.804, node 1, term 3, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:48:25.843, node 1, term 3, FOLLOWER, Commit index advanced to 5
+2026-12-04 15:48:27.825, node 1, term 3, FOLLOWER, Received 1 entries from leader: 2
+2026-12-04 15:48:28.009, node 1, term 4, CANDIDATE, Election timeout; became candidate
+2026-12-04 15:48:28.023, node 1, term 4, CANDIDATE, Received vote from node 5 (2 of 3 needed)
+2026-12-04 15:48:28.024, node 1, term 4, CANDIDATE, Received vote from node 4 (3 of 3 needed)
+2026-12-04 15:48:28.024, node 1, term 4, LEADER, Became leader
+2026-12-04 15:48:28.049, node 1, term 4, LEADER, Commit index advanced to 7
+2026-12-04 15:48:30.076, node 1, term 4, LEADER, Commit index advanced to 8
+========== New run: node 1 started at 2026-12-04 15:48:30.644 ==========
+2026-12-04 15:48:30.700, node 1, term 6, FOLLOWER, Became follower
+2026-12-04 15:48:30.700, node 1, term 6, FOLLOWER, Received 1 entries from leader: 3
+2026-12-04 15:48:30.702, node 1, term 6, FOLLOWER, Commit index advanced to 9
+2026-12-04 15:48:32.494, node 1, term 6, FOLLOWER, Received 1 entries from leader: 3
+2026-12-04 15:48:32.688, node 1, term 7, CANDIDATE, Election timeout; became candidate
+2026-12-04 15:48:32.896, node 1, term 8, FOLLOWER, Became follower
+2026-12-04 15:48:32.898, node 1, term 8, FOLLOWER, Voted for node 5
+2026-12-04 15:48:32.919, node 1, term 8, FOLLOWER, Received 1 entries from leader: 5
+2026-12-04 15:48:32.937, node 1, term 8, FOLLOWER, Commit index advanced to 11

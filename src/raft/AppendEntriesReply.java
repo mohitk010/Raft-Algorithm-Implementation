@@ -8,14 +8,21 @@ import java.io.IOException;
 public final class AppendEntriesReply {
     private final int term;         // receiver's currentTerm, so a stale leader can update itself
     private final boolean success;  // true if follower had an entry matching prevLogIndex and prevLogTerm
-
-    public AppendEntriesReply(int term, boolean success) {
+    private final int conflictIndex; 
+    public AppendEntriesReply(int term, boolean success, int conflictIndex) {
         this.term = term;
         this.success = success;
+        this.conflictIndex = conflictIndex;
     }
+
+    public AppendEntriesReply(int term, boolean success) {
+    this(term, success, -1);
+}
 
     public int getTerm()       { return term; }
     public boolean isSuccess() { return success; }
+
+    public int getConflictIndex() { return conflictIndex; }
 
     public void write(DataOutputStream out) throws IOException{
         out.writeInt(term);

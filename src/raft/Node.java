@@ -195,6 +195,7 @@ public class Node {
         if(term > currentTerm){
             votedFor = NO_VOTE;
             currentTerm = term;
+            leaderId = NO_LEADER;
         }
         role = Role.FOLLOWER;
         resetElectionTimer();
@@ -204,8 +205,6 @@ public class Node {
 
     /** Increment term, vote for self, reset timer, reset vote count. */
     private void becomeCandidate() {
-        // TODO: "Rules for Servers, Candidates": steps on starting an election
-        //throw new UnsupportedOperationException("TODO: becomeCandidate");
         //mohit version
         currentTerm++;
         votedFor = nodeId;
@@ -213,6 +212,7 @@ public class Node {
         votesReceived = 1;
         resetElectionTimer();
         persist();
+        leaderId = NO_LEADER;
     }
 
     /** Initialise nextIndex/matchIndex for every peer, then send heartbeats immediately. */
